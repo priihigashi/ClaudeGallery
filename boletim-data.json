@@ -1,35 +1,35 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "⚠️ Automação",
-      "t": "OPC Media Sorter quebrou 3 vezes esta semana — ação necessária",
-      "why": "3 emails de falha em 7 dias indicam instabilidade na automação de mídia da OPC. Verificar logs antes de acumular backlog de conteúdo não classificado.",
-      "go": "obra"
-    },
-    {
-      "tag": "📚 Real Estate FL",
-      "t": "Estudo diário às 8h — 63h pre-license Cameron Academy em andamento",
-      "why": "Rotina fixa no calendário (Rule 1 do Finishing Protocol). Cada dia perdido atrasa a janela de 90 dias do curso. Não pular.",
+      "tag": "URGENTE HOJE",
+      "t": "Deadline de hoje: portal FAU/Caio",
+      "why": "Inscrição da escola de Caio tem prazo final 1º de dezembro — confirme que todos os itens da checklist mostram ✓ antes das 23h59",
       "go": "tip"
     },
     {
-      "tag": "🎬 Reel News",
-      "t": "Reel STF (mulher no Supremo): verificar se notícia saiu antes de postar amanhã",
-      "why": "Evento no calendário para 30/11 às 9h10. Checar se indicação foi confirmada e ajustar gancho do roteiro v15 antes de publicar.",
-      "go": "conteudo"
+      "tag": "PIPELINES FALHARAM",
+      "t": "OPC Media Sorter + ads_pulse.yml em erro",
+      "why": "Dois GitHub Actions falharam nesta semana: o sorter de mídia da OPC e o pulse de ads — revise os logs e reative antes de perder dados",
+      "go": "ads"
     },
     {
-      "tag": "🤖 Revisão Semanal",
-      "t": "Weekly Plugins & Agent Tools Review — amanhã 30/11 às 9h",
-      "why": "Semana com ferramentas novas pesquisadas (Relevance AI, Yoycol, Pictory). Incluir todas no Agents Tracker antes que o contexto suma.",
-      "go": "iafim"
+      "tag": "REAL ESTATE",
+      "t": "Curso Florida 63h — Regra 1 do dia",
+      "why": "O calendário bloqueou 8h–10h para o pré-licenciamento; hoje é dia de estudo antes de tudo",
+      "go": "geo"
+    },
+    {
+      "tag": "NEGÓCIO",
+      "t": "OPC Ads Weekly + Pipeline Report disponíveis",
+      "why": "Dois relatórios chegaram hoje — boa hora para revisar performance da semana antes de agir",
+      "go": "ads"
     }
   ],
   "history": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,154 +37,130 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-11-29",
+        "id": "tip-2026-12-01",
         "top": true,
-        "t": "Dopamine Menu para TDAH: Monte Sua Lista de Atividades e Nunca Mais Fique Travado por Falta de Energia",
-        "resumo": "O Dopamine Menu é uma lista pessoal de atividades organizadas por nível de esforço — Petiscos (2 min), Entradas (10 min), Pratos Principais (30+ min). Criado pela youtuber Jessica McCabe (How to ADHD) e endossado pela CHADD, o método oferece ao cérebro com TDAH uma saída legítima para sair do loop sem cair no scroll infinito.",
-        "porque": "TDAH não é preguiça — é um deficit no circuito de recompensa. Seu cérebro não consegue 'se motivar' por força de vontade porque o problema é bioquímico. O menu gamifica o acesso à dopamina de forma intencional, sem espiral de redes sociais.",
-        "aplicar": "Monte o seu menu hoje (10 min) e salve como foto na tela inicial do celular. Na próxima vez que você travar em uma tarefa, abra o menu antes de qualquer rede social.",
-        "plano": "1) Escreva 3 Petiscos: tarefas de 2 min que dão satisfação imediata (ex: organizar 1 gaveta, tomar café devagar, ouvir 1 música favorita) · 2) Escreva 3 Entradas: 10–15 min que recarregam (ex: caminhar, ler 1 artigo, fazer um esboço rápido) · 3) Escreva 2 Pratos Principais: blocos de 30+ min de foco total (ex: sessão de estudo RE, sessão criativa OPC, bloqueio no Notion) · 4) Fotografe o menu, deixe na tela inicial e use como protocolo — não como desculpa",
+        "t": "Body Doubling para TDAH — Trabalhe ao Lado de Alguém (Mesmo Online) e Dê o Start",
+        "resumo": "Body doubling é ter outra pessoa presente enquanto você trabalha — seja em vídeo, num café ou via app. Para TDAH, a presença externa funciona como âncora executiva: o cérebro que trava sozinho arranca quando há um 'witness'. Apps como Focusmate e FocusSpace conectam você a um estranho por 25–50 min de co-trabalho virtual — gratuito e instantâneo.",
+        "porque": "TDAH não é falta de vontade — é falta de ativação. O body doubling ativa o córtex pré-frontal via pressão social leve, sem precisar de nenhum app complicado ou técnica elaborada. Funciona especialmente em tarefas de baixo prazer/alto esforço (exatamente o tipo que você evita).",
+        "aplicar": "Abra o Focusmate (focusmate.com), agende uma sessão de 50 min, diga em 1 frase o que vai fazer — e faça. Repita toda vez que travar em uma tarefa difícil.",
+        "plano": "1) Crie conta grátis no Focusmate ou FocusSpace · 2) Agende uma sessão para a primeira tarefa difícil do dia · 3) Na sessão, declare a tarefa em voz alta por 15 segundos · 4) Trabalhe em silêncio até o timer acabar — o check-out em voz alta é o fechamento",
         "fonte": {
-          "t": "Dopamine Menus: a Ciência e a Estratégia — CHADD",
-          "u": "https://chadd.org/adhd-in-the-news/dopamine-menus-the-science-behind-the-trend-and-how-it-might-help-people-with-adhd/"
+          "t": "Understood — Body doubling for ADHD: What it is and how it works",
+          "u": "https://www.understood.org/en/articles/body-doubling-for-adhd-what-it-is-and-how-it-works"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-11-29",
+        "id": "receita-2026-12-01",
         "top": true,
-        "t": "Tofu Mexido com Legumes — 10 Minutos, 1 Frigideira, Kid-Friendly e com Sabor de Ovo Sem Nenhum Ovo",
-        "resumo": "Desfie tofu firme com um garfo, refogue com cúrcuma (cor amarela), páprica defumada e kala namak (sal preto que imita gosto de ovo). Acrescente pimentão, espinafre e cebolinha nos últimos 2 min. Pronto em 10 min, sem leite de vaca, rico em proteína. Aceito até por crianças que torcem o nariz para tofu normal.",
-        "porque": "O kala namak (sal preto) contém enxofre — é o ingrediente que transforma tofu comum em algo que realmente parece ovo mexido. Rápido, barato e proteico: o café da manhã vegano mais prático do cardápio semanal.",
-        "aplicar": "Faça amanhã de manhã no lugar dos ovos. Dobre a receita e guarde na geladeira para 2 dias — reaqueça em 2 min.",
-        "plano": "1) Compre: tofu extra-firm, kala namak (sal preto — em lojas de produtos indianos ou online), cúrcuma, páprica defumada · 2) Escorra o tofu por 5 min no papel toalha e esfarele com as mãos numa tigela · 3) Frigideira quente, azeite, adicione tofu e especiarias, mexa por 5 min em fogo médio · 4) Junte pimentão, espinafre ou cebolinha nos últimos 2 min — sirva no pão integral ou com arroz",
+        "t": "Cuscuz Marroquino Vegano com Grão-de-Bico e Legumes Assados — Elaborado, 45 Min, Kid-Friendly",
+        "resumo": "Cuscuz marroquino hidratado em caldo de legumes temperado (cominho, açafrão, canela), com grão-de-bico crocante assado no forno e legumes caramelizados (abobrinha, cenoura, pimentão vermelho). Finalizado com hortelã fresca e castanha-de-caju tostada. Sem leite de vaca, sem manteiga, 100% vegano. Rende 4 porções.",
+        "porque": "Pronto em 45 min com 1 forma no forno e 1 tigela. O grão-de-bico assado vira proteína e textura. O cuscuz hidrata em 5 min de água quente — sem fogão. Crianças adoram o sabor levemente adocicado das especiarias e as cores vibrantes do prato.",
+        "aplicar": "Hidrate 2 xíc de cuscuz marroquino em 2 xíc de caldo de legumes quente + azeite + sal + cominho. Asse os legumes + grão-de-bico com azeite, cominho e páprica a 220°C por 25 min. Monte e sirva com hortelã.",
+        "plano": "1) Pré-aqueça o forno a 220°C e corte abobrinha, cenoura e pimentão em cubos · 2) Tempere os legumes + grão-de-bico (escorrido) com azeite, cominho, páprica defumada, sal — asse 25 min virando na metade · 3) Despeje caldo de legumes fervente sobre o cuscuz na tigela, cubra 5 min, solte com garfo · 4) Monte: cuscuz → legumes → castanha-de-caju → hortelã fresca",
         "fonte": {
-          "t": "Tofu Scramble (10 min, kid-friendly) — Nora Cooks",
-          "u": "https://noracooks.com/tofu-scramble/"
+          "t": "Catracalivre — Cuscuz marroquino com legumes e grão-de-bico",
+          "u": "https://catracalivre.com.br/noticias/cuscuz-marroquino-com-legumes-e-grao-de-bico-uma-receita-que-combina-caldo-aromatico-vegetais-e-graos-soltos-para-variar-o-acompanhamento-do-almoco/"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-11-29",
+        "id": "merch-2026-12-01",
         "top": true,
-        "t": "Yoycol 2026: POD com 900+ Produtos, Bordado Real e Longline Feminina por $4–8 — A Alternativa Mais Barata ao Printful com Fulfillment Global",
-        "resumo": "Yoycol é uma plataforma POD com mais de 900 produtos, bordado real (a partir de $4), camisetas longline femininas e integração com Shopify e Etsy. Preços 40–60% mais baratos que Printful, com envio de armazéns nos EUA, Europa e Ásia. Sem mensalidade, sem pedido mínimo.",
-        "porque": "Printful cobra $12–18 por camiseta básica. Yoycol entrega qualidade comparável por $4–8 — com mais opções de estilo feminino e bordado real. Isso reduz drasticamente o custo de amostras e testes de produto antes de lançar a loja.",
-        "aplicar": "Crie conta gratuita em yoycol.com e peça 2–3 amostras de longline com bordado (custo total ~$25) antes de integrar à loja. Compare qualidade com o que você já usa.",
-        "plano": "1) Acesse yoycol.com e crie conta free (sem mensalidade, sem pedido mínimo) · 2) Busque 'longline tee women' + 'embroidery' nas categorias de produtos · 3) Peça 2 amostras: 1 com bordado simples, 1 DTG de qualidade — avalie toque e acabamento · 4) Busque 'Yoycol review 2026' no YouTube para ver unboxings reais antes de integrar à sua loja",
+        "t": "Printful 2026 — O Padrão Ouro do POD: Bordado Premium In-House, 7.500+ Avaliações Reais",
+        "resumo": "Printful é o POD com maior reputação de bordado real do mercado — toda a produção é feita in-house (máquinas, digitizers e QC próprios), sem terceiros. Integra com Shopify, Etsy, WooCommerce e mais. Mais de 7.500 avaliações no Trustpilot. Catálogo inclui tees femininas — verifique opções longline no catálogo deles.",
+        "porque": "Se qualidade de bordado é a prioridade, Printful é a referência do setor segundo reviews independentes de 2026. Produção centralizada = consistência. Nenhum fornecedor terceiro na cadeia = menos variação de qualidade entre pedidos.",
+        "aplicar": "Acesse printful.com, use o Product Catalog > Women > T-shirts para verificar modelos disponíveis. Peça um sample antes de lançar para avaliar o bordado na prática.",
+        "plano": "1) Crie conta grátis em printful.com e conecte sua loja (Shopify ou Etsy) · 2) No catálogo, filtre Women > T-shirts e veja os modelos compatíveis com bordado · 3) Crie um design simples e peça 1 sample ($10–20) para testar a qualidade real · 4) Compare com o sample de outra plataforma antes de decidir onde lançar",
         "fonte": {
-          "t": "Yoycol — POD Global com Bordado Real e 900+ Produtos",
-          "u": ""
+          "t": "POD Vector — The Complete Printful Review: Quality, Fulfillment and Profitability",
+          "u": "https://podvector.ai/articles/printful/reviews/the-complete-printful-review-quality-fulfillment-and-profitability"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-11-29",
+        "id": "conteudo-2026-12-01",
         "top": true,
-        "t": "Pictory AI 2026: Cole o Link de Qualquer Vídeo Longo → IA Extrai os Melhores Clipes, Legenda Automática e Gera Reels em 9:16 — 4.6★ no G2",
-        "resumo": "Pictory detecta os momentos mais impactantes de vídeos longos (entrevistas, tutoriais, Zooms), corta em clipes de 60–90 seg, adiciona legendas customizáveis (fonte, cor, posição) e exporta direto em 9:16 para Instagram Reels. Planos a partir de $19/mês; trial com 3 projetos gratuitos. Avaliação 4.6/5 no G2.",
-        "porque": "Se você já grava conteúdo longo (reuniões, Zooms, tutoriais OPC), Pictory transforma cada gravação em 5–10 Reels sem nenhuma edição manual. É repurposing em escala — conteúdo que ficaria na gaveta vira presença constante no feed.",
-        "aplicar": "Teste com uma gravação que você já tem (qualquer vídeo de 5+ min no YouTube ou no computador). Use os 3 projetos gratuitos do trial antes de assinar.",
-        "plano": "1) Acesse pictory.ai e crie conta free (3 projetos grátis) · 2) Escolha 'Video to Social Clips' e cole a URL de um vídeo seu ou faça upload de arquivo · 3) Revise os clipes gerados pela IA e selecione os melhores (você pode editar a seleção) · 4) Customize fonte/cor das legendas, exporte em 9:16 e poste no mesmo dia — sem edição extra",
+        "t": "Descript 2026 — Edite Vídeo Editando Texto: o Roteiro Vira a Timeline e a IA Faz o Resto",
+        "resumo": "Descript transcreve seu vídeo automaticamente e te deixa editar como um documento de texto. Apague uma palavra no texto → o trecho do vídeo some. Cole parágrafos → reordena os clipes. O Underlord (IA co-editor) gera rough cuts, remove pausas e vícios de linguagem, cria clipes curtos para Reels e adiciona legendas automáticas — sem linha do tempo tradicional. Nota 4.6/5 no G2 com 893 avaliações.",
+        "porque": "Para criadores que detestam edição frame a frame, o Descript elimina a curva de aprendizado. Ideal para conteúdo falado (voz over, tutoriais, entrevistas, reels com narração). Gera B-roll com IA quando o footage não é suficiente.",
+        "aplicar": "Arraste o vídeo no Descript, espere a transcrição (1–2 min), apague as hesitações no texto, peça ao Underlord 'crie 3 clipes de 60s para Instagram' e exporte direto.",
+        "plano": "1) Crie conta em descript.com (plano gratuito disponível) e grave ou importe 1 vídeo · 2) Edite a transcrição: delete palavras e pausas diretamente no texto · 3) Acione o Underlord → 'Create short clips' para gerar versões de Reels automaticamente · 4) Adicione legendas automáticas com 1 clique e exporte em 9:16 para Instagram",
         "fonte": {
-          "t": "Pictory AI — Melhores Ferramentas para Reels com IA em 2026 (blog oficial)",
-          "u": "https://pictory.ai/blog/best-ai-reel-maker-2026"
+          "t": "Descript — AI Video Editor",
+          "u": "https://www.descript.com/video-editing"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-11-29",
+        "id": "obra-2026-12-01",
         "top": true,
-        "t": "REimagineHome AI 2026: Foto de Um Cômodo → IA Gera Before/After Fotorrealista em Segundos — Conteúdo de Alto Impacto para o Instagram da OPC",
-        "resumo": "REimagineHome.ai recebe uma foto do cômodo atual e gera múltiplas versões 'depois' com diferentes estilos, acabamentos e mobiliário — sem fotógrafo, sem renderização cara. Para construtoras como a OPC, cada obra vira conteúdo visual de alto impacto no Instagram com before/after em segundos.",
-        "porque": "Posts de before/after têm 3–5x mais engajamento no nicho de reforma. Com REimagineHome, você gera o visual ANTES da obra acontecer — vende a ideia pro cliente e já tem o conteúdo pronto pra postar no dia da entrega.",
-        "aplicar": "Fotografe o estado atual de um cômodo da sua próxima obra e faça o before/after em reimaginehome.ai. Use como preview pro cliente e como Reel de entrega.",
-        "plano": "1) Acesse reimaginehome.ai e crie conta (plano gratuito disponível) · 2) Faça upload de uma foto de cômodo atual (boa iluminação, ângulo amplo, sem móveis bloqueando) · 3) Gere 3 versões 'depois' em estilos diferentes (moderno, minimalista, industrial) · 4) Exporte como carrossel before/after ou Reel em 9:16 para Stories — post pronto para o Instagram da OPC",
+        "t": "Planner 5D AI Studio 2026 — Planta Baixa + Render 3D Publicável no Instagram em Minutos, Sem Software",
+        "resumo": "Planner 5D lançou o AI Studio: gere concepts de design de interiores, plante layouts, ambie cômodos e produza renders fotorrealistas direto no browser ou app — sem CAD, sem instalação. O Copilot sugere mobiliário, materiais e edits enquanto você desenha. Resultado exportável em imagem de alta resolução para posts de antes/depois no Instagram.",
+        "porque": "Para a Oak Park Construction mostrar projetos de reforma no Instagram, o Planner 5D entrega renders profissionais sem contratar designer. O formato antes (foto real) → depois (render 3D) é altamente engajável e fácil de replicar para cada projeto.",
+        "aplicar": "Fotografe o cômodo atual, suba no Planner 5D, use o AI Room Decorator para aplicar o estilo desejado, exporte o render e monte o carrossel antes/depois.",
+        "plano": "1) Acesse planner5d.com/use/ai-room-decorator e faça upload da foto do cômodo · 2) Escolha estilo (moderno, industrial, escandinavo) e deixe a IA redesenhar o espaço · 3) Ajuste com o Copilot: troque cores, peças de mobília, iluminação · 4) Exporte em alta resolução e monte carrossel 'Antes x Depois' para o Instagram da Oak Park",
         "fonte": {
-          "t": "REimagineHome — Before and After para Planejamento de Reforma",
-          "u": "https://www.reimaginehome.ai/blogs/before-and-after-made-useful-how-reimaginehomeai-turns-room-mockups-into-real-renovation-plans"
+          "t": "Planner 5D — Introducing AI Studio: A Smarter Way to Design",
+          "u": "https://planner5d.com/blog/ai-studio-interior-design-workflow/"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-11-29",
+        "id": "geo-2026-12-01",
         "top": true,
-        "t": "Triângulo do Lítio 2026: Argentina, Chile e Bolívia Controlam +40% das Reservas Mundiais — e a China Já Domina o Jogo das Baterias",
-        "resumo": "Argentina, Chile e Bolívia formam o 'Triângulo do Lítio' com mais de 40% das reservas mundiais provadas do mineral essencial para baterias de carros elétricos. Chile e Argentina já produzem em escala industrial; a Bolívia tem as maiores reservas estimadas (Salar de Uyuni) mas ainda nenhuma produção industrial. A China controla a maior parte do processamento e lidera os investimentos na região.",
-        "porque": "Quem controla o lítio controla a transição energética global. É a nova OPEP das baterias — e a América Latina está no centro do tabuleiro geopolítico, enquanto EUA e Europa correm para diversificar cadeias de fornecimento fora da China.",
-        "aplicar": "Pauta perfeita para o canal de notícias com audiência que acompanha transição energética, carros elétricos e América Latina. Conecta economia, geopolítica e tecnologia em um único gancho visual.",
-        "plano": "1) Leia o artigo do Dialogue Earth (PT-BR) sobre estratégias regionais do triângulo · 2) Roteiro: explique o que é lítio → por que é essencial → quem controla hoje → quem quer controlar (EUA, China, UE) · 3) Dados visuais: mapa dos 3 países com % de reservas + comparação com a corrida pelo petróleo nos anos 1970 · 4) Gancho: 'O novo petróleo está nos salares da América do Sul — e os EUA chegaram atrasados'",
+        "t": "Ártico 2026 — China Abre Rota Marítima China-Europa em 20 Dias: Quem Controla o Gelo Controla o Comércio",
+        "resumo": "Em agosto de 2026, duas empresas chinesas (Sea Legend e Haijie Shipping) lançaram rotas container pela Rota do Mar do Norte — de China para Rotterdam em ~20 dias, metade do tempo da rota pelo Suez. A Rússia controla o acesso à rota e China já detém ~30% do projeto Yamal LNG no Ártico russo. Com o gelo derretendo, a corrida por recursos e rotas cria uma nova linha de tensão EUA-Europa vs. Rússia-China.",
+        "porque": "Quem controla as rotas controla os preços. A Nova Rota da Seda Ártica é o maior atalho comercial desde a abertura do Canal de Suez. Para pauta: impactos nos fretes globais, dependência energética da Europa, e o papel da Rússia como guardião da rota vs. suas sanções ocidentais.",
+        "aplicar": "Acompanhe reportagens do Al Jazeera sobre as novas rotas container árticas. Para pauta de news: 'Quem lucra com o degelo do Ártico?' é um ângulo altamente compartilhável.",
+        "plano": "1) Leia o artigo do Al Jazeera de agosto de 2026 sobre a rota ártica China-Europa · 2) Mapeie o conceito: Rota do Mar do Norte (NSR) = Rússia controla, China usa, Ocidente tenta regularizar · 3) Produza pauta: frete -50%, dependência da Europa, Bering como ponto vulnerável · 4) Monte carrossel: 'O novo atalho que a China abriu enquanto o mundo olhava pro Oriente Médio'",
         "fonte": {
-          "t": "Triângulo do Lítio: América Latina Discute Novas Estratégias Regionais — Dialogue Earth",
-          "u": "https://dialogue.earth/pt-br/negocios/57203-triangulo-do-litio-america-latina-discute-novas-estrategias-regionais/"
+          "t": "Al Jazeera — Can China's new Arctic sea route to Europe replace Middle East chokepoints?",
+          "u": "https://www.aljazeera.com/news/2026/8/17/can-chinas-new-arctic-sea-route-to-europe-replace-middle-east-chokepoints"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-11-29",
+        "id": "ads-2026-12-01",
         "top": true,
-        "t": "Local Services Ads 2026: Google Pay-Per-Lead Para Contratistas — Você Aparece Acima dos Anúncios Normais e Só Paga Quando Alguém Liga de Verdade",
-        "resumo": "Os Local Services Ads (LSA) são anúncios pay-per-lead exclusivos para serviços locais. Você não paga por clique — só paga quando um lead válido (ligação ou mensagem real) chega. Custo médio de $25–$80/lead para home services. Em 2026, o Google está migrando LSAs para dentro do Google Ads como um tipo especial de Performance Max com meta pay-per-lead.",
-        "porque": "Para uma construtora local como a OPC, pagar por clique é arriscado (muita gente clica sem intenção real de contratar). LSA é diferente: aparece acima dos anúncios tradicionais no Google Maps e Search, e você só paga quando alguém demonstra intenção real de contato.",
-        "aplicar": "Configure o perfil LSA da OPC com fotos de obras, horário de atendimento e área de serviço bem definida — perfis completos recebem leads de menor custo segundo o próprio Google.",
-        "plano": "1) Acesse ads.google.com/local-services-ads e verifique se 'General Contractor' está elegível na sua área (South Florida) · 2) Complete 100% do perfil: fotos de obras, número de licença CBC1263425, área de cobertura exata · 3) Defina orçamento semanal e valor máximo por lead — comece conservador ($50/semana) · 4) Dispute toda ligação inválida imediatamente — leads de bots ou enganos são estornáveis",
+        "t": "Google Demand Gen 2026 — Display Aposentado: Seus Próximos Anúncios Visuais Vivem Aqui (YouTube + Discover + Gmail)",
+        "resumo": "Google encerrou as campanhas Display standalone em 2026 — toda criação nova de anúncios visuais vai para Demand Gen. O formato roda em YouTube, YouTube Shorts, Discover, Gmail e Maps. O diferencial: você sobe imagens e vídeos e a IA do Google gera variações otimizadas automaticamente. Em setembro de 2026 estreou o 'Business Agent for YouTube Ads' — espectadores conversam com IA durante o anúncio.",
+        "porque": "Quem ainda usa Display clássico vai ser migrado compulsoriamente. Demand Gen tem alcance maior (YouTube Shorts é o novo rei do topo de funil) e IA nativa para gerar vídeos do zero a partir dos seus assets. Para OPC, é o formato certo para conteúdo de reforma que converte leads.",
+        "aplicar": "No Google Ads, crie nova campanha > Demand Gen. Suba 3–5 imagens de projetos da OPC + 1 vídeo de 15s. Ative a geração automática de vídeos com IA para maximizar formatos.",
+        "plano": "1) Acesse o Google Ads e crie uma campanha Demand Gen (não Display) · 2) Suba assets visuais: imagens de projetos da OPC antes/depois + vídeo curto · 3) Ative 'auto-generated video ads' para a IA criar variações em múltiplos formatos · 4) Defina audiência por intenção (pessoas pesquisando reforma, construção) e ajuste após 7 dias de dados",
         "fonte": {
-          "t": "Como Funcionam os Leads nos Local Services Ads — Google Support",
-          "u": "https://support.google.com/localservices/answer/7195435"
+          "t": "Google Ads Help — About Demand Gen campaigns",
+          "u": "https://support.google.com/google-ads/answer/13695777"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-11-29",
+        "id": "iafim-2026-12-01",
         "top": true,
-        "t": "Relevance AI 2026: Monte Times de Agentes IA Sem Código para Qualificar Leads, Monitorar Concorrência e Produzir Conteúdo — Free com 1.000 Créditos/Mês",
-        "resumo": "Relevance AI é uma plataforma no-code para criar agentes IA que executam tarefas de negócios de forma autônoma — qualificar leads, monitorar concorrentes, redigir follow-ups e extrair dados de e-mails. Plano free com 1.000 créditos/mês. Integra com HubSpot, Salesforce e qualquer API via componentes visuais. Avaliado 4.4/5 no G2.",
-        "porque": "Diferente de Zapier (que conecta apps), Relevance AI cria agentes que tomam decisões — se o lead menciona 'reforma de cozinha', o agente classifica, prioriza e redige um email personalizado. Para a OPC, isso automatiza a triagem de leads sem contratar ninguém.",
-        "aplicar": "Comece com um template pronto ('Lead Qualification' ou 'Competitor Monitoring') e adapte para OPC. Sem código, sem setup de servidor.",
-        "plano": "1) Acesse relevanceai.com e crie conta free (1.000 créditos/mês, sem cartão) · 2) Explore 'Tools → Templates' e escolha o template 'Lead Qualification' · 3) Configure o agente com o email da OPC como fonte de dados de entrada · 4) Teste com 5 leads reais e compare com seu processo atual — anote o tempo economizado e adicione ao Agents Tracker",
+        "t": "CrewAI 2026 — Crie Times de Agentes IA com Papéis Reais: Pesquisador, Analista, Redator — 57k Stars no GitHub",
+        "resumo": "CrewAI é um framework open-source em Python para orquestrar times de agentes IA com papéis definidos. Você cria um 'Crew' com um Pesquisador (busca info), um Analista (interpreta) e um Redator (escreve) — cada agente tem papel, objetivo e backstory. Eles executam tasks em sequência ou em paralelo, compartilhando contexto. 57k estrelas no GitHub, versão v1.15 em produção.",
+        "porque": "Diferente de agentes únicos, o CrewAI resolve tarefas complexas dividindo responsabilidades. Um agente não precisa fazer tudo — a 'crew' colabora como uma equipe humana. Ideal para pipelines de pesquisa, geração de conteúdo multi-etapa, qualificação de leads e análise de dados recorrente.",
+        "aplicar": "Instale com `pip install crewai`, defina 3 agentes (papéis + objetivos), crie 3 tasks encadeadas e execute o Crew. Para não-coder: use o CrewAI Studio (interface visual) em crewai.com.",
+        "plano": "1) Acesse docs.crewai.com e instale via pip install crewai · 2) Defina seu caso de uso (ex: pesquisar concorrentes, escrever relatório semanal) · 3) Crie os agentes com papéis reais (researcher, writer, reviewer) e encadeie as tasks · 4) Execute, avalie o output e ajuste os goals — adicione tools (web search, file read) conforme precisar",
         "fonte": {
-          "t": "Relevance AI Review 2026: The Practical State of AI Agents",
-          "u": "https://aiindigo.com/blog/relevance-ai-review-2026-the-practical-state-of-ai-agents"
+          "t": "IBM Think — What is crewAI?",
+          "u": "https://www.ibm.com/think/topics/crew-ai"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ]
   }
