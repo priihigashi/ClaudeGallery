@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-02",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "🦴 Saúde",
+      "t": "Mia — ortopedia Joe DiMaggio HOJE às 2PM (Dr. Randolph Cohen)",
+      "why": "Baker's cyst no joelho esquerdo. Levar cartão Humana da Mia. Confirmar autorização da Dra. Marien antes de sair.",
+      "go": "tip"
+    },
+    {
+      "tag": "📣 Leads OPC",
+      "t": "2 novos leads via Facebook · Jannett Spence + Angelo Garcia",
+      "why": "Leads chegaram pelo anúncio — Matthew e Michael copiados. Resposta rápida nas primeiras horas converte mais.",
+      "go": "ads"
+    },
+    {
+      "tag": "⚠️ Pipeline",
+      "t": "OPC Media Sorter falhou 2× esta semana + content approvals pendentes",
+      "why": "Runs 46878738461 e 46575335659 falharam. Conteúdo em fila de aprovação parado. Verificar GitHub Actions antes do meio-dia.",
+      "go": "conteudo"
+    },
+    {
+      "tag": "📚 Exame RE",
+      "t": "Estudo Imobiliário Flórida — Rule 1 todo dia 8AM (não pular!)",
+      "why": "Curso Cameron Academy 63h ativo. Não fazer prova final online ainda — perde o upgrade de $146 pro Livestream. Checar progresso no Focus Board.",
+      "go": "iafim"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-02",
+        "top": true,
+        "t": "TDAH e Efeito Zeigarnik: Pare a Tarefa Antes do Fim para Começar Sem Atrito",
+        "resumo": "O Efeito Zeigarnik mostra que o cérebro mantém tarefas inacabadas 'ativas' na memória de trabalho. Para TDAH, isso vira ferramenta: encerre cada sessão no meio de uma etapa fácil — o próximo começo já está carregado, sem custo de ativação.",
+        "porque": "TDAH consome quase toda a energia na hora de reiniciar uma tarefa. Parar no meio (em vez de no fim de um bloco) mantém o estado carregado e reduz o atrito de retorno ao mínimo.",
+        "aplicar": "Ao encerrar qualquer sessão de trabalho, escreva exatamente: 'PRÓXIMA AÇÃO: [micro-passo específico]' e para ali. Quando voltar, o cérebro já retomou o estado da tarefa enquanto você estava ausente.",
+        "plano": "1) Escolha a tarefa que mais trava no reinício (exame RE, pipeline OPC) · 2) Na próxima sessão, pare 5 min antes do fim natural e escreva o micro-passo seguinte em post-it físico · 3) Teste por 3 dias — observe se o reinício fica mais rápido · 4) Aplique em todas as tarefas de alta resistência",
+        "fonte": {
+          "t": "Efeito Zeigarnik: por que seu cérebro não esquece o que você não terminou — NaPrática",
+          "u": "https://napratica.org.br/noticias/efeito-zeigarnik-por-que-seu-cerebro-nao-esquece-o-que-voce-nao-terminou"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-02",
+        "top": true,
+        "t": "Quesadilla Vegana de Feijão Preto — 15 Min, 1 Frigideira, Kid-Friendly",
+        "resumo": "Feijão preto temperado com cominho + queijo vegano derretido (opcional) em tortilla crocante. Pronto em 15 minutos, perfeito para o Caio e a Mia escolherem o próprio recheio.",
+        "porque": "Proteína completa do feijão preto, sem leite de vaca, sem peixe. Tortilla de milho = sem glúten. As crianças adoram montar e cortar os triângulos.",
+        "aplicar": "Faça 4 de uma vez na mesma frigideira — serve a família toda. Recheio extra vira wrap do almoço do dia seguinte.",
+        "plano": "1) Tortilla de trigo ou milho + 1 lata de feijão preto escorrido + cominho + alho em pó · 2) Frigideira quente — espalhe feijão + queijo vegano e dobre ao meio · 3) Toste 2-3 min cada lado até dourar · 4) Corte em triângulos e sirva com guacamole ou salsa",
+        "fonte": {
+          "t": "Vegan Black Bean Quesadillas — Picky Eater Blog",
+          "u": "https://pickyeaterblog.com/vegan-black-bean-quesadillas/"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-02",
+        "top": true,
+        "t": "SPOD (Spreadshirt) 2026: Fulfillment em 48h nos EUA, Bordado Real e Longline Feminina — 91+ Reviews Verificados",
+        "resumo": "SPOD é o braço de fulfillment da Spreadshirt. Produz nos EUA em até 48h. Women's Relaxed Fit T-Shirt a partir de ~$11,58 com 91 avaliações reais. Long Body Urban Tee para longline masculina. Sweatshirt premium com 4,5★ em 283 reviews.",
+        "porque": "Produção doméstica nos EUA = frete mais rápido e barato que concorrentes europeus. Spreadshirt tem infraestrutura própria de bordado — não terceiriza qualidade.",
+        "aplicar": "Crie conta grátis no Spreadshop, suba o design e peça sample da Women's Relaxed Fit com bordado. Compare toque e qualidade com Printful antes de escalar.",
+        "plano": "1) Acesse spod.com e explore catálogo de women's tees · 2) Escolha Women's Relaxed Fit (ID 1191) + Long Body Urban Tee para longline · 3) Peça 1 sample de cada com bordado e estampa DTG · 4) Compare reviews no Spreadshop vs concorrentes antes de migrar linha",
+        "fonte": {
+          "t": "Women's Relaxed Fit T-Shirt — Spreadshop",
+          "u": "https://spreadshop.com/products/detail/1191"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-02",
+        "top": true,
+        "t": "InVideo AI 2026 — Cole Roteiro ou Prompt → Vídeo Pronto com B-Roll, Voz e Legendas para Reels em 5 Minutos",
+        "resumo": "InVideo AI converte texto ou prompt em vídeo vertical 9:16 otimizado para Instagram Reels. Inclui B-roll de banco de imagens, narração em IA e legendas automáticas. Ferramenta indicada em comparativos de 2026 como top opção para criadores solo.",
+        "porque": "Elimina edição manual: você descreve o vídeo (ou cola o roteiro) e a IA monta tudo com assets licenciados. Formato 9:16 nativo = zero recorte para Reels.",
+        "aplicar": "Funciona para o pipeline de news Brasil ou conteúdo OPC: descreva o tema em 2 frases, escolha tom e estilo, e o Reel sai pronto para aprovação.",
+        "plano": "1) Acesse invideo.io e clique em 'AI Video' → 'Instagram Reels' · 2) Cole roteiro ou escreva prompt: 'Create a 30s Reel about [tema] for [marca]' · 3) Ajuste B-roll e música no editor · 4) Baixe e publique ou salve no pipeline de aprovação OPC/News",
+        "fonte": {
+          "t": "Instagram Reels Maker — InVideo AI",
+          "u": "https://invideo.io/make/instagram-reels-maker/"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-02",
+        "top": true,
+        "t": "ZSky AI 2026 — Fotos do Canteiro → Vídeo Profissional para Instagram: Feito para Contratistas Sem Equipe",
+        "resumo": "ZSky AI transforma fotos de progresso de obra em vídeos de projeto para Instagram sem equipe de produção — feita especificamente para construtoras e contratistas. Upload de fotos, escolha de template, exporta em 9:16 pronto para publicar.",
+        "porque": "OPC já tem fotos do canteiro. Transformá-las em vídeo de showcase atrai leads e demonstra autoridade sem videógrafo. Concorrentes sem esse conteúdo perdem visibilidade.",
+        "aplicar": "Tire 5-8 fotos de progresso no próximo job, crie o vídeo de projeto no ZSky, publique no Instagram com legenda de antes/depois. Replicável por qualquer job.",
+        "plano": "1) Acesse zsky.ai e crie conta · 2) Faça upload das fotos mais recentes de um job OPC · 3) Escolha template 'Project Showcase' ou 'Before & After' · 4) Exporte em vertical 9:16 e agende no Instagram",
+        "fonte": {
+          "t": "AI Video for Construction Companies: Project Showcases and Marketing That Win Contracts — ZSky AI",
+          "u": "https://zsky.ai/blog/ai-video-for-construction-companies"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-02",
+        "top": true,
+        "t": "QUAD 2026 — EUA, Japão, Índia e Austrália: A Aliança Que Freou o Avanço Chinês no Indo-Pacífico",
+        "resumo": "O QUAD (Quadrilateral Security Dialogue) realizou cúpula de líderes em Manila em novembro de 2026. Não é aliança militar formal, mas produz efeitos similares: coordenação em minerais críticos, construção de porto em Fiji e postura naval frente à China.",
+        "porque": "Entender o QUAD é entender a grande pauta de 2026: quem controla o Indo-Pacífico controla as rotas de comércio que conectam EUA, Europa e Ásia. A China chama o grupo de 'OTAN Asiática'.",
+        "aplicar": "Ângulo para pauta: por que Trump participa do QUAD mesmo tentando aproximação com a China? A tensão entre comércio e segurança estratégica é o coração da geopolítica atual.",
+        "plano": "1) Conceito central: Indo-Pacífico = zona onde China quer dominar rotas marítimas e minerais · 2) QUAD = resposta não-formal: democracias da Ásia + EUA · 3) Cúpula Nov/2026: porto em Fiji, minerais críticos, posicionamento vs. China e Irã · 4) Pauta: 'O QUAD ainda importa ou Trump está minando a aliança?'",
+        "fonte": {
+          "t": "Quad Leaders' Summit Joint Press Release — White House (Nov 2026)",
+          "u": "https://whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-02",
+        "top": true,
+        "t": "LSA → Performance Max 2026: Google Migra Leads de Contratistas para PMax — O Que Preparar Agora",
+        "resumo": "Google está migrando Local Services Ads (LSA) para campanhas Performance Max com meta pay-per-lead desde agosto de 2026. Para contratistas como OPC, o dashboard antigo some e tudo passa para o Google Ads. CPL pode cair 30-50%, mas qualidade do lead piora.",
+        "porque": "Se OPC usa LSA, a migração acontece automaticamente. Sem ação proativa agora, perde histórico de relatórios e controle de lances manuais — sem volta.",
+        "aplicar": "Antes da migração: exporte TODOS os relatórios históricos do dashboard LSA. Depois da migração: ajuste o Target CPA no Google Ads para qualificar melhor os leads recebidos.",
+        "plano": "1) Entre no painel LSA e exporte relatórios históricos de leads agora · 2) Verifique se a conta OPC já foi migrada para PMax no Google Ads · 3) Configure meta de pay-per-lead com CPA realista (use histórico como referência) · 4) Monitore qualidade de lead na primeira semana — ajuste filtros de serviço se necessário",
+        "fonte": {
+          "t": "Local Services Ads transition to Performance Max campaigns — Google Support",
+          "u": "https://support.google.com/google-ads/answer/17213585"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-02",
+        "top": true,
+        "t": "Coze 2026 (ByteDance): Monte Agente IA com Memória, Plugins e Multi-Step em Minutos — Gratuito, Roda Hoje",
+        "resumo": "Coze é a plataforma de agentes IA da ByteDance com interface visual drag-and-drop. Descreva o que o agente deve fazer, adicione plugins (web search, código, APIs), conecte base de conhecimento e publique. Plano gratuito: 1.000 execuções/mês. Open-source disponível (Coze Studio).",
+        "porque": "Diferente de chatbots simples, Coze executa planos multi-etapa autonomamente: pesquisa na web, roda código, chama APIs e decide o próximo passo sozinho. Mais rápido que n8n para casos sem servidor próprio.",
+        "aplicar": "Crie um agente que monitora Instagram de concorrentes de OPC, extrai posts com mais engajamento e envia resumo semanal por email — sem código, em 20 minutos.",
+        "plano": "1) Acesse coze.com e crie conta gratuita · 2) Clique em 'Create Bot' e descreva o objetivo em linguagem natural · 3) Adicione plugin de web search + plugin de email ou webhook · 4) Teste o agente, ajuste o prompt de sistema e publique via API ou embed no site OPC",
+        "fonte": {
+          "t": "Coze Review 2026: Login, AI, App, Free Plan — Nubia Page",
+          "u": "https://nubiapage.com/coze-review-in-2026-login-ai-app-free-plan-website-user-experience-and-faqs/"
+        },
+        "video": { "t": "", "u": "" }
+      }
+    ]
+  }
+}

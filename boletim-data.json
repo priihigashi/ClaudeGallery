@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "URGENTE HOJE",
-      "t": "Deadline de hoje: portal FAU/Caio",
-      "why": "Inscrição da escola de Caio tem prazo final 1º de dezembro — confirme que todos os itens da checklist mostram ✓ antes das 23h59",
+      "tag": "🦴 Saúde",
+      "t": "Mia — ortopedia Joe DiMaggio HOJE às 2PM (Dr. Randolph Cohen)",
+      "why": "Baker's cyst no joelho esquerdo. Levar cartão Humana da Mia. Confirmar autorização da Dra. Marien antes de sair.",
       "go": "tip"
     },
     {
-      "tag": "PIPELINES FALHARAM",
-      "t": "OPC Media Sorter + ads_pulse.yml em erro",
-      "why": "Dois GitHub Actions falharam nesta semana: o sorter de mídia da OPC e o pulse de ads — revise os logs e reative antes de perder dados",
+      "tag": "📣 Leads OPC",
+      "t": "2 novos leads via Facebook · Jannett Spence + Angelo Garcia",
+      "why": "Leads chegaram pelo anúncio — Matthew e Michael copiados. Resposta rápida nas primeiras horas converte mais.",
       "go": "ads"
     },
     {
-      "tag": "REAL ESTATE",
-      "t": "Curso Florida 63h — Regra 1 do dia",
-      "why": "O calendário bloqueou 8h–10h para o pré-licenciamento; hoje é dia de estudo antes de tudo",
-      "go": "geo"
+      "tag": "⚠️ Pipeline",
+      "t": "OPC Media Sorter falhou 2× esta semana + content approvals pendentes",
+      "why": "Runs 46878738461 e 46575335659 falharam. Conteúdo em fila de aprovação parado. Verificar GitHub Actions antes do meio-dia.",
+      "go": "conteudo"
     },
     {
-      "tag": "NEGÓCIO",
-      "t": "OPC Ads Weekly + Pipeline Report disponíveis",
-      "why": "Dois relatórios chegaram hoje — boa hora para revisar performance da semana antes de agir",
-      "go": "ads"
+      "tag": "📚 Exame RE",
+      "t": "Estudo Imobiliário Flórida — Rule 1 todo dia 8AM (não pular!)",
+      "why": "Curso Cameron Academy 63h ativo. Não fazer prova final online ainda — perde o upgrade de $146 pro Livestream. Checar progresso no Focus Board.",
+      "go": "iafim"
     }
   ],
   "history": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,130 +37,130 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-01",
+        "id": "tip-2026-12-02",
         "top": true,
-        "t": "Body Doubling para TDAH — Trabalhe ao Lado de Alguém (Mesmo Online) e Dê o Start",
-        "resumo": "Body doubling é ter outra pessoa presente enquanto você trabalha — seja em vídeo, num café ou via app. Para TDAH, a presença externa funciona como âncora executiva: o cérebro que trava sozinho arranca quando há um 'witness'. Apps como Focusmate e FocusSpace conectam você a um estranho por 25–50 min de co-trabalho virtual — gratuito e instantâneo.",
-        "porque": "TDAH não é falta de vontade — é falta de ativação. O body doubling ativa o córtex pré-frontal via pressão social leve, sem precisar de nenhum app complicado ou técnica elaborada. Funciona especialmente em tarefas de baixo prazer/alto esforço (exatamente o tipo que você evita).",
-        "aplicar": "Abra o Focusmate (focusmate.com), agende uma sessão de 50 min, diga em 1 frase o que vai fazer — e faça. Repita toda vez que travar em uma tarefa difícil.",
-        "plano": "1) Crie conta grátis no Focusmate ou FocusSpace · 2) Agende uma sessão para a primeira tarefa difícil do dia · 3) Na sessão, declare a tarefa em voz alta por 15 segundos · 4) Trabalhe em silêncio até o timer acabar — o check-out em voz alta é o fechamento",
+        "t": "TDAH e Efeito Zeigarnik: Pare a Tarefa Antes do Fim para Começar Sem Atrito",
+        "resumo": "O Efeito Zeigarnik mostra que o cérebro mantém tarefas inacabadas 'ativas' na memória de trabalho. Para TDAH, isso vira ferramenta: encerre cada sessão no meio de uma etapa fácil — o próximo começo já está carregado, sem custo de ativação.",
+        "porque": "TDAH consome quase toda a energia na hora de reiniciar uma tarefa. Parar no meio (em vez de no fim de um bloco) mantém o estado carregado e reduz o atrito de retorno ao mínimo.",
+        "aplicar": "Ao encerrar qualquer sessão de trabalho, escreva exatamente: 'PRÓXIMA AÇÃO: [micro-passo específico]' e para ali. Quando voltar, o cérebro já retomou o estado da tarefa enquanto você estava ausente.",
+        "plano": "1) Escolha a tarefa que mais trava no reinício (exame RE, pipeline OPC) · 2) Na próxima sessão, pare 5 min antes do fim natural e escreva o micro-passo seguinte em post-it físico · 3) Teste por 3 dias — observe se o reinício fica mais rápido · 4) Aplique em todas as tarefas de alta resistência",
         "fonte": {
-          "t": "Understood — Body doubling for ADHD: What it is and how it works",
-          "u": "https://www.understood.org/en/articles/body-doubling-for-adhd-what-it-is-and-how-it-works"
+          "t": "Efeito Zeigarnik: por que seu cérebro não esquece o que você não terminou — NaPrática",
+          "u": "https://napratica.org.br/noticias/efeito-zeigarnik-por-que-seu-cerebro-nao-esquece-o-que-voce-nao-terminou"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-01",
+        "id": "receita-2026-12-02",
         "top": true,
-        "t": "Cuscuz Marroquino Vegano com Grão-de-Bico e Legumes Assados — Elaborado, 45 Min, Kid-Friendly",
-        "resumo": "Cuscuz marroquino hidratado em caldo de legumes temperado (cominho, açafrão, canela), com grão-de-bico crocante assado no forno e legumes caramelizados (abobrinha, cenoura, pimentão vermelho). Finalizado com hortelã fresca e castanha-de-caju tostada. Sem leite de vaca, sem manteiga, 100% vegano. Rende 4 porções.",
-        "porque": "Pronto em 45 min com 1 forma no forno e 1 tigela. O grão-de-bico assado vira proteína e textura. O cuscuz hidrata em 5 min de água quente — sem fogão. Crianças adoram o sabor levemente adocicado das especiarias e as cores vibrantes do prato.",
-        "aplicar": "Hidrate 2 xíc de cuscuz marroquino em 2 xíc de caldo de legumes quente + azeite + sal + cominho. Asse os legumes + grão-de-bico com azeite, cominho e páprica a 220°C por 25 min. Monte e sirva com hortelã.",
-        "plano": "1) Pré-aqueça o forno a 220°C e corte abobrinha, cenoura e pimentão em cubos · 2) Tempere os legumes + grão-de-bico (escorrido) com azeite, cominho, páprica defumada, sal — asse 25 min virando na metade · 3) Despeje caldo de legumes fervente sobre o cuscuz na tigela, cubra 5 min, solte com garfo · 4) Monte: cuscuz → legumes → castanha-de-caju → hortelã fresca",
+        "t": "Quesadilla Vegana de Feijão Preto — 15 Min, 1 Frigideira, Kid-Friendly",
+        "resumo": "Feijão preto temperado com cominho + queijo vegano derretido (opcional) em tortilla crocante. Pronto em 15 minutos, perfeito para o Caio e a Mia escolherem o próprio recheio.",
+        "porque": "Proteína completa do feijão preto, sem leite de vaca, sem peixe. Tortilla de milho = sem glúten. As crianças adoram montar e cortar os triângulos.",
+        "aplicar": "Faça 4 de uma vez na mesma frigideira — serve a família toda. Recheio extra vira wrap do almoço do dia seguinte.",
+        "plano": "1) Tortilla de trigo ou milho + 1 lata de feijão preto escorrido + cominho + alho em pó · 2) Frigideira quente — espalhe feijão + queijo vegano e dobre ao meio · 3) Toste 2-3 min cada lado até dourar · 4) Corte em triângulos e sirva com guacamole ou salsa",
         "fonte": {
-          "t": "Catracalivre — Cuscuz marroquino com legumes e grão-de-bico",
-          "u": "https://catracalivre.com.br/noticias/cuscuz-marroquino-com-legumes-e-grao-de-bico-uma-receita-que-combina-caldo-aromatico-vegetais-e-graos-soltos-para-variar-o-acompanhamento-do-almoco/"
+          "t": "Vegan Black Bean Quesadillas — Picky Eater Blog",
+          "u": "https://pickyeaterblog.com/vegan-black-bean-quesadillas/"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-01",
+        "id": "merch-2026-12-02",
         "top": true,
-        "t": "Printful 2026 — O Padrão Ouro do POD: Bordado Premium In-House, 7.500+ Avaliações Reais",
-        "resumo": "Printful é o POD com maior reputação de bordado real do mercado — toda a produção é feita in-house (máquinas, digitizers e QC próprios), sem terceiros. Integra com Shopify, Etsy, WooCommerce e mais. Mais de 7.500 avaliações no Trustpilot. Catálogo inclui tees femininas — verifique opções longline no catálogo deles.",
-        "porque": "Se qualidade de bordado é a prioridade, Printful é a referência do setor segundo reviews independentes de 2026. Produção centralizada = consistência. Nenhum fornecedor terceiro na cadeia = menos variação de qualidade entre pedidos.",
-        "aplicar": "Acesse printful.com, use o Product Catalog > Women > T-shirts para verificar modelos disponíveis. Peça um sample antes de lançar para avaliar o bordado na prática.",
-        "plano": "1) Crie conta grátis em printful.com e conecte sua loja (Shopify ou Etsy) · 2) No catálogo, filtre Women > T-shirts e veja os modelos compatíveis com bordado · 3) Crie um design simples e peça 1 sample ($10–20) para testar a qualidade real · 4) Compare com o sample de outra plataforma antes de decidir onde lançar",
+        "t": "SPOD (Spreadshirt) 2026: Fulfillment em 48h nos EUA, Bordado Real e Longline Feminina — 91+ Reviews Verificados",
+        "resumo": "SPOD é o braço de fulfillment da Spreadshirt. Produz nos EUA em até 48h. Women's Relaxed Fit T-Shirt a partir de ~$11,58 com 91 avaliações reais. Long Body Urban Tee para longline masculina. Sweatshirt premium com 4,5★ em 283 reviews.",
+        "porque": "Produção doméstica nos EUA = frete mais rápido e barato que concorrentes europeus. Spreadshirt tem infraestrutura própria de bordado — não terceiriza qualidade.",
+        "aplicar": "Crie conta grátis no Spreadshop, suba o design e peça sample da Women's Relaxed Fit com bordado. Compare toque e qualidade com Printful antes de escalar.",
+        "plano": "1) Acesse spod.com e explore catálogo de women's tees · 2) Escolha Women's Relaxed Fit (ID 1191) + Long Body Urban Tee para longline · 3) Peça 1 sample de cada com bordado e estampa DTG · 4) Compare reviews no Spreadshop vs concorrentes antes de migrar linha",
         "fonte": {
-          "t": "POD Vector — The Complete Printful Review: Quality, Fulfillment and Profitability",
-          "u": "https://podvector.ai/articles/printful/reviews/the-complete-printful-review-quality-fulfillment-and-profitability"
+          "t": "Women's Relaxed Fit T-Shirt — Spreadshop",
+          "u": "https://spreadshop.com/products/detail/1191"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-01",
+        "id": "conteudo-2026-12-02",
         "top": true,
-        "t": "Descript 2026 — Edite Vídeo Editando Texto: o Roteiro Vira a Timeline e a IA Faz o Resto",
-        "resumo": "Descript transcreve seu vídeo automaticamente e te deixa editar como um documento de texto. Apague uma palavra no texto → o trecho do vídeo some. Cole parágrafos → reordena os clipes. O Underlord (IA co-editor) gera rough cuts, remove pausas e vícios de linguagem, cria clipes curtos para Reels e adiciona legendas automáticas — sem linha do tempo tradicional. Nota 4.6/5 no G2 com 893 avaliações.",
-        "porque": "Para criadores que detestam edição frame a frame, o Descript elimina a curva de aprendizado. Ideal para conteúdo falado (voz over, tutoriais, entrevistas, reels com narração). Gera B-roll com IA quando o footage não é suficiente.",
-        "aplicar": "Arraste o vídeo no Descript, espere a transcrição (1–2 min), apague as hesitações no texto, peça ao Underlord 'crie 3 clipes de 60s para Instagram' e exporte direto.",
-        "plano": "1) Crie conta em descript.com (plano gratuito disponível) e grave ou importe 1 vídeo · 2) Edite a transcrição: delete palavras e pausas diretamente no texto · 3) Acione o Underlord → 'Create short clips' para gerar versões de Reels automaticamente · 4) Adicione legendas automáticas com 1 clique e exporte em 9:16 para Instagram",
+        "t": "InVideo AI 2026 — Cole Roteiro ou Prompt → Vídeo Pronto com B-Roll, Voz e Legendas para Reels em 5 Minutos",
+        "resumo": "InVideo AI converte texto ou prompt em vídeo vertical 9:16 otimizado para Instagram Reels. Inclui B-roll de banco de imagens, narração em IA e legendas automáticas. Ferramenta indicada em comparativos de 2026 como top opção para criadores solo.",
+        "porque": "Elimina edição manual: você descreve o vídeo (ou cola o roteiro) e a IA monta tudo com assets licenciados. Formato 9:16 nativo = zero recorte para Reels.",
+        "aplicar": "Funciona para o pipeline de news Brasil ou conteúdo OPC: descreva o tema em 2 frases, escolha tom e estilo, e o Reel sai pronto para aprovação.",
+        "plano": "1) Acesse invideo.io e clique em 'AI Video' → 'Instagram Reels' · 2) Cole roteiro ou escreva prompt: 'Create a 30s Reel about [tema] for [marca]' · 3) Ajuste B-roll e música no editor · 4) Baixe e publique ou salve no pipeline de aprovação OPC/News",
         "fonte": {
-          "t": "Descript — AI Video Editor",
-          "u": "https://www.descript.com/video-editing"
+          "t": "Instagram Reels Maker — InVideo AI",
+          "u": "https://invideo.io/make/instagram-reels-maker/"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-01",
+        "id": "obra-2026-12-02",
         "top": true,
-        "t": "Planner 5D AI Studio 2026 — Planta Baixa + Render 3D Publicável no Instagram em Minutos, Sem Software",
-        "resumo": "Planner 5D lançou o AI Studio: gere concepts de design de interiores, plante layouts, ambie cômodos e produza renders fotorrealistas direto no browser ou app — sem CAD, sem instalação. O Copilot sugere mobiliário, materiais e edits enquanto você desenha. Resultado exportável em imagem de alta resolução para posts de antes/depois no Instagram.",
-        "porque": "Para a Oak Park Construction mostrar projetos de reforma no Instagram, o Planner 5D entrega renders profissionais sem contratar designer. O formato antes (foto real) → depois (render 3D) é altamente engajável e fácil de replicar para cada projeto.",
-        "aplicar": "Fotografe o cômodo atual, suba no Planner 5D, use o AI Room Decorator para aplicar o estilo desejado, exporte o render e monte o carrossel antes/depois.",
-        "plano": "1) Acesse planner5d.com/use/ai-room-decorator e faça upload da foto do cômodo · 2) Escolha estilo (moderno, industrial, escandinavo) e deixe a IA redesenhar o espaço · 3) Ajuste com o Copilot: troque cores, peças de mobília, iluminação · 4) Exporte em alta resolução e monte carrossel 'Antes x Depois' para o Instagram da Oak Park",
+        "t": "ZSky AI 2026 — Fotos do Canteiro → Vídeo Profissional para Instagram: Feito para Contratistas Sem Equipe",
+        "resumo": "ZSky AI transforma fotos de progresso de obra em vídeos de projeto para Instagram sem equipe de produção — feita especificamente para construtoras e contratistas. Upload de fotos, escolha de template, exporta em 9:16 pronto para publicar.",
+        "porque": "OPC já tem fotos do canteiro. Transformá-las em vídeo de showcase atrai leads e demonstra autoridade sem videógrafo. Concorrentes sem esse conteúdo perdem visibilidade.",
+        "aplicar": "Tire 5-8 fotos de progresso no próximo job, crie o vídeo de projeto no ZSky, publique no Instagram com legenda de antes/depois. Replicável por qualquer job.",
+        "plano": "1) Acesse zsky.ai e crie conta · 2) Faça upload das fotos mais recentes de um job OPC · 3) Escolha template 'Project Showcase' ou 'Before & After' · 4) Exporte em vertical 9:16 e agende no Instagram",
         "fonte": {
-          "t": "Planner 5D — Introducing AI Studio: A Smarter Way to Design",
-          "u": "https://planner5d.com/blog/ai-studio-interior-design-workflow/"
+          "t": "AI Video for Construction Companies: Project Showcases and Marketing That Win Contracts — ZSky AI",
+          "u": "https://zsky.ai/blog/ai-video-for-construction-companies"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-01",
+        "id": "geo-2026-12-02",
         "top": true,
-        "t": "Ártico 2026 — China Abre Rota Marítima China-Europa em 20 Dias: Quem Controla o Gelo Controla o Comércio",
-        "resumo": "Em agosto de 2026, duas empresas chinesas (Sea Legend e Haijie Shipping) lançaram rotas container pela Rota do Mar do Norte — de China para Rotterdam em ~20 dias, metade do tempo da rota pelo Suez. A Rússia controla o acesso à rota e China já detém ~30% do projeto Yamal LNG no Ártico russo. Com o gelo derretendo, a corrida por recursos e rotas cria uma nova linha de tensão EUA-Europa vs. Rússia-China.",
-        "porque": "Quem controla as rotas controla os preços. A Nova Rota da Seda Ártica é o maior atalho comercial desde a abertura do Canal de Suez. Para pauta: impactos nos fretes globais, dependência energética da Europa, e o papel da Rússia como guardião da rota vs. suas sanções ocidentais.",
-        "aplicar": "Acompanhe reportagens do Al Jazeera sobre as novas rotas container árticas. Para pauta de news: 'Quem lucra com o degelo do Ártico?' é um ângulo altamente compartilhável.",
-        "plano": "1) Leia o artigo do Al Jazeera de agosto de 2026 sobre a rota ártica China-Europa · 2) Mapeie o conceito: Rota do Mar do Norte (NSR) = Rússia controla, China usa, Ocidente tenta regularizar · 3) Produza pauta: frete -50%, dependência da Europa, Bering como ponto vulnerável · 4) Monte carrossel: 'O novo atalho que a China abriu enquanto o mundo olhava pro Oriente Médio'",
+        "t": "QUAD 2026 — EUA, Japão, Índia e Austrália: A Aliança Que Freou o Avanço Chinês no Indo-Pacífico",
+        "resumo": "O QUAD (Quadrilateral Security Dialogue) realizou cúpula de líderes em Manila em novembro de 2026. Não é aliança militar formal, mas produz efeitos similares: coordenação em minerais críticos, construção de porto em Fiji e postura naval frente à China.",
+        "porque": "Entender o QUAD é entender a grande pauta de 2026: quem controla o Indo-Pacífico controla as rotas de comércio que conectam EUA, Europa e Ásia. A China chama o grupo de 'OTAN Asiática'.",
+        "aplicar": "Ângulo para pauta: por que Trump participa do QUAD mesmo tentando aproximação com a China? A tensão entre comércio e segurança estratégica é o coração da geopolítica atual.",
+        "plano": "1) Conceito central: Indo-Pacífico = zona onde China quer dominar rotas marítimas e minerais · 2) QUAD = resposta não-formal: democracias da Ásia + EUA · 3) Cúpula Nov/2026: porto em Fiji, minerais críticos, posicionamento vs. China e Irã · 4) Pauta: 'O QUAD ainda importa ou Trump está minando a aliança?'",
         "fonte": {
-          "t": "Al Jazeera — Can China's new Arctic sea route to Europe replace Middle East chokepoints?",
-          "u": "https://www.aljazeera.com/news/2026/8/17/can-chinas-new-arctic-sea-route-to-europe-replace-middle-east-chokepoints"
+          "t": "Quad Leaders' Summit Joint Press Release — White House (Nov 2026)",
+          "u": "https://whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-01",
+        "id": "ads-2026-12-02",
         "top": true,
-        "t": "Google Demand Gen 2026 — Display Aposentado: Seus Próximos Anúncios Visuais Vivem Aqui (YouTube + Discover + Gmail)",
-        "resumo": "Google encerrou as campanhas Display standalone em 2026 — toda criação nova de anúncios visuais vai para Demand Gen. O formato roda em YouTube, YouTube Shorts, Discover, Gmail e Maps. O diferencial: você sobe imagens e vídeos e a IA do Google gera variações otimizadas automaticamente. Em setembro de 2026 estreou o 'Business Agent for YouTube Ads' — espectadores conversam com IA durante o anúncio.",
-        "porque": "Quem ainda usa Display clássico vai ser migrado compulsoriamente. Demand Gen tem alcance maior (YouTube Shorts é o novo rei do topo de funil) e IA nativa para gerar vídeos do zero a partir dos seus assets. Para OPC, é o formato certo para conteúdo de reforma que converte leads.",
-        "aplicar": "No Google Ads, crie nova campanha > Demand Gen. Suba 3–5 imagens de projetos da OPC + 1 vídeo de 15s. Ative a geração automática de vídeos com IA para maximizar formatos.",
-        "plano": "1) Acesse o Google Ads e crie uma campanha Demand Gen (não Display) · 2) Suba assets visuais: imagens de projetos da OPC antes/depois + vídeo curto · 3) Ative 'auto-generated video ads' para a IA criar variações em múltiplos formatos · 4) Defina audiência por intenção (pessoas pesquisando reforma, construção) e ajuste após 7 dias de dados",
+        "t": "LSA → Performance Max 2026: Google Migra Leads de Contratistas para PMax — O Que Preparar Agora",
+        "resumo": "Google está migrando Local Services Ads (LSA) para campanhas Performance Max com meta pay-per-lead desde agosto de 2026. Para contratistas como OPC, o dashboard antigo some e tudo passa para o Google Ads. CPL pode cair 30-50%, mas qualidade do lead piora.",
+        "porque": "Se OPC usa LSA, a migração acontece automaticamente. Sem ação proativa agora, perde histórico de relatórios e controle de lances manuais — sem volta.",
+        "aplicar": "Antes da migração: exporte TODOS os relatórios históricos do dashboard LSA. Depois da migração: ajuste o Target CPA no Google Ads para qualificar melhor os leads recebidos.",
+        "plano": "1) Entre no painel LSA e exporte relatórios históricos de leads agora · 2) Verifique se a conta OPC já foi migrada para PMax no Google Ads · 3) Configure meta de pay-per-lead com CPA realista (use histórico como referência) · 4) Monitore qualidade de lead na primeira semana — ajuste filtros de serviço se necessário",
         "fonte": {
-          "t": "Google Ads Help — About Demand Gen campaigns",
-          "u": "https://support.google.com/google-ads/answer/13695777"
+          "t": "Local Services Ads transition to Performance Max campaigns — Google Support",
+          "u": "https://support.google.com/google-ads/answer/17213585"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-01",
+        "id": "iafim-2026-12-02",
         "top": true,
-        "t": "CrewAI 2026 — Crie Times de Agentes IA com Papéis Reais: Pesquisador, Analista, Redator — 57k Stars no GitHub",
-        "resumo": "CrewAI é um framework open-source em Python para orquestrar times de agentes IA com papéis definidos. Você cria um 'Crew' com um Pesquisador (busca info), um Analista (interpreta) e um Redator (escreve) — cada agente tem papel, objetivo e backstory. Eles executam tasks em sequência ou em paralelo, compartilhando contexto. 57k estrelas no GitHub, versão v1.15 em produção.",
-        "porque": "Diferente de agentes únicos, o CrewAI resolve tarefas complexas dividindo responsabilidades. Um agente não precisa fazer tudo — a 'crew' colabora como uma equipe humana. Ideal para pipelines de pesquisa, geração de conteúdo multi-etapa, qualificação de leads e análise de dados recorrente.",
-        "aplicar": "Instale com `pip install crewai`, defina 3 agentes (papéis + objetivos), crie 3 tasks encadeadas e execute o Crew. Para não-coder: use o CrewAI Studio (interface visual) em crewai.com.",
-        "plano": "1) Acesse docs.crewai.com e instale via pip install crewai · 2) Defina seu caso de uso (ex: pesquisar concorrentes, escrever relatório semanal) · 3) Crie os agentes com papéis reais (researcher, writer, reviewer) e encadeie as tasks · 4) Execute, avalie o output e ajuste os goals — adicione tools (web search, file read) conforme precisar",
+        "t": "Coze 2026 (ByteDance): Monte Agente IA com Memória, Plugins e Multi-Step em Minutos — Gratuito, Roda Hoje",
+        "resumo": "Coze é a plataforma de agentes IA da ByteDance com interface visual drag-and-drop. Descreva o que o agente deve fazer, adicione plugins (web search, código, APIs), conecte base de conhecimento e publique. Plano gratuito: 1.000 execuções/mês. Open-source disponível (Coze Studio).",
+        "porque": "Diferente de chatbots simples, Coze executa planos multi-etapa autonomamente: pesquisa na web, roda código, chama APIs e decide o próximo passo sozinho. Mais rápido que n8n para casos sem servidor próprio.",
+        "aplicar": "Crie um agente que monitora Instagram de concorrentes de OPC, extrai posts com mais engajamento e envia resumo semanal por email — sem código, em 20 minutos.",
+        "plano": "1) Acesse coze.com e crie conta gratuita · 2) Clique em 'Create Bot' e descreva o objetivo em linguagem natural · 3) Adicione plugin de web search + plugin de email ou webhook · 4) Teste o agente, ajuste o prompt de sistema e publique via API ou embed no site OPC",
         "fonte": {
-          "t": "IBM Think — What is crewAI?",
-          "u": "https://www.ibm.com/think/topics/crew-ai"
+          "t": "Coze Review 2026: Login, AI, App, Free Plan — Nubia Page",
+          "u": "https://nubiapage.com/coze-review-in-2026-login-ai-app-free-plan-website-user-experience-and-faqs/"
         },
-        "video": {"t": "", "u": ""}
+        "video": { "t": "", "u": "" }
       }
     ]
   }
