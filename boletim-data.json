@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "🦴 Saúde",
-      "t": "Mia — ortopedia Joe DiMaggio HOJE às 2PM (Dr. Randolph Cohen)",
-      "why": "Baker's cyst no joelho esquerdo. Levar cartão Humana da Mia. Confirmar autorização da Dra. Marien antes de sair.",
+      "tag": "🦷 Dentista Hoje",
+      "t": "Caio + Mia — Izzy's Kidz Dentistry 10AM",
+      "why": "Caio perdeu o 1º dente e tem outro dente atrás pra verificar (possível quebrado). Mia tem limpeza de rotina. Levar Medicaid IDs dos dois. Tel (954) 406-8800. 2323 NE 26th Ave, Pompano Beach.",
       "go": "tip"
     },
     {
-      "tag": "📣 Leads OPC",
-      "t": "2 novos leads via Facebook · Jannett Spence + Angelo Garcia",
-      "why": "Leads chegaram pelo anúncio — Matthew e Michael copiados. Resposta rápida nas primeiras horas converte mais.",
-      "go": "ads"
-    },
-    {
-      "tag": "⚠️ Pipeline",
-      "t": "OPC Media Sorter falhou 2× esta semana + content approvals pendentes",
-      "why": "Runs 46878738461 e 46575335659 falharam. Conteúdo em fila de aprovação parado. Verificar GitHub Actions antes do meio-dia.",
+      "tag": "🔄 Pipeline de Conteúdo",
+      "t": "yt-dlp cookies precisam de refresh bi-semanal — ação de 5 min",
+      "why": "Email de alerta chegou: renovação bi-semanal de cookies pendente. Sem isso, o pipeline de captura de vídeos para News Brasil pode travar silenciosamente na próxima run.",
       "go": "conteudo"
     },
     {
-      "tag": "📚 Exame RE",
-      "t": "Estudo Imobiliário Flórida — Rule 1 todo dia 8AM (não pular!)",
-      "why": "Curso Cameron Academy 63h ativo. Não fazer prova final online ainda — perde o upgrade de $146 pro Livestream. Checar progresso no Focus Board.",
+      "tag": "💳 Retell AI — 2 faturas",
+      "t": "Dois recibos Stripe Retell AI chegaram esta semana — verificar no Tiller",
+      "why": "Cobranças em 11-25 e 12-02. No finance check de 10h: confirmar quanto está sendo cobrado, em qual cartão e se o uso do agente de voz está registrado na planilha de AI charges.",
       "go": "iafim"
+    },
+    {
+      "tag": "📊 Weekly Pipeline Report",
+      "t": "Relatório semanal OPC disponível — semana de 2026-12-01",
+      "why": "O relatório chegou hoje. Revisar performance antes de ajustar campanhas — especialmente com a migração LSA→PMax em andamento. Comparar CPL desta semana com a anterior.",
+      "go": "ads"
     }
   ],
   "history": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,128 +37,128 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-02",
+        "id": "tip-2026-12-03",
         "top": true,
-        "t": "TDAH e Efeito Zeigarnik: Pare a Tarefa Antes do Fim para Começar Sem Atrito",
-        "resumo": "O Efeito Zeigarnik mostra que o cérebro mantém tarefas inacabadas 'ativas' na memória de trabalho. Para TDAH, isso vira ferramenta: encerre cada sessão no meio de uma etapa fácil — o próximo começo já está carregado, sem custo de ativação.",
-        "porque": "TDAH consome quase toda a energia na hora de reiniciar uma tarefa. Parar no meio (em vez de no fim de um bloco) mantém o estado carregado e reduz o atrito de retorno ao mínimo.",
-        "aplicar": "Ao encerrar qualquer sessão de trabalho, escreva exatamente: 'PRÓXIMA AÇÃO: [micro-passo específico]' e para ali. Quando voltar, o cérebro já retomou o estado da tarefa enquanto você estava ausente.",
-        "plano": "1) Escolha a tarefa que mais trava no reinício (exame RE, pipeline OPC) · 2) Na próxima sessão, pare 5 min antes do fim natural e escreva o micro-passo seguinte em post-it físico · 3) Teste por 3 dias — observe se o reinício fica mais rápido · 4) Aplique em todas as tarefas de alta resistência",
+        "t": "Time Blindness no TDAH: Seu Cérebro Não Sente o Tempo Passar — Timer Visual Como Âncora Cognitiva",
+        "resumo": "TDAH não é preguiça — é cegueira temporal neurológica. O cérebro TDAH literalmente não processa o tempo decorrendo da mesma forma que cérebros neurotípicos. A solução: tornar o tempo visível com um timer que mostra quanto resta (não só um alarme que toca). O Time Timer usa um disco vermelho que encolhe conforme o tempo passa — sem matemática mental, sem ansiedade de relógio.",
+        "porque": "Já perdeu 3 horas achando que passaram 20 minutos? Isso é time blindness real. Sem âncora visual, o cérebro TDAH vive num 'eterno presente' onde o futuro não existe como realidade urgente. Um timer visual externaliza o tempo como barra de progresso — algo que o cérebro consegue processar em tempo real.",
+        "aplicar": "Coloque um timer visual em cima da mesa onde você trabalha (ou use o app Time Timer no celular). Sempre que iniciar uma tarefa com prazo — estudo RE, sessão de conteúdo, compromisso médico — configure o timer ANTES de começar. O disco vermelho encolhendo cria urgência visual sem alarme.",
+        "plano": "1) Teste hoje: busque 'Time Timer' na App Store ou acesse timetimer.com — tem versão app gratuita básica · 2) Para o estudo RE de 8h: configure 25 min no timer visual antes de abrir o material — ao ver o disco encolher, o cérebro âncora no tempo real · 3) Para qualquer compromisso de hoje: configure o timer de 'quanto tempo falta para sair' em vez de só um alarme de chegada · 4) Regra para esta semana: toda tarefa com prazo ganha timer visual antes de começar — dividir em blocos de 25-45 min",
         "fonte": {
-          "t": "Efeito Zeigarnik: por que seu cérebro não esquece o que você não terminou — NaPrática",
-          "u": "https://napratica.org.br/noticias/efeito-zeigarnik-por-que-seu-cerebro-nao-esquece-o-que-voce-nao-terminou"
+          "t": "Timers as Lifelines: How Adults with ADHD Use Them to Thrive at Work and Home — Time Timer",
+          "u": "https://www.timetimer.com/blogs/news/timers-as-lifelines-how-adults-with-adhd-use-them-to-thrive-at-work-and-home"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-02",
+        "id": "receita-2026-12-03",
         "top": true,
-        "t": "Quesadilla Vegana de Feijão Preto — 15 Min, 1 Frigideira, Kid-Friendly",
-        "resumo": "Feijão preto temperado com cominho + queijo vegano derretido (opcional) em tortilla crocante. Pronto em 15 minutos, perfeito para o Caio e a Mia escolherem o próprio recheio.",
-        "porque": "Proteína completa do feijão preto, sem leite de vaca, sem peixe. Tortilla de milho = sem glúten. As crianças adoram montar e cortar os triângulos.",
-        "aplicar": "Faça 4 de uma vez na mesma frigideira — serve a família toda. Recheio extra vira wrap do almoço do dia seguinte.",
-        "plano": "1) Tortilla de trigo ou milho + 1 lata de feijão preto escorrido + cominho + alho em pó · 2) Frigideira quente — espalhe feijão + queijo vegano e dobre ao meio · 3) Toste 2-3 min cada lado até dourar · 4) Corte em triângulos e sirva com guacamole ou salsa",
+        "t": "Chili Vegano Mexicano — 30 Min, 1 Panela, Kid-Friendly e Fácil de Congelar",
+        "resumo": "Feijão preto e vermelho com milho, tomate, cominho e páprica defumada. Uma panela, 30 minutos, serve a família toda com sobras para o dia seguinte. Sem leite de vaca, sem peixe, proteína completa. Crianças adoram montar a própria tigela com nachos, abacate e queijo vegano.",
+        "porque": "Chili é uma das receitas de maior rendimento por esforço do cardápio vegano — 1 cozinhada rende 3-4 refeições. O milho adoça levemente e os feijões fornecem proteína completa + fibra. Congela em porções individuais e dura 3 meses. Perfeito para dias cheios como hoje.",
+        "aplicar": "Suavize os temperos para a versão kids (retire a pimenta, aumente o milho). Sirva com arroz branco para as crianças ou nachos para adultos — cada um monta a tigela com seus toppings. Duplicar a receita custa quase nada a mais em tempo.",
+        "plano": "1) Refogue 1 cebola + 3 dentes de alho em azeite por 3 min · 2) Adicione 1 lata de tomate pelado picado + 1 lata feijão preto + 1 lata feijão vermelho (escorridos) + 1 xíc milho congelado + 1 cc cominho + 1 cc páprica defumada + ½ cc orégano + sal a gosto · 3) Cozinhe em fogo médio 20 min mexendo ocasionalmente até engrossar · 4) Sirva com toppings: coentro fresco, abacate fatiado, queijo vegano cremoso (FL), nachos ou arroz branco",
         "fonte": {
-          "t": "Vegan Black Bean Quesadillas — Picky Eater Blog",
-          "u": "https://pickyeaterblog.com/vegan-black-bean-quesadillas/"
+          "t": "30-Minute Vegan Mexican Chili — The Vegan 8",
+          "u": "https://thevegan8.com/30-minute-vegan-mexican-chili/"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-02",
+        "id": "merch-2026-12-03",
         "top": true,
-        "t": "SPOD (Spreadshirt) 2026: Fulfillment em 48h nos EUA, Bordado Real e Longline Feminina — 91+ Reviews Verificados",
-        "resumo": "SPOD é o braço de fulfillment da Spreadshirt. Produz nos EUA em até 48h. Women's Relaxed Fit T-Shirt a partir de ~$11,58 com 91 avaliações reais. Long Body Urban Tee para longline masculina. Sweatshirt premium com 4,5★ em 283 reviews.",
-        "porque": "Produção doméstica nos EUA = frete mais rápido e barato que concorrentes europeus. Spreadshirt tem infraestrutura própria de bordado — não terceiriza qualidade.",
-        "aplicar": "Crie conta grátis no Spreadshop, suba o design e peça sample da Women's Relaxed Fit com bordado. Compare toque e qualidade com Printful antes de escalar.",
-        "plano": "1) Acesse spod.com e explore catálogo de women's tees · 2) Escolha Women's Relaxed Fit (ID 1191) + Long Body Urban Tee para longline · 3) Peça 1 sample de cada com bordado e estampa DTG · 4) Compare reviews no Spreadshop vs concorrentes antes de migrar linha",
+        "t": "Teelaunch 2026 — POD Americano com 638 Avaliações no Shopify: Women's Tees DTG Sem Mensalidade",
+        "resumo": "Teelaunch é uma plataforma POD americana integrada nativamente ao Shopify, sem mensalidade mensal. 300+ produtos incluindo women's tees com DTG, DTF e sublimação de alta resolução. 4.1–4.4★ na Shopify App Store com 638+ avaliações. Produção nos EUA = frete rápido para clientes americanos. Bordado: confirmar disponibilidade no catálogo antes de pedir amostra.",
+        "porque": "Teelaunch cobra só por produto produzido (zero custo fixo) — ideal para testar novos designs sem comprometer budget. Para women's tees DTG de qualidade, revisores de 2026 citam impressão de alta resolução como ponto forte. Shopify-first: integração nativa sem configuração complexa.",
+        "aplicar": "Use Teelaunch para DTG e compare com Printful para bordado. Se a prioridade é zero custo fixo enquanto você escala, Teelaunch pode ser a base de operação; Printful ou CustomCat entram só para peças com bordado premium.",
+        "plano": "1) Acesse apps.shopify.com e instale o app Teelaunch gratuitamente (sem mensalidade) · 2) No catálogo, busque women's tees e escolha 1 modelo para DTG — avalie Bella+Canvas disponível · 3) Peça 1 sample com seu design — avalie toque, cor e acabamento vs. o que você já usa · 4) Se quiser bordado: acesse teelaunch.com/catalog e confirme quais itens suportam embroidery antes de pedir",
         "fonte": {
-          "t": "Women's Relaxed Fit T-Shirt — Spreadshop",
-          "u": "https://spreadshop.com/products/detail/1191"
+          "t": "Teelaunch Print on Demand Review 2026 — Merch Titans",
+          "u": "https://merchtitans.com/blog/teelaunch-print-on-demand-review"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-02",
+        "id": "conteudo-2026-12-03",
         "top": true,
-        "t": "InVideo AI 2026 — Cole Roteiro ou Prompt → Vídeo Pronto com B-Roll, Voz e Legendas para Reels em 5 Minutos",
-        "resumo": "InVideo AI converte texto ou prompt em vídeo vertical 9:16 otimizado para Instagram Reels. Inclui B-roll de banco de imagens, narração em IA e legendas automáticas. Ferramenta indicada em comparativos de 2026 como top opção para criadores solo.",
-        "porque": "Elimina edição manual: você descreve o vídeo (ou cola o roteiro) e a IA monta tudo com assets licenciados. Formato 9:16 nativo = zero recorte para Reels.",
-        "aplicar": "Funciona para o pipeline de news Brasil ou conteúdo OPC: descreva o tema em 2 frases, escolha tom e estilo, e o Reel sai pronto para aprovação.",
-        "plano": "1) Acesse invideo.io e clique em 'AI Video' → 'Instagram Reels' · 2) Cole roteiro ou escreva prompt: 'Create a 30s Reel about [tema] for [marca]' · 3) Ajuste B-roll e música no editor · 4) Baixe e publique ou salve no pipeline de aprovação OPC/News",
+        "t": "Canva AI 2026 (Magic Studio) — Descreva o Carrossel, Receba o Template Pronto: Da Ideia ao Post em 10 Min",
+        "resumo": "O Magic Design do Canva recebe um prompt em texto e gera um conjunto completo de slides de carrossel com design pronto para personalizar. Magic Animate transforma qualquer carrossel em vídeo de Stories com 1 clique. Magic Write gera legenda e hashtags. Pro a partir de ~$15/mês; recursos básicos gratuitos. Avaliado pela Style Factory em 2026 como suíte criativa IA mais prática para conteúdo de negócios.",
+        "porque": "Diferente de ferramentas de vídeo (InVideo, Descript), o Canva AI resolve o carrossel — o formato que mais converte no feed do Instagram para conteúdo educativo e de marca. Para OPC ou News Brasil: descreva o tema em 2 frases, receba 4–6 slides com design coeso, ajuste e publique. Sem designer, sem template manual.",
+        "aplicar": "Para o pipeline de News Brasil: ao receber a pauta do dia, abra o Magic Design, descreva em 1 frase ('carrossel sobre [tema] para audiência brasileira'), escolha o melhor template e ajuste apenas texto e cores. Tempo total: 10 min do zero ao post.",
+        "plano": "1) Acesse canva.com → 'Criar design' → 'Publicação de feed do Instagram' · 2) Clique em 'Magic Design' (ícone de estrela) e escreva o prompt: 'Carrossel informativo sobre [tema] com 5 slides, estilo moderno e cores escuras' · 3) Escolha o conjunto de slides gerado, substitua os textos pelos seus dados reais · 4) Clique em 'Animar' → Magic Animate para gerar versão em movimento para Stories — baixe em formato vídeo para Instagram",
         "fonte": {
-          "t": "Instagram Reels Maker — InVideo AI",
-          "u": "https://invideo.io/make/instagram-reels-maker/"
+          "t": "Canva Review 2026 — Style Factory Productions",
+          "u": "https://www.stylefactoryproductions.com/blog/canva-review"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-02",
+        "id": "obra-2026-12-03",
         "top": true,
-        "t": "ZSky AI 2026 — Fotos do Canteiro → Vídeo Profissional para Instagram: Feito para Contratistas Sem Equipe",
-        "resumo": "ZSky AI transforma fotos de progresso de obra em vídeos de projeto para Instagram sem equipe de produção — feita especificamente para construtoras e contratistas. Upload de fotos, escolha de template, exporta em 9:16 pronto para publicar.",
-        "porque": "OPC já tem fotos do canteiro. Transformá-las em vídeo de showcase atrai leads e demonstra autoridade sem videógrafo. Concorrentes sem esse conteúdo perdem visibilidade.",
-        "aplicar": "Tire 5-8 fotos de progresso no próximo job, crie o vídeo de projeto no ZSky, publique no Instagram com legenda de antes/depois. Replicável por qualquer job.",
-        "plano": "1) Acesse zsky.ai e crie conta · 2) Faça upload das fotos mais recentes de um job OPC · 3) Escolha template 'Project Showcase' ou 'Before & After' · 4) Exporte em vertical 9:16 e agende no Instagram",
+        "t": "Pika 2.2 Pikaframes — Foto Antes + Foto Depois = Vídeo de Transformação de Obra em 1080p para o Instagram",
+        "resumo": "O Pikaframes do Pika 2.2 recebe duas fotos — estado inicial e resultado final — e gera o vídeo de transição animada entre elas em 1080p, até 25 segundos. Nenhum passo intermediário: suba o 'antes', suba o 'depois', escolha a duração e o Pika anima a transformação. Formato nativo para Reels verticais.",
+        "porque": "Para a OPC, isso é o formato de maior impacto no Instagram com menos trabalho: você JÁ TEM o antes e o depois de cada job. O Pikaframes cria o momento de transformação — o ponto exato que prende o scroll e gera salvamentos e compartilhamentos. Sem videógrafo, sem edição frame a frame.",
+        "aplicar": "Escolha 1 job concluído com foto clara de antes e depois. Suba no Pikaframes como frame inicial e final. O vídeo de transição fica pronto em minutos. Poste como Reel com música trending e legenda 'Antes → Depois: [tipo de projeto] em [cidade]'.",
+        "plano": "1) Acesse pika.art e crie conta (plano free disponível) · 2) Clique em 'Pikaframes' e faça upload da foto 'antes' como frame inicial · 3) Faça upload da foto 'depois' como frame final e selecione duração de 10–25 segundos · 4) Ajuste a intensidade da transição, exporte em 9:16 vertical e poste no Instagram com música trending",
         "fonte": {
-          "t": "AI Video for Construction Companies: Project Showcases and Marketing That Win Contracts — ZSky AI",
-          "u": "https://zsky.ai/blog/ai-video-for-construction-companies"
+          "t": "Pika releases video model 2.2 with improved resolution and longer clips — The Decoder",
+          "u": "https://the-decoder.com/pika-releases-video-model-2-2-with-improved-resolution-and-longer-clips/"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-02",
+        "id": "geo-2026-12-03",
         "top": true,
-        "t": "QUAD 2026 — EUA, Japão, Índia e Austrália: A Aliança Que Freou o Avanço Chinês no Indo-Pacífico",
-        "resumo": "O QUAD (Quadrilateral Security Dialogue) realizou cúpula de líderes em Manila em novembro de 2026. Não é aliança militar formal, mas produz efeitos similares: coordenação em minerais críticos, construção de porto em Fiji e postura naval frente à China.",
-        "porque": "Entender o QUAD é entender a grande pauta de 2026: quem controla o Indo-Pacífico controla as rotas de comércio que conectam EUA, Europa e Ásia. A China chama o grupo de 'OTAN Asiática'.",
-        "aplicar": "Ângulo para pauta: por que Trump participa do QUAD mesmo tentando aproximação com a China? A tensão entre comércio e segurança estratégica é o coração da geopolítica atual.",
-        "plano": "1) Conceito central: Indo-Pacífico = zona onde China quer dominar rotas marítimas e minerais · 2) QUAD = resposta não-formal: democracias da Ásia + EUA · 3) Cúpula Nov/2026: porto em Fiji, minerais críticos, posicionamento vs. China e Irã · 4) Pauta: 'O QUAD ainda importa ou Trump está minando a aliança?'",
+        "t": "A Guerra dos Chips 2026: TSMC Controla 90% da IA Global — Por Que Taiwan É o Ponto Mais Perigoso do Planeta",
+        "resumo": "Taiwan produz mais de 90% dos chips mais avançados do mundo, todos fabricados pela TSMC. Sem esses chips, não há IA, não há iPhones, não há datacenters — para nenhum país. Em 2026, EUA (US$65 bi no Arizona), Europa (Alemanha) e Japão correm para duplicar a produção localmente. É a maior relocalização industrial desde a Segunda Guerra Mundial — e está acontecendo agora.",
+        "porque": "A dependência global de Taiwan não é só econômica — é estratégica. Se a China tomar Taiwan, ela controla o gargalo da IA global. Essa é a razão pela qual Taiwan é o ponto de maior tensão geopolítica de 2026 — mais crítico para líderes de tecnologia do que Ucrânia ou Oriente Médio. O iPhone na sua mão e o ChatGPT que você usa dependem de uma única fábrica em Hsinchu.",
+        "aplicar": "Pauta de alto alcance: 'A empresa mais importante do mundo que você nunca ouviu falar — como a TSMC controla o futuro da IA'. Ângulo acessível para audiência brasileira: cada produto de tecnologia no país depende diretamente de chips feitos em Taiwan.",
+        "plano": "1) Conceito central: semicondutor = o petróleo do século 21. TSMC fabrica 90%+ dos mais avançados · 2) Em 2026: Trump pressiona TSMC a construir no Arizona (US$65 bi investidos), Japão e Alemanha também recebem fábricas · 3) O risco geopolítico: tensão China-Taiwan significa que uma crise deixa o mundo sem chips avançados em semanas — carros, iPhones, servidores · 4) Pauta: 'Por que Trump gastou $65 bi para trazer a TSMC ao Arizona' — combina geopolítica, tecnologia e política americana num único carrossel",
         "fonte": {
-          "t": "Quad Leaders' Summit Joint Press Release — White House (Nov 2026)",
-          "u": "https://whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release"
+          "t": "America's Chip Future Still Runs Through Taiwan — Stimson Center (2026)",
+          "u": "https://www.stimson.org/2026/americas-chip-future-still-runs-through-taiwan/"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-02",
+        "id": "ads-2026-12-03",
         "top": true,
-        "t": "LSA → Performance Max 2026: Google Migra Leads de Contratistas para PMax — O Que Preparar Agora",
-        "resumo": "Google está migrando Local Services Ads (LSA) para campanhas Performance Max com meta pay-per-lead desde agosto de 2026. Para contratistas como OPC, o dashboard antigo some e tudo passa para o Google Ads. CPL pode cair 30-50%, mas qualidade do lead piora.",
-        "porque": "Se OPC usa LSA, a migração acontece automaticamente. Sem ação proativa agora, perde histórico de relatórios e controle de lances manuais — sem volta.",
-        "aplicar": "Antes da migração: exporte TODOS os relatórios históricos do dashboard LSA. Depois da migração: ajuste o Target CPA no Google Ads para qualificar melhor os leads recebidos.",
-        "plano": "1) Entre no painel LSA e exporte relatórios históricos de leads agora · 2) Verifique se a conta OPC já foi migrada para PMax no Google Ads · 3) Configure meta de pay-per-lead com CPA realista (use histórico como referência) · 4) Monitore qualidade de lead na primeira semana — ajuste filtros de serviço se necessário",
+        "t": "Enhanced Conversions for Leads 2026: Ensine o Google Qual Lead Virou Contrato — Smart Bidding Aprende com Receita Real",
+        "resumo": "Enhanced Conversions for Leads (ECL) fecha o ciclo: você importa de volta para o Google Ads quais leads viraram contratos assinados (via planilha, CRM ou API). A IA de Smart Bidding aprende quais cliques geraram receita real — não só preenchimentos de formulário. Para uma construtora como OPC, onde um contrato vale $20k–$100k e o ciclo leva semanas, isso muda qual campanha recebe mais verba. Migração de Offline Conversion Import (legacy) para ECL foi concluída pelo Google em 2026.",
+        "porque": "Sem ECL, o Google Ads otimiza para leads — incluindo os que nunca fecharam. Com ECL, ele otimiza para contratos assinados. É a diferença entre o algoritmo aprendendo 'esse clique gerou um formulário' vs 'esse clique gerou $45.000 de receita'. Empresas que implementam ECL reportam queda de 20-40% no custo por contrato fechado em serviços locais.",
+        "aplicar": "Para OPC: todo lead que virar proposta aceita precisa ser importado de volta para o Google Ads com o valor do contrato. Faça isso via planilha uma vez por semana — 15 minutos que mudam como a IA prioriza seus lances no mês seguinte.",
+        "plano": "1) Acesse Google Ads → Ferramentas → Medição → Conversões → criar nova conversão tipo 'Importar' → 'Google Ads Data Manager' · 2) Configure o upload de leads fechados: nome do cliente, data, valor do contrato (ou valor médio estimado por projeto OPC) · 3) Uma vez por semana: exporte da planilha de leads fechados e faça upload via Data Manager · 4) Aguarde 4 semanas — monitore se o Google começa a priorizar os canais e horários com maior taxa de fechamento real",
         "fonte": {
-          "t": "Local Services Ads transition to Performance Max campaigns — Google Support",
-          "u": "https://support.google.com/google-ads/answer/17213585"
+          "t": "About offline conversion imports — Google Ads Help",
+          "u": "https://support.google.com/google-ads/answer/2998031"
         },
         "video": { "t": "", "u": "" }
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-02",
+        "id": "iafim-2026-12-03",
         "top": true,
-        "t": "Coze 2026 (ByteDance): Monte Agente IA com Memória, Plugins e Multi-Step em Minutos — Gratuito, Roda Hoje",
-        "resumo": "Coze é a plataforma de agentes IA da ByteDance com interface visual drag-and-drop. Descreva o que o agente deve fazer, adicione plugins (web search, código, APIs), conecte base de conhecimento e publique. Plano gratuito: 1.000 execuções/mês. Open-source disponível (Coze Studio).",
-        "porque": "Diferente de chatbots simples, Coze executa planos multi-etapa autonomamente: pesquisa na web, roda código, chama APIs e decide o próximo passo sozinho. Mais rápido que n8n para casos sem servidor próprio.",
-        "aplicar": "Crie um agente que monitora Instagram de concorrentes de OPC, extrai posts com mais engajamento e envia resumo semanal por email — sem código, em 20 minutos.",
-        "plano": "1) Acesse coze.com e crie conta gratuita · 2) Clique em 'Create Bot' e descreva o objetivo em linguagem natural · 3) Adicione plugin de web search + plugin de email ou webhook · 4) Teste o agente, ajuste o prompt de sistema e publique via API ou embed no site OPC",
+        "t": "Dify.ai 2026 — 138k Stars no GitHub: Construa Agentes, RAG e Workflows com IA Visual + Multi-LLM em 1 Plataforma",
+        "resumo": "Dify é uma plataforma open-source que combina workflow builder visual, RAG (base de conhecimento vetorial), orquestrador de agentes e gerenciamento de múltiplos LLMs em um único ambiente. 138k+ estrelas no GitHub, 1M+ apps criados, 200k+ desenvolvedores. Sandbox gratuito na nuvem; Professional $59/mês; self-hosting 100% gratuito. Suporta Claude, GPT-4, Llama e 50+ modelos simultaneamente.",
+        "porque": "Diferente de n8n (automação de fluxo) e CrewAI (framework Python), o Dify entrega o ambiente completo para aplicações LLM: você conecta seus documentos (base de conhecimento RAG), define o agente, escolhe o LLM e publica como API ou chatbot em minutos. Para a OPC: agente que responde perguntas técnicas usando os documentos internos da empresa, sem re-explicar contexto a cada sessão.",
+        "aplicar": "Comece com um caso simples: suba 2-3 documentos da OPC (escopo de projetos, FAQ de clientes) como knowledge base, crie um agente com esse contexto e teste o chatbot. Tempo para o primeiro agente funcional: ~30 minutos.",
+        "plano": "1) Acesse dify.ai e crie conta (sandbox gratuito — sem cartão) · 2) Clique em 'Criar aplicativo' → 'Agente' e descreva o objetivo em linguagem natural · 3) Em 'Conhecimento', suba documentos relevantes (PDF, TXT, DOCX) — Dify os vetoriza automaticamente · 4) Teste o agente com perguntas reais, ajuste as instruções do sistema e publique como API para integrar com WhatsApp, email ou o site da OPC",
         "fonte": {
-          "t": "Coze Review 2026: Login, AI, App, Free Plan — Nubia Page",
-          "u": "https://nubiapage.com/coze-review-in-2026-login-ai-app-free-plan-website-user-experience-and-faqs/"
+          "t": "Dify Review 2026: 6 Months Building AI Agents — Honest Verdict (DEV Community)",
+          "u": "https://dev.to/nova_gg/dify-review-2026-i-used-it-for-6-months-to-build-ai-agents-honest-verdict-2d25"
         },
         "video": { "t": "", "u": "" }
       }
