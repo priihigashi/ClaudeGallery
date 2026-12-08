@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-08",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "🚨 ALERTA",
+      "t": "ads_pulse.yml FAILED — automação de Ads quebrou hoje",
+      "why": "Sua pipeline de Google Ads (run #47958921644) falhou. Sem monitoramento até corrigir — verifique o repositório.",
+      "go": "ads"
+    },
+    {
+      "tag": "🏡 RE FL",
+      "t": "Certificado de 63h concluído — próximo passo: agendar exame estadual",
+      "why": "Backup do certificado RealEstateU salvo em 30/09/2026. Hora de migrar o bloco diário de estudo para prep do exame (DBPR $36.75).",
+      "go": "tip"
+    },
+    {
+      "tag": "🎄 UGC",
+      "t": "Repost UGC Dog Man como ideia de presente (janela agora)",
+      "why": "Calendário lembra de repostar com gancho de Natal. Dezembro é agora — janela ideal para conteúdo de presente.",
+      "go": "conteudo"
+    },
+    {
+      "tag": "🏗️ OPC",
+      "t": "Aprovações de conteúdo OPC pendentes na caixa",
+      "why": "Peças da Oak Park Construction aguardando aprovação. Liberar hoje = mais posts publicados essa semana.",
+      "go": "obra"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-08",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-08",
+        "top": true,
+        "t": "Temptation Bundling para TDAH: Junte o Que Você Curte com o Que Precisa Fazer",
+        "resumo": "Só pode escutar o podcast favorito enquanto faz tarefas chatas. A recompensa é o combustível que a tarefa nunca teria sozinha.",
+        "porque": "Para o TDAH, 'devo fazer' não ativa dopamina. Atrelar a tarefa a algo que você quer faz o engajamento acontecer sem force — o cérebro compra o pacote inteiro.",
+        "aplicar": "Só assisto Netflix enquanto dobro roupa. Só ouço o podcast no carro enquanto levo material para obra. Só tomo o café especial enquanto respondo e-mails.",
+        "plano": "1) Liste 3 coisas que você quer fazer mas se sente culpada fazendo (séries, podcast, lanche favorito). · 2) Liste 3 tarefas chatas que fica adiando. · 3) Crie 3 pares: 'Só faço X enquanto faço Y'. · 4) Teste por 3 dias e observe qual par funcionou — esse fica fixo na rotina.",
+        "fonte": {
+          "t": "Temptation Bundling: A Simple Way to Boost Your Willpower — James Clear",
+          "u": "https://jamesclear.com/temptation-bundling"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-08",
+        "top": true,
+        "t": "Lasanha Vegana de Espinafre e Cogumelos — Ricota de Tofu, 45 Min, Elaborada, Kid-Friendly",
+        "resumo": "Camadas de massa, espinafre refogado, cogumelos salteados e ricota de tofu temperada com levedo nutricional. Vai de forno e agrada até quem não come vegano.",
+        "porque": "Alta em proteína (tofu + legumes), sem leite de vaca, fácil de dobrar a receita e congelar por porção. As crianças adoram a textura cremosa sem identificar que é tofu.",
+        "aplicar": "Faça no fim de semana e congele em porções. Semana toda com almoço pronto sem esforço — e mais nutritivo do que delivery.",
+        "plano": "1) Ricota de tofu: processe 400g tofu firme, 2 col. sopa de levedo nutricional, suco de 1 limão, sal e alho a gosto. · 2) Refogue espinafre + cogumelos fatiados com azeite e alho até murchar. · 3) Monte em refratário: massa → molho de tomate → legumes → ricota (repita 3 camadas). · 4) Cubra com papel alumínio e leve a 180°C por 35 min; retire o papel nos últimos 10 min.",
+        "fonte": {
+          "t": "Vegan Spinach and Mushroom Lasagna — Culinary Cafe",
+          "u": "https://www.culinarycafe.com/vegan-spinach-and-mushroom-lasagna/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-08",
+        "top": true,
+        "t": "Apliiq 2026 — POD Especializado em Bordado Real e Cut-and-Sew: Peça Amostra Antes de Lançar",
+        "resumo": "Plataforma de POD focada em personalização premium: bordado, patch, neck labels customizados e camisetas cut-and-sew. Diferente das plataformas genéricas de sublimação.",
+        "porque": "Se você quer bordado de verdade (não sublimação) e longlines femininas com construção personalizada, o Apliiq é dos poucos que faz isso sob demanda. Reviews no Trustpilot mostram qualidade alta quando as provas são aprovadas corretamente — a plataforma envia provas visuais de cada peça antes de produzir.",
+        "aplicar": "Para coleções premium ou peças com bordado que justificam preço mais alto e margens melhores — tipo capsule collections ou collab com marca local.",
+        "plano": "1) Crie conta em apliiq.com e explore o catálogo de camisetas femininas longline e itens com bordado disponíveis. · 2) Monte um pedido de amostra com 2-3 variações do seu logo (posição + cor). · 3) Aprove a prova visual enviada pela plataforma antes de confirmar. · 4) Compare qualidade de posicionamento vs Printful/CustomCat — se aprovado, integre com Shopify.",
+        "fonte": {
+          "t": "Apliiq Reviews — Trustpilot",
+          "u": "https://www.trustpilot.com/review/apliiq.com"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-08",
+        "top": true,
+        "t": "Veed.io 2026 — Legendas Automáticas em 100+ Idiomas, Remoção de Fundo e Magic Cut no Navegador",
+        "resumo": "Edição de vídeo no navegador com IA: legendas automáticas, remoção de fundo sem chroma key, corte automático de silêncios (Magic Cut) e estúdio de avatar IA. Sem instalar nada.",
+        "porque": "Para conteúdo de construção e UGC, legendas automáticas + remoção de fundo são os dois recursos mais demorados na edição manual. O Veed automatiza ambos em segundos — versão gratuita já cobre o essencial.",
+        "aplicar": "Cole o vídeo do canteiro de obra, ative Magic Cut para cortar silêncios, adicione legendas em PT-BR e exporte em 9:16 para Reels — tudo em menos de 10 min.",
+        "plano": "1) Acesse veed.io e crie conta gratuita. · 2) Faça upload de um vídeo de obra ou UGC existente. · 3) Clique em 'Auto Subtitle' e selecione PT-BR — revise os erros de nome próprio. · 4) Teste o Magic Cut para remover silêncios e partes sem ação. · 5) Exporte em 9:16 para Reels e 1:1 para feed.",
+        "fonte": {
+          "t": "Veed.io — AI Video Editor",
+          "u": ""
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-08",
+        "top": true,
+        "t": "DroneDeploy 2026 — Mapeie a Obra de Cima: Fotos 360°, Progresso Cronológico e Conteúdo para Instagram",
+        "resumo": "Plataforma de mapeamento para construção com drone e câmeras 360°: documentação de progresso, tours virtuais compartilháveis e registro cronológico do canteiro.",
+        "porque": "Documentação profissional de obra é o diferencial que a Oak Park Construction pode usar para fechar novos contratos e gerar conteúdo constante no Instagram sem depender de ferramenta genérica de IA.",
+        "aplicar": "Publique um time-lapse de progresso mensal no Instagram da OPC com imagens do DroneDeploy. Clientes adoram ver a evolução — gera prova social e diferencia a empresa de concorrentes.",
+        "plano": "1) Acesse dronedeploy.com/solutions/construction e solicite a demo gratuita. · 2) Voe o drone no canteiro ativo e capture a missão de mapeamento completa. · 3) Gere o relatório visual de progresso na plataforma (antes/depois com data). · 4) Exporte as fotos comparativas para stories ou monte um carrossel cronológico para o feed da OPC.",
+        "fonte": {
+          "t": "Construction Drone Mapping & Inspection Software — DroneDeploy",
+          "u": "https://www.dronedeploy.com/solutions/construction"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-08",
+        "top": true,
+        "t": "Groenlândia 2026: Por Que EUA, China e Dinamarca Brigam por uma Ilha de Gelo",
+        "resumo": "Trump voltou a pressionar pela compra da Groenlândia em 2025. Em 2026, a disputa envolve terras raras, rotas árticas e bases militares. A Dinamarca diz não — mas a Groenlândia decide sozinha.",
+        "porque": "Entender o Ártico explica por que a corrida por minerais críticos e rotas comerciais vai moldar a próxima década geopolítica — e por que uma ilha com 56 mil habitantes virou centro do tabuleiro global.",
+        "aplicar": "Pauta para o Verdade Pela Metade: 'Compra da Groenlândia é imperialismo ou estratégia geopolítica legítima?' — tema com 2+ fontes verificáveis disponíveis.",
+        "plano": "1) EUA: quer bases militares no Ártico + acesso a 25% das reservas mundiais de terras raras (neodímio, cobalto). · 2) China: usa rotas árticas para cortar até 20 dias de trajeto marítimo Europa-China. · 3) Dinamarca: diz 'não está à venda', mas economicamente depende dos EUA para segurança. · 4) Groenlândia: busca autonomia completa e está entre dois poderes — a decisão final é dela.",
+        "fonte": {
+          "t": "",
+          "u": ""
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-08",
+        "top": true,
+        "t": "Google Ads Scripts 2026 — Pause Campanhas, Ajuste Lances e Gere Relatórios com JavaScript Nativo",
+        "resumo": "Scripts nativos do Google Ads que rodam JavaScript direto na sua conta — sem integração externa. Automatize tarefas repetitivas: pausar palavras-chave de baixo desempenho, ajustar lances por horário, enviar alertas por e-mail.",
+        "porque": "Se a sua automação externa de Ads falhou hoje (ads_pulse.yml), scripts nativos dentro do Google Ads são o backup mais confiável — rodam na infraestrutura do Google e não dependem de GitHub Actions ou APIs externas.",
+        "aplicar": "Para a OPC: um script simples pausa campanhas fora do horário de atendimento e envia um relatório semanal com CPL por campanha automaticamente.",
+        "plano": "1) No Google Ads, vá em Ferramentas → Ações em massa → Scripts. · 2) Cole o script da documentação oficial para pausar palavra-chave de CTR baixo ou ajustar lance por hora do dia. · 3) Clique em Visualizar para testar sem executar. · 4) Defina o agendamento (diário ou semanal) e adicione um script de alerta por e-mail para CPL acima da meta.",
+        "fonte": {
+          "t": "Get started with Google Ads Scripts — Google for Developers",
+          "u": "https://developers.google.com/google-ads/scripts/docs/getting-started"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-08",
+        "top": true,
+        "t": "Langflow 2026 — Arraste Blocos, Monte um Agente IA e Publique como API ou Servidor MCP",
+        "resumo": "Builder visual open-source de agentes e fluxos IA: arraste componentes (LLM, ferramentas, bases vetoriais), conecte com Python e publique como API REST ou servidor MCP. 156k stars no GitHub, mantido pela IBM via DataStax.",
+        "porque": "Com Flowise arquivado em agosto de 2026, o Langflow é o principal builder visual open-source ativo (licença MIT). Versão 1.13 (nov/2026) adicionou triggers por webhook, Slack e agendamento — além de suporte a MCP servers.",
+        "aplicar": "Monte um agente que busca vídeos virais de obras no Instagram, filtra os mais engajados e envia um resumo diário por e-mail para a OPC — tudo visual, sem escrever código.",
+        "plano": "1) Instale com: pip install langflow && langflow run (abre em localhost:7860). Ou baixe o Langflow Desktop (sem configurar Python). · 2) Arraste o bloco Agent, conecte um LLM (Claude ou GPT) e adicione ferramentas de busca web. · 3) Teste no Playground integrado — veja cada passo do agente em tempo real. · 4) Publique o fluxo como API (POST /api/v1/run/$FLOW_ID) para integrar com seu pipeline de automação.",
+        "fonte": {
+          "t": "Langflow — Low-code AI Builder for Agentic Applications",
+          "u": "https://www.langflow.org/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ]
+  }
+}

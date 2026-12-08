@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-08",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "🦷 Dentista Hoje",
-      "t": "Caio + Mia — Izzy's Kidz Dentistry 10AM",
-      "why": "Caio perdeu o 1º dente e tem outro dente atrás pra verificar (possível quebrado). Mia tem limpeza de rotina. Levar Medicaid IDs dos dois. Tel (954) 406-8800. 2323 NE 26th Ave, Pompano Beach.",
+      "tag": "🚨 ALERTA",
+      "t": "ads_pulse.yml FAILED — automação de Ads quebrou hoje",
+      "why": "Sua pipeline de Google Ads (run #47958921644) falhou. Sem monitoramento até corrigir — verifique o repositório.",
+      "go": "ads"
+    },
+    {
+      "tag": "🏡 RE FL",
+      "t": "Certificado de 63h concluído — próximo passo: agendar exame estadual",
+      "why": "Backup do certificado RealEstateU salvo em 30/09/2026. Hora de migrar o bloco diário de estudo para prep do exame (DBPR $36.75).",
       "go": "tip"
     },
     {
-      "tag": "🔄 Pipeline de Conteúdo",
-      "t": "yt-dlp cookies precisam de refresh bi-semanal — ação de 5 min",
-      "why": "Email de alerta chegou: renovação bi-semanal de cookies pendente. Sem isso, o pipeline de captura de vídeos para News Brasil pode travar silenciosamente na próxima run.",
+      "tag": "🎄 UGC",
+      "t": "Repost UGC Dog Man como ideia de presente (janela agora)",
+      "why": "Calendário lembra de repostar com gancho de Natal. Dezembro é agora — janela ideal para conteúdo de presente.",
       "go": "conteudo"
     },
     {
-      "tag": "💳 Retell AI — 2 faturas",
-      "t": "Dois recibos Stripe Retell AI chegaram esta semana — verificar no Tiller",
-      "why": "Cobranças em 11-25 e 12-02. No finance check de 10h: confirmar quanto está sendo cobrado, em qual cartão e se o uso do agente de voz está registrado na planilha de AI charges.",
-      "go": "iafim"
-    },
-    {
-      "tag": "📊 Weekly Pipeline Report",
-      "t": "Relatório semanal OPC disponível — semana de 2026-12-01",
-      "why": "O relatório chegou hoje. Revisar performance antes de ajustar campanhas — especialmente com a migração LSA→PMax em andamento. Comparar CPL desta semana com a anterior.",
-      "go": "ads"
+      "tag": "🏗️ OPC",
+      "t": "Aprovações de conteúdo OPC pendentes na caixa",
+      "why": "Peças da Oak Park Construction aguardando aprovação. Liberar hoje = mais posts publicados essa semana.",
+      "go": "obra"
     }
   ],
   "history": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,130 +37,130 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-03",
+        "id": "tip-2026-12-08",
         "top": true,
-        "t": "Time Blindness no TDAH: Seu Cérebro Não Sente o Tempo Passar — Timer Visual Como Âncora Cognitiva",
-        "resumo": "TDAH não é preguiça — é cegueira temporal neurológica. O cérebro TDAH literalmente não processa o tempo decorrendo da mesma forma que cérebros neurotípicos. A solução: tornar o tempo visível com um timer que mostra quanto resta (não só um alarme que toca). O Time Timer usa um disco vermelho que encolhe conforme o tempo passa — sem matemática mental, sem ansiedade de relógio.",
-        "porque": "Já perdeu 3 horas achando que passaram 20 minutos? Isso é time blindness real. Sem âncora visual, o cérebro TDAH vive num 'eterno presente' onde o futuro não existe como realidade urgente. Um timer visual externaliza o tempo como barra de progresso — algo que o cérebro consegue processar em tempo real.",
-        "aplicar": "Coloque um timer visual em cima da mesa onde você trabalha (ou use o app Time Timer no celular). Sempre que iniciar uma tarefa com prazo — estudo RE, sessão de conteúdo, compromisso médico — configure o timer ANTES de começar. O disco vermelho encolhendo cria urgência visual sem alarme.",
-        "plano": "1) Teste hoje: busque 'Time Timer' na App Store ou acesse timetimer.com — tem versão app gratuita básica · 2) Para o estudo RE de 8h: configure 25 min no timer visual antes de abrir o material — ao ver o disco encolher, o cérebro âncora no tempo real · 3) Para qualquer compromisso de hoje: configure o timer de 'quanto tempo falta para sair' em vez de só um alarme de chegada · 4) Regra para esta semana: toda tarefa com prazo ganha timer visual antes de começar — dividir em blocos de 25-45 min",
+        "t": "Temptation Bundling para TDAH: Junte o Que Você Curte com o Que Precisa Fazer",
+        "resumo": "Só pode escutar o podcast favorito enquanto faz tarefas chatas. A recompensa é o combustível que a tarefa nunca teria sozinha.",
+        "porque": "Para o TDAH, 'devo fazer' não ativa dopamina. Atrelar a tarefa a algo que você quer faz o engajamento acontecer sem force — o cérebro compra o pacote inteiro.",
+        "aplicar": "Só assisto Netflix enquanto dobro roupa. Só ouço o podcast no carro enquanto levo material para obra. Só tomo o café especial enquanto respondo e-mails.",
+        "plano": "1) Liste 3 coisas que você quer fazer mas se sente culpada fazendo (séries, podcast, lanche favorito). · 2) Liste 3 tarefas chatas que fica adiando. · 3) Crie 3 pares: 'Só faço X enquanto faço Y'. · 4) Teste por 3 dias e observe qual par funcionou — esse fica fixo na rotina.",
         "fonte": {
-          "t": "Timers as Lifelines: How Adults with ADHD Use Them to Thrive at Work and Home — Time Timer",
-          "u": "https://www.timetimer.com/blogs/news/timers-as-lifelines-how-adults-with-adhd-use-them-to-thrive-at-work-and-home"
+          "t": "Temptation Bundling: A Simple Way to Boost Your Willpower — James Clear",
+          "u": "https://jamesclear.com/temptation-bundling"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-03",
+        "id": "receita-2026-12-08",
         "top": true,
-        "t": "Chili Vegano Mexicano — 30 Min, 1 Panela, Kid-Friendly e Fácil de Congelar",
-        "resumo": "Feijão preto e vermelho com milho, tomate, cominho e páprica defumada. Uma panela, 30 minutos, serve a família toda com sobras para o dia seguinte. Sem leite de vaca, sem peixe, proteína completa. Crianças adoram montar a própria tigela com nachos, abacate e queijo vegano.",
-        "porque": "Chili é uma das receitas de maior rendimento por esforço do cardápio vegano — 1 cozinhada rende 3-4 refeições. O milho adoça levemente e os feijões fornecem proteína completa + fibra. Congela em porções individuais e dura 3 meses. Perfeito para dias cheios como hoje.",
-        "aplicar": "Suavize os temperos para a versão kids (retire a pimenta, aumente o milho). Sirva com arroz branco para as crianças ou nachos para adultos — cada um monta a tigela com seus toppings. Duplicar a receita custa quase nada a mais em tempo.",
-        "plano": "1) Refogue 1 cebola + 3 dentes de alho em azeite por 3 min · 2) Adicione 1 lata de tomate pelado picado + 1 lata feijão preto + 1 lata feijão vermelho (escorridos) + 1 xíc milho congelado + 1 cc cominho + 1 cc páprica defumada + ½ cc orégano + sal a gosto · 3) Cozinhe em fogo médio 20 min mexendo ocasionalmente até engrossar · 4) Sirva com toppings: coentro fresco, abacate fatiado, queijo vegano cremoso (FL), nachos ou arroz branco",
+        "t": "Lasanha Vegana de Espinafre e Cogumelos — Ricota de Tofu, 45 Min, Elaborada, Kid-Friendly",
+        "resumo": "Camadas de massa, espinafre refogado, cogumelos salteados e ricota de tofu temperada com levedo nutricional. Vai de forno e agrada até quem não come vegano.",
+        "porque": "Alta em proteína (tofu + legumes), sem leite de vaca, fácil de dobrar a receita e congelar por porção. As crianças adoram a textura cremosa sem identificar que é tofu.",
+        "aplicar": "Faça no fim de semana e congele em porções. Semana toda com almoço pronto sem esforço — e mais nutritivo do que delivery.",
+        "plano": "1) Ricota de tofu: processe 400g tofu firme, 2 col. sopa de levedo nutricional, suco de 1 limão, sal e alho a gosto. · 2) Refogue espinafre + cogumelos fatiados com azeite e alho até murchar. · 3) Monte em refratário: massa → molho de tomate → legumes → ricota (repita 3 camadas). · 4) Cubra com papel alumínio e leve a 180°C por 35 min; retire o papel nos últimos 10 min.",
         "fonte": {
-          "t": "30-Minute Vegan Mexican Chili — The Vegan 8",
-          "u": "https://thevegan8.com/30-minute-vegan-mexican-chili/"
+          "t": "Vegan Spinach and Mushroom Lasagna — Culinary Cafe",
+          "u": "https://www.culinarycafe.com/vegan-spinach-and-mushroom-lasagna/"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-03",
+        "id": "merch-2026-12-08",
         "top": true,
-        "t": "Teelaunch 2026 — POD Americano com 638 Avaliações no Shopify: Women's Tees DTG Sem Mensalidade",
-        "resumo": "Teelaunch é uma plataforma POD americana integrada nativamente ao Shopify, sem mensalidade mensal. 300+ produtos incluindo women's tees com DTG, DTF e sublimação de alta resolução. 4.1–4.4★ na Shopify App Store com 638+ avaliações. Produção nos EUA = frete rápido para clientes americanos. Bordado: confirmar disponibilidade no catálogo antes de pedir amostra.",
-        "porque": "Teelaunch cobra só por produto produzido (zero custo fixo) — ideal para testar novos designs sem comprometer budget. Para women's tees DTG de qualidade, revisores de 2026 citam impressão de alta resolução como ponto forte. Shopify-first: integração nativa sem configuração complexa.",
-        "aplicar": "Use Teelaunch para DTG e compare com Printful para bordado. Se a prioridade é zero custo fixo enquanto você escala, Teelaunch pode ser a base de operação; Printful ou CustomCat entram só para peças com bordado premium.",
-        "plano": "1) Acesse apps.shopify.com e instale o app Teelaunch gratuitamente (sem mensalidade) · 2) No catálogo, busque women's tees e escolha 1 modelo para DTG — avalie Bella+Canvas disponível · 3) Peça 1 sample com seu design — avalie toque, cor e acabamento vs. o que você já usa · 4) Se quiser bordado: acesse teelaunch.com/catalog e confirme quais itens suportam embroidery antes de pedir",
+        "t": "Apliiq 2026 — POD Especializado em Bordado Real e Cut-and-Sew: Peça Amostra Antes de Lançar",
+        "resumo": "Plataforma de POD focada em personalização premium: bordado, patch, neck labels customizados e camisetas cut-and-sew. Diferente das plataformas genéricas de sublimação.",
+        "porque": "Se você quer bordado de verdade (não sublimação) e longlines femininas com construção personalizada, o Apliiq é dos poucos que faz isso sob demanda. Reviews no Trustpilot mostram qualidade alta quando as provas são aprovadas corretamente — a plataforma envia provas visuais de cada peça antes de produzir.",
+        "aplicar": "Para coleções premium ou peças com bordado que justificam preço mais alto e margens melhores — tipo capsule collections ou collab com marca local.",
+        "plano": "1) Crie conta em apliiq.com e explore o catálogo de camisetas femininas longline e itens com bordado disponíveis. · 2) Monte um pedido de amostra com 2-3 variações do seu logo (posição + cor). · 3) Aprove a prova visual enviada pela plataforma antes de confirmar. · 4) Compare qualidade de posicionamento vs Printful/CustomCat — se aprovado, integre com Shopify.",
         "fonte": {
-          "t": "Teelaunch Print on Demand Review 2026 — Merch Titans",
-          "u": "https://merchtitans.com/blog/teelaunch-print-on-demand-review"
+          "t": "Apliiq Reviews — Trustpilot",
+          "u": "https://www.trustpilot.com/review/apliiq.com"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-03",
+        "id": "conteudo-2026-12-08",
         "top": true,
-        "t": "Canva AI 2026 (Magic Studio) — Descreva o Carrossel, Receba o Template Pronto: Da Ideia ao Post em 10 Min",
-        "resumo": "O Magic Design do Canva recebe um prompt em texto e gera um conjunto completo de slides de carrossel com design pronto para personalizar. Magic Animate transforma qualquer carrossel em vídeo de Stories com 1 clique. Magic Write gera legenda e hashtags. Pro a partir de ~$15/mês; recursos básicos gratuitos. Avaliado pela Style Factory em 2026 como suíte criativa IA mais prática para conteúdo de negócios.",
-        "porque": "Diferente de ferramentas de vídeo (InVideo, Descript), o Canva AI resolve o carrossel — o formato que mais converte no feed do Instagram para conteúdo educativo e de marca. Para OPC ou News Brasil: descreva o tema em 2 frases, receba 4–6 slides com design coeso, ajuste e publique. Sem designer, sem template manual.",
-        "aplicar": "Para o pipeline de News Brasil: ao receber a pauta do dia, abra o Magic Design, descreva em 1 frase ('carrossel sobre [tema] para audiência brasileira'), escolha o melhor template e ajuste apenas texto e cores. Tempo total: 10 min do zero ao post.",
-        "plano": "1) Acesse canva.com → 'Criar design' → 'Publicação de feed do Instagram' · 2) Clique em 'Magic Design' (ícone de estrela) e escreva o prompt: 'Carrossel informativo sobre [tema] com 5 slides, estilo moderno e cores escuras' · 3) Escolha o conjunto de slides gerado, substitua os textos pelos seus dados reais · 4) Clique em 'Animar' → Magic Animate para gerar versão em movimento para Stories — baixe em formato vídeo para Instagram",
+        "t": "Veed.io 2026 — Legendas Automáticas em 100+ Idiomas, Remoção de Fundo e Magic Cut no Navegador",
+        "resumo": "Edição de vídeo no navegador com IA: legendas automáticas, remoção de fundo sem chroma key, corte automático de silêncios (Magic Cut) e estúdio de avatar IA. Sem instalar nada.",
+        "porque": "Para conteúdo de construção e UGC, legendas automáticas + remoção de fundo são os dois recursos mais demorados na edição manual. O Veed automatiza ambos em segundos — versão gratuita já cobre o essencial.",
+        "aplicar": "Cole o vídeo do canteiro de obra, ative Magic Cut para cortar silêncios, adicione legendas em PT-BR e exporte em 9:16 para Reels — tudo em menos de 10 min.",
+        "plano": "1) Acesse veed.io e crie conta gratuita. · 2) Faça upload de um vídeo de obra ou UGC existente. · 3) Clique em 'Auto Subtitle' e selecione PT-BR — revise os erros de nome próprio. · 4) Teste o Magic Cut para remover silêncios e partes sem ação. · 5) Exporte em 9:16 para Reels e 1:1 para feed.",
         "fonte": {
-          "t": "Canva Review 2026 — Style Factory Productions",
-          "u": "https://www.stylefactoryproductions.com/blog/canva-review"
+          "t": "Veed.io — AI Video Editor",
+          "u": ""
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-03",
+        "id": "obra-2026-12-08",
         "top": true,
-        "t": "Pika 2.2 Pikaframes — Foto Antes + Foto Depois = Vídeo de Transformação de Obra em 1080p para o Instagram",
-        "resumo": "O Pikaframes do Pika 2.2 recebe duas fotos — estado inicial e resultado final — e gera o vídeo de transição animada entre elas em 1080p, até 25 segundos. Nenhum passo intermediário: suba o 'antes', suba o 'depois', escolha a duração e o Pika anima a transformação. Formato nativo para Reels verticais.",
-        "porque": "Para a OPC, isso é o formato de maior impacto no Instagram com menos trabalho: você JÁ TEM o antes e o depois de cada job. O Pikaframes cria o momento de transformação — o ponto exato que prende o scroll e gera salvamentos e compartilhamentos. Sem videógrafo, sem edição frame a frame.",
-        "aplicar": "Escolha 1 job concluído com foto clara de antes e depois. Suba no Pikaframes como frame inicial e final. O vídeo de transição fica pronto em minutos. Poste como Reel com música trending e legenda 'Antes → Depois: [tipo de projeto] em [cidade]'.",
-        "plano": "1) Acesse pika.art e crie conta (plano free disponível) · 2) Clique em 'Pikaframes' e faça upload da foto 'antes' como frame inicial · 3) Faça upload da foto 'depois' como frame final e selecione duração de 10–25 segundos · 4) Ajuste a intensidade da transição, exporte em 9:16 vertical e poste no Instagram com música trending",
+        "t": "DroneDeploy 2026 — Mapeie a Obra de Cima: Fotos 360°, Progresso Cronológico e Conteúdo para Instagram",
+        "resumo": "Plataforma de mapeamento para construção com drone e câmeras 360°: documentação de progresso, tours virtuais compartilháveis e registro cronológico do canteiro.",
+        "porque": "Documentação profissional de obra é o diferencial que a Oak Park Construction pode usar para fechar novos contratos e gerar conteúdo constante no Instagram sem depender de ferramenta genérica de IA.",
+        "aplicar": "Publique um time-lapse de progresso mensal no Instagram da OPC com imagens do DroneDeploy. Clientes adoram ver a evolução — gera prova social e diferencia a empresa de concorrentes.",
+        "plano": "1) Acesse dronedeploy.com/solutions/construction e solicite a demo gratuita. · 2) Voe o drone no canteiro ativo e capture a missão de mapeamento completa. · 3) Gere o relatório visual de progresso na plataforma (antes/depois com data). · 4) Exporte as fotos comparativas para stories ou monte um carrossel cronológico para o feed da OPC.",
         "fonte": {
-          "t": "Pika releases video model 2.2 with improved resolution and longer clips — The Decoder",
-          "u": "https://the-decoder.com/pika-releases-video-model-2-2-with-improved-resolution-and-longer-clips/"
+          "t": "Construction Drone Mapping & Inspection Software — DroneDeploy",
+          "u": "https://www.dronedeploy.com/solutions/construction"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-03",
+        "id": "geo-2026-12-08",
         "top": true,
-        "t": "A Guerra dos Chips 2026: TSMC Controla 90% da IA Global — Por Que Taiwan É o Ponto Mais Perigoso do Planeta",
-        "resumo": "Taiwan produz mais de 90% dos chips mais avançados do mundo, todos fabricados pela TSMC. Sem esses chips, não há IA, não há iPhones, não há datacenters — para nenhum país. Em 2026, EUA (US$65 bi no Arizona), Europa (Alemanha) e Japão correm para duplicar a produção localmente. É a maior relocalização industrial desde a Segunda Guerra Mundial — e está acontecendo agora.",
-        "porque": "A dependência global de Taiwan não é só econômica — é estratégica. Se a China tomar Taiwan, ela controla o gargalo da IA global. Essa é a razão pela qual Taiwan é o ponto de maior tensão geopolítica de 2026 — mais crítico para líderes de tecnologia do que Ucrânia ou Oriente Médio. O iPhone na sua mão e o ChatGPT que você usa dependem de uma única fábrica em Hsinchu.",
-        "aplicar": "Pauta de alto alcance: 'A empresa mais importante do mundo que você nunca ouviu falar — como a TSMC controla o futuro da IA'. Ângulo acessível para audiência brasileira: cada produto de tecnologia no país depende diretamente de chips feitos em Taiwan.",
-        "plano": "1) Conceito central: semicondutor = o petróleo do século 21. TSMC fabrica 90%+ dos mais avançados · 2) Em 2026: Trump pressiona TSMC a construir no Arizona (US$65 bi investidos), Japão e Alemanha também recebem fábricas · 3) O risco geopolítico: tensão China-Taiwan significa que uma crise deixa o mundo sem chips avançados em semanas — carros, iPhones, servidores · 4) Pauta: 'Por que Trump gastou $65 bi para trazer a TSMC ao Arizona' — combina geopolítica, tecnologia e política americana num único carrossel",
+        "t": "Groenlândia 2026: Por Que EUA, China e Dinamarca Brigam por uma Ilha de Gelo",
+        "resumo": "Trump voltou a pressionar pela compra da Groenlândia em 2025. Em 2026, a disputa envolve terras raras, rotas árticas e bases militares. A Dinamarca diz não — mas a Groenlândia decide sozinha.",
+        "porque": "Entender o Ártico explica por que a corrida por minerais críticos e rotas comerciais vai moldar a próxima década geopolítica — e por que uma ilha com 56 mil habitantes virou centro do tabuleiro global.",
+        "aplicar": "Pauta para o Verdade Pela Metade: 'Compra da Groenlândia é imperialismo ou estratégia geopolítica legítima?' — tema com 2+ fontes verificáveis disponíveis.",
+        "plano": "1) EUA: quer bases militares no Ártico + acesso a 25% das reservas mundiais de terras raras (neodímio, cobalto). · 2) China: usa rotas árticas para cortar até 20 dias de trajeto marítimo Europa-China. · 3) Dinamarca: diz 'não está à venda', mas economicamente depende dos EUA para segurança. · 4) Groenlândia: busca autonomia completa e está entre dois poderes — a decisão final é dela.",
         "fonte": {
-          "t": "America's Chip Future Still Runs Through Taiwan — Stimson Center (2026)",
-          "u": "https://www.stimson.org/2026/americas-chip-future-still-runs-through-taiwan/"
+          "t": "",
+          "u": ""
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-03",
+        "id": "ads-2026-12-08",
         "top": true,
-        "t": "Enhanced Conversions for Leads 2026: Ensine o Google Qual Lead Virou Contrato — Smart Bidding Aprende com Receita Real",
-        "resumo": "Enhanced Conversions for Leads (ECL) fecha o ciclo: você importa de volta para o Google Ads quais leads viraram contratos assinados (via planilha, CRM ou API). A IA de Smart Bidding aprende quais cliques geraram receita real — não só preenchimentos de formulário. Para uma construtora como OPC, onde um contrato vale $20k–$100k e o ciclo leva semanas, isso muda qual campanha recebe mais verba. Migração de Offline Conversion Import (legacy) para ECL foi concluída pelo Google em 2026.",
-        "porque": "Sem ECL, o Google Ads otimiza para leads — incluindo os que nunca fecharam. Com ECL, ele otimiza para contratos assinados. É a diferença entre o algoritmo aprendendo 'esse clique gerou um formulário' vs 'esse clique gerou $45.000 de receita'. Empresas que implementam ECL reportam queda de 20-40% no custo por contrato fechado em serviços locais.",
-        "aplicar": "Para OPC: todo lead que virar proposta aceita precisa ser importado de volta para o Google Ads com o valor do contrato. Faça isso via planilha uma vez por semana — 15 minutos que mudam como a IA prioriza seus lances no mês seguinte.",
-        "plano": "1) Acesse Google Ads → Ferramentas → Medição → Conversões → criar nova conversão tipo 'Importar' → 'Google Ads Data Manager' · 2) Configure o upload de leads fechados: nome do cliente, data, valor do contrato (ou valor médio estimado por projeto OPC) · 3) Uma vez por semana: exporte da planilha de leads fechados e faça upload via Data Manager · 4) Aguarde 4 semanas — monitore se o Google começa a priorizar os canais e horários com maior taxa de fechamento real",
+        "t": "Google Ads Scripts 2026 — Pause Campanhas, Ajuste Lances e Gere Relatórios com JavaScript Nativo",
+        "resumo": "Scripts nativos do Google Ads que rodam JavaScript direto na sua conta — sem integração externa. Automatize tarefas repetitivas: pausar palavras-chave de baixo desempenho, ajustar lances por horário, enviar alertas por e-mail.",
+        "porque": "Se a sua automação externa de Ads falhou hoje (ads_pulse.yml), scripts nativos dentro do Google Ads são o backup mais confiável — rodam na infraestrutura do Google e não dependem de GitHub Actions ou APIs externas.",
+        "aplicar": "Para a OPC: um script simples pausa campanhas fora do horário de atendimento e envia um relatório semanal com CPL por campanha automaticamente.",
+        "plano": "1) No Google Ads, vá em Ferramentas → Ações em massa → Scripts. · 2) Cole o script da documentação oficial para pausar palavra-chave de CTR baixo ou ajustar lance por hora do dia. · 3) Clique em Visualizar para testar sem executar. · 4) Defina o agendamento (diário ou semanal) e adicione um script de alerta por e-mail para CPL acima da meta.",
         "fonte": {
-          "t": "About offline conversion imports — Google Ads Help",
-          "u": "https://support.google.com/google-ads/answer/2998031"
+          "t": "Get started with Google Ads Scripts — Google for Developers",
+          "u": "https://developers.google.com/google-ads/scripts/docs/getting-started"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-03",
+        "id": "iafim-2026-12-08",
         "top": true,
-        "t": "Dify.ai 2026 — 138k Stars no GitHub: Construa Agentes, RAG e Workflows com IA Visual + Multi-LLM em 1 Plataforma",
-        "resumo": "Dify é uma plataforma open-source que combina workflow builder visual, RAG (base de conhecimento vetorial), orquestrador de agentes e gerenciamento de múltiplos LLMs em um único ambiente. 138k+ estrelas no GitHub, 1M+ apps criados, 200k+ desenvolvedores. Sandbox gratuito na nuvem; Professional $59/mês; self-hosting 100% gratuito. Suporta Claude, GPT-4, Llama e 50+ modelos simultaneamente.",
-        "porque": "Diferente de n8n (automação de fluxo) e CrewAI (framework Python), o Dify entrega o ambiente completo para aplicações LLM: você conecta seus documentos (base de conhecimento RAG), define o agente, escolhe o LLM e publica como API ou chatbot em minutos. Para a OPC: agente que responde perguntas técnicas usando os documentos internos da empresa, sem re-explicar contexto a cada sessão.",
-        "aplicar": "Comece com um caso simples: suba 2-3 documentos da OPC (escopo de projetos, FAQ de clientes) como knowledge base, crie um agente com esse contexto e teste o chatbot. Tempo para o primeiro agente funcional: ~30 minutos.",
-        "plano": "1) Acesse dify.ai e crie conta (sandbox gratuito — sem cartão) · 2) Clique em 'Criar aplicativo' → 'Agente' e descreva o objetivo em linguagem natural · 3) Em 'Conhecimento', suba documentos relevantes (PDF, TXT, DOCX) — Dify os vetoriza automaticamente · 4) Teste o agente com perguntas reais, ajuste as instruções do sistema e publique como API para integrar com WhatsApp, email ou o site da OPC",
+        "t": "Langflow 2026 — Arraste Blocos, Monte um Agente IA e Publique como API ou Servidor MCP",
+        "resumo": "Builder visual open-source de agentes e fluxos IA: arraste componentes (LLM, ferramentas, bases vetoriais), conecte com Python e publique como API REST ou servidor MCP. 156k stars no GitHub, mantido pela IBM via DataStax.",
+        "porque": "Com Flowise arquivado em agosto de 2026, o Langflow é o principal builder visual open-source ativo (licença MIT). Versão 1.13 (nov/2026) adicionou triggers por webhook, Slack e agendamento — além de suporte a MCP servers.",
+        "aplicar": "Monte um agente que busca vídeos virais de obras no Instagram, filtra os mais engajados e envia um resumo diário por e-mail para a OPC — tudo visual, sem escrever código.",
+        "plano": "1) Instale com: pip install langflow && langflow run (abre em localhost:7860). Ou baixe o Langflow Desktop (sem configurar Python). · 2) Arraste o bloco Agent, conecte um LLM (Claude ou GPT) e adicione ferramentas de busca web. · 3) Teste no Playground integrado — veja cada passo do agente em tempo real. · 4) Publique o fluxo como API (POST /api/v1/run/$FLOW_ID) para integrar com seu pipeline de automação.",
         "fonte": {
-          "t": "Dify Review 2026: 6 Months Building AI Agents — Honest Verdict (DEV Community)",
-          "u": "https://dev.to/nova_gg/dify-review-2026-i-used-it-for-6-months-to-build-ai-agents-honest-verdict-2d25"
+          "t": "Langflow — Low-code AI Builder for Agentic Applications",
+          "u": "https://www.langflow.org/"
         },
-        "video": { "t": "", "u": "" }
+        "video": {"t": "", "u": ""}
       }
     ]
   }
