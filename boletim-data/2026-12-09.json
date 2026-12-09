@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-09",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "🏗️ OPC App",
+      "t": "Testar leitor novo de plantas Kijak — link de teste no Vercel (8h hoje)",
+      "why": "Tarefa agendada hoje de manhã: upload do PDF da Kijak no link de teste. Resultado esperado: 79 das 109 marcas identificadas sem erros. Testar antes de qualquer outra coisa.",
+      "go": "obra"
+    },
+    {
+      "tag": "💳 Crédito",
+      "t": "Credit Monitor: provider degradado — sistema em fallback desde esta semana",
+      "why": "Dois emails de alerta chegaram nos últimos 3 dias. Se o fallback falhar, monitoramento para silenciosamente. Verificar qual provider está down e restaurar antes que passe batido.",
+      "go": "iafim"
+    },
+    {
+      "tag": "🎬 Vídeo IA",
+      "t": "Emergent AI Video Fest $25.000 — pool aberto agora",
+      "why": "Competição de vídeo IA com pool de $25k chegou na caixa de entrada hoje. Se você já tem conteúdo de obra ou news em vídeo IA, pode ser inscrito. Avalie a janela antes que feche.",
+      "go": "conteudo"
+    },
+    {
+      "tag": "📊 OPC Ads",
+      "t": "Weekly Pipeline Report semana de 12-08 disponível — revisar CPL antes de ajustar orçamento",
+      "why": "Relatório semanal chegou. Com ads_pulse ainda falhando (run 47958921644), os dados manuais do relatório são o único sinal de performance disponível no momento. Revisar hoje.",
+      "go": "ads"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-09",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-09",
+        "top": true,
+        "t": "Hiperfoco no TDAH: Como Usar o Turbomodo a Seu Favor (Sem Acabar na Exaustão)",
+        "resumo": "O hiperfoco é o estado de concentração intensa que o TDAH produz — você perde 4 horas e parece que foram 20 minutos. É o oposto da distração, mas pode ser tão destrutivo quanto: negligenciar filhos, refeições e prazos. A chave é montar um protocolo para entrar e sair do estado com intenção.",
+        "porque": "TDAH não é só falta de atenção — é atenção desregulada. No hiperfoco, o cérebro libera dopamina de forma contínua e literalmente não consegue parar. Para pessoas com TDAH, isso acontece em tarefas altamente envolventes (código, design, edição). Sem protocolo de saída, você perde horas e acorda exausto — com o resto da agenda destruído.",
+        "aplicar": "Identifique suas 2–3 tarefas que costumam disparar hiperfoco (edição de vídeo, automações, design). Use-as estrategicamente: agende em blocos longos (2–3h), com alarme de saída + tarefa fácil planejada em seguida. Nunca entre em hiperfoco 2h antes de um compromisso fixo.",
+        "plano": "1) Liste as tarefas que costumam te sugar por horas sem perceber — essas são suas zonas de hiperfoco. · 2) Monte um 'cartão de entrada': antes de começar, escreva a hora de entrada + alarme de saída + a próxima tarefa pós-hiperfoco. · 3) Configure 2 alarmes: um de aviso (30 min antes de precisar parar) e um de saída absoluta que você não ignora. · 4) Na saída, escreva 1 frase do próximo passo — assim o hiperfoco pode continuar depois sem precisar reiniciar do zero.",
+        "fonte": {
+          "t": "Hyperfocus and ADHD: Superpower or Kryptonite? Four Strategies — CHADD",
+          "u": "https://chadd.org/adhd-in-the-news/hyperfocus-and-adhd-productivity-superpower-or-kryptonite-four-strategies-for-understanding-and-managing-hyperfocus-successfully/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-09",
+        "top": true,
+        "t": "Sopa Cremosa de Lentilha Vermelha com Leite de Coco — 30 Min, 1 Panela, Kid-Friendly",
+        "resumo": "Lentilha vermelha cozida com caldo de legumes, leite de coco, gengibre, alho e curry suave. A lentilha vermelha desmancha naturalmente e cria cremosidade sem precisar bater — sem leite de vaca, sem peixe, pronto em 30 min. As crianças adoram a textura aveludada e o sabor levemente adocicado.",
+        "porque": "Lentilha vermelha é proteína + fibra + ferro em 30 minutos — sem remolho prévio (desmancha sozinha no caldo). O leite de coco substitui o creme de leite e cria cremosidade natural sem lactose. É a sopa de inverno que rende 4 porções fáceis: barata, nutritiva e congela bem por 3 meses.",
+        "aplicar": "Dobre a receita e congele em porções de 2 xícaras para a semana. Suavize o curry para a versão kids (½ colher de chá) ou retire completamente. Sirva com pão sem glúten tostado ou com arroz branco.",
+        "plano": "1) Refogue 1 cebola picada + 3 dentes de alho + 1 col. sopa de gengibre fresco ralado em azeite por 3 min em fogo médio. · 2) Adicione 1 xíc de lentilha vermelha (seca, lavada), 1 lata de tomate pelado picado, 500ml de caldo de legumes e ½ col. chá de curry suave (opcional). · 3) Cozinhe em fogo médio 20 min mexendo ocasionalmente — a lentilha desmancha e cria cremosidade natural. · 4) Adicione 1 lata (400ml) de leite de coco, ajuste sal, finalize com suco de limão e sirva com coentro fresco.",
+        "fonte": {
+          "t": "Sopa de Lentilhas com Curry de Coco — Inner Buddies (vegana, sem laticínios)",
+          "u": "https://www.innerbuddies.com/pt/pages/recipe/lentil-coconut-curry-soup"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-09",
+        "top": true,
+        "t": "Printify 2026 — O Marketplace de POD com 100+ Print Providers: Escolha o Melhor para Bordado e Longline",
+        "resumo": "Printify não fabrica — conecta você a uma rede de 100+ print providers globais. Você compara qualidade, preço e localização antes de escolher quem produz seus produtos. Para bordado premium, os melhores providers da rede são o MWW On Demand (EUA) e o Textillia (Europa). 7.100+ avaliações no Trustpilot. Gratuito — você paga só por produto produzido.",
+        "porque": "Diferente de Printful (produção in-house), Printify é um marketplace: um mesmo design pode ser produzido por providers diferentes com qualidade e preço diferentes. Isso dá mais controle — você pode trocar o provider sem trocar a loja, sem reconstruir nada. A limitação real é a inconsistência entre providers: por isso pedir sample antes de lançar é inegociável.",
+        "aplicar": "Use o Printify Product Creator para criar 2 versões do mesmo design em providers diferentes — um para bordado (MWW On Demand) e um para DTG (Monster Digital). Peça samples de ambos e compare antes de lançar na loja.",
+        "plano": "1) Acesse printify.com e crie conta gratuita (sem mensalidade — paga só por produto produzido). · 2) No catálogo, filtre por Women > T-shirts e selecione um modelo compatível com bordado (ex: Bella+Canvas 6004). · 3) Em 'Print Provider', compare as opções disponíveis para aquele produto — veja localização, preço base e rating de qualidade. · 4) Peça 1 sample do provider com melhor avaliação para bordado (EUA: MWW On Demand) antes de publicar na loja — só lançar depois de ver o físico.",
+        "fonte": {
+          "t": "Printify Reviews — Trustpilot (7.100+ avaliações reais)",
+          "u": "https://www.trustpilot.com/review/printify.com"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-09",
+        "top": true,
+        "t": "Munch (GetMunch) 2026 — IA Analisa Seus Vídeos Longos e Entrega os Clipes com Score de Viralidade de 0 a 99",
+        "resumo": "Munch analisa qualquer vídeo longo (live, podcast, tutorial, Zoom), detecta os momentos mais impactantes e os exporta em 9:16 prontos para Reels, Shorts e TikTok — cada clipe com um score de viralidade de 0 a 99 baseado em hook, ritmo e tendência. Plano Pro: $49/mês com 200 min de upload por mês. Um podcaster reportou redução de 6h de edição para 20 min por episódio.",
+        "porque": "A diferença do Munch é o score de engajamento por clipe — você não precisa assistir tudo para escolher o melhor, apenas ordena por score e foca nos top 3. Para repurposing de lives e conteúdo longo do News Brasil ou OPC, isso transforma uma gravação em 5–10 Reels prontos sem precisar ver o vídeo completo.",
+        "aplicar": "Comece com um vídeo longo que você já tem e nunca transformou em Reel — pode ser uma gravação de tela, tutorial ou reunião. Os 3 clipes com maior score geralmente justificam o plano free de teste.",
+        "plano": "1) Acesse getmunch.com e crie conta (trial gratuito disponível). · 2) Faça upload de um vídeo ou cole a URL do YouTube. · 3) Aguarde a análise e ordene os clipes pelo Engagement Score (0–99) — foque nos top 3 e descarte os outros. · 4) Exporte em 9:16 e publique direto pelo Munch (integra com Instagram, LinkedIn, TikTok) ou baixe e agende manualmente no pipeline.",
+        "fonte": {
+          "t": "Munch AI Review: Is It Worth The Price Tag? — MSPowerUser",
+          "u": "https://mspoweruser.com/munch-ai-review"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-09",
+        "top": true,
+        "t": "Kling AI 3.0 2026 — Fotos de Obra Viram Vídeo Cinemático de Transformação para o Instagram da OPC",
+        "resumo": "Kling Video 3.0 (Kuaishou, fev/2026) gera vídeos realistas de até 2 minutos a partir de imagem de referência com alta consistência visual. Para obras: carregue a foto 'antes' do canteiro, descreva a transformação no prompt e o Kling anima a evolução em vídeo 1080p pronto para Reels. Mantém a identidade visual da obra real — não cria um render genérico.",
+        "porque": "OPC já tem fotos de cada job. Kling 3.0 transforma essas fotos em vídeos de transformação sem filmagem adicional — e o modelo 3.0 tem consistência visual superior às versões anteriores (corpo, iluminação e texturas estáveis ao longo do clipe). Para Instagram: vídeo de transformação = alta taxa de salvamento e compartilhamento.",
+        "aplicar": "Escolha 1 projeto OPC com foto clara de antes. No Kling, carregue a foto como frame inicial e descreva a transformação no prompt em inglês. O resultado fica pronto em 2–3 minutos.",
+        "plano": "1) Acesse kling.ai e crie conta (plano gratuito com créditos mensais, sem cartão). · 2) Em 'AI Video', selecione 'Image to Video' e faça upload da foto de obra (estado inicial). · 3) No prompt, descreva a transformação: 'construction renovation progress, walls painted white, clean finished space, professional, cinematic camera movement' · 4) Exporte em 9:16 e poste no Instagram da OPC com legenda 'Do início ao acabamento: [tipo de projeto] em [cidade]' + música trending.",
+        "fonte": {
+          "t": "Kling AI — Construction Examples (Explore)",
+          "u": "https://kling.ai/explore/construction"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-09",
+        "top": true,
+        "t": "Sahel 2026: Wagner Virou Africa Corps e a Rússia Nunca Esteve Tão Enraizada na África — O Que Isso Significa",
+        "resumo": "Mali, Burkina Faso e Níger formam a Aliança dos Estados do Sahel (AES) — três golpes militares que expulsaram França e tropas dos EUA e abriram as portas para a Rússia. Em agosto de 2026, o Africa Corps (o Wagner rebatizado como braço oficial do Ministério da Defesa russo) ajudou a sufocar uma mutinaria no Níger. Estima-se 1.700–2.000 militares russos na região.",
+        "porque": "Em 3 anos, a França perdeu toda sua influência no Sahel — onde teve presença militar por décadas. A Rússia chegou oferecendo o que as juntas queriam: proteção militar sem condições sobre democracia ou direitos humanos. É a maior virada de influência na África Subsaariana desde a Guerra Fria — e está acontecendo em silêncio, fora das manchetes brasileiras.",
+        "aplicar": "Pauta de alto alcance: 'Como a Rússia expulsou a Europa da África em menos de 3 anos' — conecta golpes, minerais (ouro, urânio do Sahel), Africa Corps e nova ordem global. Ângulo para audiência brasileira: o que o Brasil ganha ou perde com esse realinhamento?",
+        "plano": "1) Conceito central: Sahel = corredor de minerais estratégicos (ouro do Mali, urânio do Níger) no coração da África. Quem controla a segurança controla o acesso. · 2) Linha do tempo: golpe Mali (2020) → Burkina Faso (2022) → Níger (2023) → criação da AES (Aliança dos Estados do Sahel, 2024). · 3) Wagner → Africa Corps: de grupo mercenário negável para força oficial do Ministério da Defesa russo (mudança estratégica enorme). · 4) Pauta: 'Por que os EUA e a França perderam a África para Putin sem disparar um tiro — e o que isso muda para o mundo'.",
+        "fonte": {
+          "t": "Russia Cements Its Role as Africa Junta Protector After Helping Quell Niger's Mutiny — AP/KSAT (ago 2026)",
+          "u": "https://www.ksat.com/news/2026/08/31/russia-cements-its-role-as-africa-junta-protector-after-helping-quell-nigers-mutiny/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-09",
+        "top": true,
+        "t": "Google Ads Customer Match 2026: Faça Upload da Sua Lista de Leads e o Google Encontra Mais Clientes Iguais",
+        "resumo": "Customer Match permite subir sua lista de emails, telefones ou endereços de clientes diretamente no Google Ads. O algoritmo cruza com os dados do Google e encontra os mesmos usuários em Search, YouTube e Gmail — e cria uma lista 'Similar Audiences' de pessoas parecidas com seus melhores clientes. Para OPC, isso significa dar lances mais altos para pessoas iguais aos seus contratos mais lucrativos.",
+        "porque": "Campanhas de Search padrão mostram anúncios para qualquer pessoa que pesquisa 'contratista'. Customer Match permite dar lances diferenciados para pessoas que combinam com o perfil dos seus contratos de maior ticket. Empresas de serviços locais que ativam Customer Match reportam queda no CPL e aumento no valor médio do contrato fechado.",
+        "aplicar": "Para OPC: exporte do CRM (ou planilha) a lista de emails e telefones de clientes que fecharam contratos acima de $15.000. Suba no Customer Match e use como base para lances maiores nas campanhas de Search ativas.",
+        "plano": "1) Acesse Google Ads → Ferramentas → Gerenciador de audiências → Criar lista de clientes. · 2) Exporte a lista de emails e telefones dos seus melhores clientes OPC em formato CSV (mínimo de 1.000 registros para funcionar). · 3) Faça upload da lista e aguarde 48h para o Google processar — você verá a lista aparecer no Gerenciador de Audiências. · 4) Nas campanhas ativas, adicione a lista de Customer Match como audiência com observação primeiro — se o CPL cair, troque para segmentação e aumente o lance.",
+        "fonte": {
+          "t": "About Customer Match — Google Ads Help",
+          "u": "https://support.google.com/google-ads/answer/6379332"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-09",
+        "top": true,
+        "t": "Lindy AI 2026 — Agente Executivo que Triia Email, Agenda Reuniões e Responde Leads Enquanto Você Trabalha",
+        "resumo": "Lindy é uma plataforma de agentes IA para tarefas executivas: triia a caixa de entrada, identifica leads, rascunha respostas personalizadas, agenda reuniões e monitora o calendário — tudo descrito em linguagem natural. Roda no Slack, email e iMessage. G2: 4.9★ de 170 avaliações. Plano a partir de $29.99/mês. Revisado em ago/2026 pelo CloudTalk.",
+        "porque": "Enquanto n8n e Dify são para construir fluxos técnicos, Lindy é o 'funcionário' que você descreve em inglês natural e ele executa: 'quando chegar um lead por email, classifica, rascunha resposta e me pede aprovação'. Para a OPC com volume crescente de leads, Lindy pode ser o primeiro filtro antes de você ler qualquer email — com revisão de 30 segundos por lead.",
+        "aplicar": "Configure um Lindy para: 1) detectar emails com intenção de lead (reforma, orçamento, construção), 2) rascunhar resposta de qualificação com as perguntas da OPC e 3) colocar no seu radar. Revisão leva 30 segundos por lead.",
+        "plano": "1) Acesse lindy.ai e crie conta (plano gratuito disponível para testar os primeiros agentes). · 2) Clique em 'Create Lindy' e descreva em inglês: 'Monitor my inbox. When you see an email that looks like a renovation inquiry, draft a qualifying response asking location, timeline and budget'. · 3) Aprove o rascunho pela primeira semana — edite onde a Lindy errar e ela aprende com as correções. · 4) Depois de 10 leads aprovados sem problema, ative o envio semi-automático (Lindy envia, você recebe cópia para revisão).",
+        "fonte": {
+          "t": "Honest Lindy AI Review 2026: Pricing, Features & Real Productivity Gains — CloudTalk (ago 2026)",
+          "u": "https://www.cloudtalk.io/blog/lindy-ai-review/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ]
+  }
+}
