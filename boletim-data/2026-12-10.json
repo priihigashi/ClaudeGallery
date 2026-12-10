@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-10",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "🤖 OPC App",
+      "t": "Retell 'how did you find us?' — ativar hoje 10h (chat 27, OK no roteiro)",
+      "why": "Tarefa nova no calendário de hoje: abrir o chat 27, conectar a Retell e aprovar o roteiro com a nova pergunta de fonte de lead na primeira ligação. Resultado vai para a planilha OPC Leads, coluna 'How they found us'.",
+      "go": "iafim"
+    },
+    {
+      "tag": "🧾 Payroll",
+      "t": "Payroll mensal amanhã (11/dez) — QBO, não ADP",
+      "why": "O calendário bloqueou 10h15 amanhã para o payroll mensal. Lembrete: não é o ADP (encerrado). Usar QBO (qbo.intuit.com/app/payroll) — passkey iCloud funciona. Verificar se Mike enviou a parte dele depois.",
+      "go": "ads"
+    },
+    {
+      "tag": "📋 Aprovações",
+      "t": "Dois pipelines de aprovação presos — News Brasil + OPC ao mesmo tempo",
+      "why": "Dois emails de aprovação chegaram hoje: conteúdo da OPC e conteúdo do News Brasil aguardando OK. Liberar ambos hoje = mais posts publicados essa semana sem acumular backlog.",
+      "go": "conteudo"
+    },
+    {
+      "tag": "📰 Inspiration Library",
+      "t": "2.707 itens ativos, 0 arquivados — acúmulo sem curadoria",
+      "why": "O relatório diário da Inspiration Library mostra 2.707 itens ativos e nenhum arquivado. Sem curadoria, a biblioteca fica inutilizável. Reservar 15 min para arquivar ou deletar o que não serve mais.",
+      "go": "tip"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-10",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-10",
+        "top": true,
+        "t": "A Regra 10/3 para TDAH: 10 Minutos de Foco Derrota a Paralisia de Início",
+        "resumo": "A Regra 10/3 é o Pomodoro encurtado para o TDAH: 10 minutos de trabalho focado, 3 minutos de pausa ativa. A diferença é o tamanho do bloco — 25 minutos é longo demais para o cérebro TDAH aceitar começar. 10 minutos é pequeno o suficiente para não disparar resistência. Uma vez dentro da tarefa, continuar custa menos do que parar — e 'só mais um bloco' vira 60 minutos de trabalho real.",
+        "porque": "O TDAH bloqueia especificamente a iniciação de tarefas — não a execução. O córtex pré-frontal superestima o custo de começar e a duração da tarefa. 10 minutos engana essa estimativa: o cérebro aceita o bloco porque parece pequeno demais pra causar dor. Estudos de 2026 sobre TDAH e ritmos de trabalho mostram que blocos de 10–15 minutos criam mais momentum inicial do que qualquer técnica de planejamento.",
+        "aplicar": "Use especificamente para tarefas adiadas 2+ dias. Não para trabalho já em andamento — só para o primeiro movimento. Configure 10 min em um timer físico (relógio, microondas, Apple Watch) — não no celular, que distrai antes do timer tocar.",
+        "plano": "1) Escolha 1 tarefa que você adiou esta semana e que claramente pode ser iniciada em 10 minutos (aprovações de conteúdo, resposta de email, revisão de campanha). · 2) Configure exatamente 10 minutos no relógio físico — não no celular. · 3) Sente, abra o documento/app e comece. Nada mais até o timer tocar. · 4) Na pausa de 3 min: levante, beba água, respire fundo — não abra o celular. Repita o ciclo mais 2 vezes e reavalie quanto produziu.",
+        "fonte": {
+          "t": "ADHD Task Initiation Strategies That Work in 2026 — Anchor Grove Studio",
+          "u": "https://anchorgrovestudio.com/blogs/news/adhd-task-initiation-strategies-2026"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-10",
+        "top": true,
+        "t": "Tacos de Couve-Flor Assada com Feijão Preto — 30 Min, 1 Forma, Kid-Friendly",
+        "resumo": "Couve-flor em floretes assada com azeite, cominho e páprica defumada até caramelizar. Servida em tortillas de milho com feijão preto temperado, abacate fatiado e coentro. Sem leite de vaca, sem peixe, pronto em 30 minutos. As crianças adoram montar o próprio taco — cada uma escolhe o recheio.",
+        "porque": "A couve-flor assada fica crocante e levemente defumada sem precisar fritar. O feijão preto é proteína completa sem nenhum preparo extra. Tortillas de milho são naturalmente sem glúten. Receita de 1 forma no forno = louça mínima, família servida em 30 min. Dobrar a receita custa quase nada em tempo.",
+        "aplicar": "Reserve couve-flor assada extra para o almoço do dia seguinte — vira bowl de arroz ou recheio de wrap. Suavize os temperos para a versão kids: retire a páprica e use só cominho, que é mais suave.",
+        "plano": "1) Pré-aqueça o forno a 220°C. Corte 1 cabeça de couve-flor em floretes e tempere com 2 col. sopa azeite, 1 col. chá cominho, 1 col. chá páprica defumada (opcional) e sal. Espalhe em forma em camada única. · 2) Asse por 20–25 min, virando na metade, até dourar e caramelizar nas bordas. · 3) Em uma panelinha, aqueça 1 lata de feijão preto escorrido com 1 dente de alho espremido, sal e cominho por 5 min em fogo médio. · 4) Monte os tacos em tortillas de milho aquecidas: couve-flor + feijão + abacate fatiado + coentro fresco + limão espremido por cima.",
+        "fonte": {
+          "t": "Cauliflower & Black Bean Tacos (vegan, kid-friendly, 30 min) — Rooty Fruity Vegan",
+          "u": "https://rootyfruityvegan.com/cauliflower-black-bean-tacos/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-10",
+        "top": true,
+        "t": "Gelato 2026 — POD Global sem Mensalidade: DTG Premium com Fulfillment em 32 Países e Frete Local para EUA e Europa",
+        "resumo": "Gelato conecta você a uma rede de produção em 32 países — seu pedido é produzido no país mais próximo do cliente, cortando custo de frete e tempo de entrega. Sem mensalidade mensal (paga só por produto produzido). Foco em DTG de alta resolução. Women's tees via Bella+Canvas e Stanley/Stella. Integração com Shopify, Etsy, Wix e WooCommerce. Nota: bordado tem cobertura limitada na rede Gelato — para bordado premium, ainda vale Printful ou Apliiq.",
+        "porque": "Enquanto Printful/Yoycol/Apliiq produzem tudo em um local central, o Gelato distribui a produção globalmente — frete de 2–5 dias e custo menor para clientes nos EUA, UK e Europa sem você gerenciar múltiplos fornecedores. Para loja com clientes americanos, o impacto no custo de envio é real. A limitação honesta: bordado está disponível em poucos providers da rede, então o Gelato complementa o Printful — não substitui para coleções bordadas.",
+        "aplicar": "Use o Gelato para DTG de qualidade com frete doméstico (EUA, UK). Se a prioridade é bordado premium, o Gelato complementa sem substituir o Printful/Apliiq — cada um para o seu caso de uso.",
+        "plano": "1) Acesse gelato.com e crie conta free (zero mensalidade — paga só por produto). · 2) No catálogo, selecione Women > T-Shirts e filtre pelos providers dos EUA para uma visão de preço base real. · 3) Crie um design simples e peça 1 sample de DTG (Bella+Canvas feminino disponível) — avalie cor e acabamento. · 4) Compare o custo total (produto + frete doméstico EUA) com o Printful para decidir onde lançar sua linha DTG.",
+        "fonte": {
+          "t": "Gelato Review 2026: The Print-on-Demand Company Built for Global Shipping — Side Hustle",
+          "u": "https://sidehustle.site/gelato-review/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-10",
+        "top": true,
+        "t": "Captions (Mirage) 2026 — Legenda Automática + Correção de Contato Visual + Teleprompter IA em 1 App Mobile",
+        "resumo": "Captions.ai (rebatizado de Mirage em 2026) é um app mobile de criação de vídeo com IA: grava com teleprompter integrado (você lê e parece que olha pra câmera), adiciona legendas automáticas em 28 idiomas, corrige contato visual com IA para quem grava olhando para o script e exporta em 9:16 pronto para Reels. Plano Max: $24.99/mês. Revisado como top app mobile de vídeo em dez/2026 pelo Fastlane.ai.",
+        "porque": "Para quem não consegue memorizar roteiro ou fica com olhos 'fugindo' durante a gravação, a correção de contato visual do Captions é o recurso que parecia impossível: você lê o teleprompter, a IA ajusta o olhar para a câmera em pós-processamento. O resultado é um vídeo que parece gravado sem script — sem precisar de múltiplas takes. Para News Brasil ou OPC: você escreve o roteiro, grava de uma vez, o app resolve o olhar e as legendas.",
+        "aplicar": "Teste com 1 vídeo de 30 segundos que você normalmente precisa regravar várias vezes por causa do contato visual. Use o teleprompter integrado e compare o resultado com suas gravações normais — a diferença é imediata.",
+        "plano": "1) Baixe o app Captions (captions.ai) no iPhone ou Android — plano gratuito disponível. · 2) Escreva o roteiro do vídeo diretamente no app e configure o teleprompter com velocidade confortável. · 3) Grave — o app ajusta o contato visual automaticamente após a gravação. · 4) Revise as legendas geradas (em PT-BR ou EN), ajuste erros de nome próprio e exporte em 9:16 direto para o Instagram.",
+        "fonte": {
+          "t": "Captions AI Review 2026: Pricing, Avatars, Pros and Cons — Fastlane.ai",
+          "u": "https://www.fastlane.ai/review/captions"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-10",
+        "top": true,
+        "t": "Luma Dream Machine 2026 — Foto de Obra Vira Vídeo Cinemático em Segundos: Image-to-Video para o Instagram da OPC",
+        "resumo": "Luma Dream Machine (lumalabs.ai) gera vídeos realistas a partir de imagens de referência com movimento cinemático — câmera se aproxima, iluminação muda, superfícies ganham textura em movimento. Para obras: carregue a foto do canteiro ou do cômodo finalizado e a IA anima a cena. Gratuito com créditos mensais, sem instalar nada. Plano Pro a partir de $29.99/mês. Diferente de Kling ou Pika, o Dream Machine foca em movimento de câmera suave e realista.",
+        "porque": "OPC já tem fotos de cada job. O Luma Dream Machine transforma essas fotos em vídeos de movimento sem precisar filmar nada novo. O movimento de câmera suave e realista cria sensação de 'entrar no espaço' — ideal para posts de showcase de projeto onde a imersão gera salvamentos. Para Reels de antes/depois: anima o 'depois' com aproximação cinematic e cria muito mais impacto do que uma foto estática.",
+        "aplicar": "Escolha 1 foto de projeto finalizado com boa iluminação. No Luma, carregue como imagem de referência e descreva o movimento desejado no prompt em inglês. Use em Reels com música ambiente.",
+        "plano": "1) Acesse lumalabs.ai/dream-machine e crie conta gratuita (créditos mensais inclusos, sem cartão necessário). · 2) Clique em 'Image to Video' e faça upload de 1 foto de projeto OPC (antes ou depois). · 3) No prompt, descreva o movimento de câmera: 'slow push forward into the renovated space, warm lighting, cinematic, realistic'. · 4) Aguarde 15–30 segundos, baixe o clipe em 9:16 e publique como Reel com música trending + legenda 'Entra no ambiente — [tipo de projeto] em [cidade]'.",
+        "fonte": {
+          "t": "Luma Dream Machine — Image to Video (official)",
+          "u": "https://lumalabs.ai/dream-machine"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-10",
+        "top": true,
+        "t": "Turquia 2026: Erdoğan Vende Gás da Rússia para a Europa enquanto Cobra F-35 dos EUA — O Equilíbrio Impossível",
+        "resumo": "A Turquia assinou acordos de gás que transformam Istanbul num hub energético entre Rússia e Europa — salvando Moscou de parte das sanções ocidentais, segundo relatório do MEF Observer de dezembro de 2026. Ao mesmo tempo, Erdoğan foi ao G-20 esta semana pedindo F-35 e F-16 aos EUA, que bloquearam o acesso desde que a Turquia comprou o sistema antiaérea russo S-400. A Comissão Europeia confirmou que a Turquia recusa alinhar suas sanções às da UE contra a Rússia.",
+        "porque": "A Turquia é o caso mais claro de 'equilíbrio estratégico' de 2026: está dentro da OTAN, compra armas da Rússia, vende gás russo para a Europa e negocia caças americanos. Nenhum dos três blocos (EUA, UE, Rússia) pode se dar ao luxo de perder a Turquia — e Erdoğan sabe disso. É o mapa de poder real da geopolítica contemporânea: alinhamentos formais valem menos que posicionamento geográfico e econômico.",
+        "aplicar": "Pauta de alto alcance: 'Como a Turquia está lucrando com a guerra da Rússia enquanto faz parte da OTAN'. Ângulo para audiência brasileira: o Brasil usa lógica similar (BRICS + relações com EUA) — comparação direta e provocativa.",
+        "plano": "1) Conceito central: posição geográfica da Turquia = ponte entre Europa, Oriente Médio e Rússia. Erdoğan transforma isso em alavanca diplomática e econômica. · 2) Hub energético: TurkStream + acordos de 2026 permitem gás russo chegar à Europa via Turquia, contornando sanções diretas. · 3) S-400 vs F-35: comprou o sistema russo, foi excluída do programa F-35 americano, agora tenta negociar retorno com F-16. · 4) Pauta: 'Por que a Turquia é o país que mais lucra com a guerra na Ucrânia — e o que isso diz sobre alianças no século 21'.",
+        "fonte": {
+          "t": "Turkey's Gas Deals Offer Russia and Iran an Economic Lifeline — MEF Observer (dez 2026)",
+          "u": "https://www.meforum.org/mef-observer/turkeys-gas-deals-offer-russia-and-iran-an-economic-lifeline"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-10",
+        "top": true,
+        "t": "Broad Match + Smart Bidding 2026: O Google Recomenda Essa Combinação — E os Resultados Mostram Por Quê",
+        "resumo": "Em 2026, o Broad Match evoluiu: em vez de combinar palavras-chave por texto, a IA do Google cruza a intenção de busca com o perfil do usuário, histórico e contexto da página. Quando combinado com Smart Bidding (Target CPA ou Target ROAS), o algoritmo expande o alcance apenas onde a probabilidade de conversão é alta. Para serviços locais como OPC, isso significa aparecer para 'empresa de reforma no Broward' mesmo quando a palavra-chave exata não está na conta.",
+        "porque": "O Broad Match antigo era arriscado — aparecia para qualquer variação, incluindo buscas irrelevantes. O Broad Match de 2026 com IA entende contexto. A combinação funciona porque o Smart Bidding tem sinal para filtrar o que o Broad Match expande. Google oficialmente recomenda: Target CPA + Broad Match + negative keywords robustas. Sem negative keywords, a combinação ainda é arriscada.",
+        "aplicar": "Para OPC: teste 1 campanha de Search com Broad Match + Target CPA em paralelo com a campanha de Exact Match existente. Adicione lista de negative keywords robusta antes de ativar. Avalie CPL após 4 semanas sem mexer.",
+        "plano": "1) Escolha 1 campanha ativa da OPC com histórico de conversões (mínimo 30 conversões no mês). · 2) Duplique a campanha e troque todas as keywords para Broad Match — adicione uma lista de 20+ negative keywords relevantes para OPC (ex: DIY, free estimate template, plano, curso). · 3) Configure Smart Bidding: Target CPA com meta baseada no seu CPL atual histórico. · 4) Deixe rodar por 4 semanas sem mexer — compare CPL e volume de conversões com a campanha original antes de escalar.",
+        "fonte": {
+          "t": "Broad Match Smart Bidding in 2026: When It Works in Google Ads — Cadimar",
+          "u": "https://cadimar.net/blogs/google-ads-broad-match-smart-bidding"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-10",
+        "top": true,
+        "t": "Zapier AI Agents 2026 — Descreva o Que Você Quer em Linguagem Natural e o Agente Monta os Passos: 7.000+ Apps Conectados",
+        "resumo": "Zapier lançou em 2026 os AI Agents nativos — diferente dos Zaps tradicionais (regra fixa 'se A então B'), os Agents recebem uma instrução em linguagem natural e decidem os passos sozinhos. Pesquisa Zapier de nov/2026: 88% das empresas já usam ou testam AI agents. Taxa de sucesso em runs simples: 92% sem ajuste. Integra com 7.000+ apps incluindo Gmail, Google Sheets, Instagram e todos os seus apps OPC. Plano gratuito disponível.",
+        "porque": "A diferença real entre Zapier Zaps e Zapier AI Agents: Zaps executam passos fixos que você pré-define. Agents raciocinam — se o email de um lead menciona 'cozinha reformada', o agente identifica o contexto, prioriza e rascunha uma resposta específica para aquele tipo de projeto. Para a OPC com múltiplos canais de entrada de lead (Instagram, email, formulário web), um agente que triia e prioriza automaticamente sem pré-programação manual é diferente em escala.",
+        "aplicar": "Comece com um caso simples: agente que triia emails de leads e classifica por tipo de projeto (kitchen, bathroom, full gut). Descreva em linguagem natural, o Zapier monta os passos e conecta com seu Gmail e Google Sheets.",
+        "plano": "1) Acesse zapier.com e crie conta gratuita (ou use a existente se já tiver Zaps ativos). · 2) No menu, clique em 'Agents' → 'Create Agent' e descreva em inglês: 'When I receive an email with a renovation inquiry, classify it by project type, extract location and budget if mentioned, and add to my OPC leads spreadsheet'. · 3) O Zapier sugere os steps — revise e aprove as conexões de app (Gmail + Google Sheets). · 4) Teste com 3 emails reais e avalie a classificação — ajuste a instrução onde errar. Com 1 semana de ajuste, o agente pode substituir a triagem manual diária.",
+        "fonte": {
+          "t": "88% of Enterprises Now Use or Test AI Agents — Zapier (nov 2026)",
+          "u": "https://zapier.com/blog/ai-agents-survey/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ]
+  }
+}
