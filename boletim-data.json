@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "🏥 Plano de Saúde",
-      "t": "Healthcare.gov — application enviada: escolher o plano ESTA SEMANA",
-      "why": "O email do healthcare.gov confirma que a aplicação foi submetida. O prazo de Open Enrollment do ACA fecha em 15 de janeiro de 2027 para cobertura que começa em 1º de fevereiro — entre em healthcare.gov, compare os planos disponíveis e escolha antes que a janela feche.",
-      "go": "tip"
-    },
-    {
-      "tag": "🧾 Payroll",
-      "t": "Payroll mensal HOJE 10h15 — QBO, não ADP",
-      "why": "O calendário bloqueou 10h15 para o payroll mensal (recorrente no dia 11). QBO: qbo.intuit.com/app/payroll — passkey iCloud funciona. Não usar ADP (encerrado). Verificar se Mike enviou a parte dele depois de rodar.",
-      "go": "ads"
-    },
-    {
-      "tag": "🎨 Figma MCP",
-      "t": "Figma MCP ilimitado por 24h — janela só hoje",
-      "why": "A Figma anunciou 24h de acesso ilimitado ao MCP deles. Para design de sites (OPC, Brazil RE, News Brasil), essa é uma janela para explorar o MCP do Figma sem limite de chamadas antes que volte ao plano free.",
+      "tag": "⏰ 370 Aprovações",
+      "t": "338 posts OPC + 32 do News Brasil aguardando aprovação — pipeline travado",
+      "why": "Dois emails de aprovação chegaram ontem: 338 posts da OPC e 32 do News Brasil estão na fila sem publicar. A cada dia acumulado o volume aumenta e a decisão fica mais difícil. Liberar hoje pelo menos os 10 mais prontos = semana com conteúdo publicado sem depender de revisar tudo.",
       "go": "conteudo"
     },
     {
-      "tag": "📊 Agenda + Advancer",
-      "t": "3 conflitos de calendário + 3 itens no Daily Advancer pendentes",
-      "why": "Dois emails chegaram ontem: Calendar Optimized identificou 3 conflitos no calendário e o Daily Advancer tem 3 itens aguardando avanço. Revisar os conflitos antes de reagendar e dar avanço nos 3 itens para não deixar backlog crescer no fim da semana.",
+      "tag": "💸 Retell AI + Imposto CA",
+      "t": "Retell AI: imposto de California em SaaS começa em 1-jan-2027 — verificar conta",
+      "why": "Email de suporte do Retell AI (11/12): California aplicará sales tax em SaaS a partir de 1 de janeiro de 2027 (SB 122). Verificar se a conta está registrada como CA ou FL — impacto direto nas faturas mensais do agente de voz OPC.",
       "go": "iafim"
+    },
+    {
+      "tag": "🔧 AI Tools Review",
+      "t": "Weekly Plugins & Agentes domingo 14-dez às 9h — preparar lista de aprovações",
+      "why": "Evento recorrente no calendário: domingo 14/12 às 9h. Semana com muitos novos tools entrados (n8n self-host, Submagic, PromeAI, Figma MCP). Boa hora para decidir o que ativa, o que sai e o que vai para o backlog antes de iniciar a próxima semana.",
+      "go": "iafim"
+    },
+    {
+      "tag": "⚠️ Anthropic API",
+      "t": "Credit Monitor: Anthropic com crédito baixo — fallback ativo desde 09-dez",
+      "why": "Email de alerta da Credit Monitor (09/12): Anthropic retornou low_credit. Agentes que usam a API Anthropic caem para o fallback automaticamente — mas se o fallback também falhar, o pipeline para silenciosamente. Verificar saldo na dashboard da Anthropic e recarregar antes da semana de trabalho.",
+      "go": "ads"
     }
   ],
   "history": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,130 +37,154 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-11",
+        "id": "tip-2026-12-12",
         "top": true,
-        "t": "Ritmo Ultradiano no TDAH: Trabalhe com Seus Picos de Energia, Não com o Relógio",
-        "resumo": "O TDAH está ligado a um ritmo circadiano atrasado — seu pico de energia chega mais tarde do que em pessoas neurotípicas. Por cima disso, o cérebro naturalmente alterna ciclos de ~90 minutos de foco com 15–20 minutos de repouso (ritmo ultradiano). Em vez de lutar contra esses ciclos com disciplina pura, você mapeia seus picos de energia e agenda as tarefas difíceis nesses janelas — não pelo horário no calendário, mas pelo estado real do seu cérebro.",
-        "porque": "Tentar fazer trabalho de alta concentração quando seu cérebro está no vale é a receita para procrastinação e frustração no TDAH. O problema não é você — é o mapa do território errado. A maioria dos sistemas de produtividade assume que todos têm energia uniforme 9–17h. O TDAH ignora esse script: identificar seus 1–3 janelas de pico por dia e protegê-las para o trabalho que realmente importa gera mais resultado do que qualquer técnica de força de vontade.",
-        "aplicar": "Nos próximos 3 dias, observe sem mudar nada: anote que horas você se sentiu mentalmente afiada (fácil de focar, decisões rápidas) e que horas pareceu névoa. Esse é o seu mapa de energia real. Uma vez mapeado, agende payroll, aprovações de conteúdo e reuniões importantes APENAS nos picos — nunca nos vales.",
-        "plano": "1) Durante 3 dias, marque em 3 horários (manhã, tarde, fim da tarde): nível de energia de 1 a 5 no seu app de notas ou no Focus Partner Sheet. · 2) Identifique seus 1–3 picos recorrentes — esses blocos são ouro para trabalho de alta concentração (OPC, RE study, decisões de campanha). · 3) Proteja esses blocos no Google Calendar como 'Trabalho Profundo — Não Interromper' e mova tarefas chatas (email, pagamentos, reviews) para os vales. · 4) Na próxima semana, compare sua sensação de produção: quantas tarefas de alta prioridade você terminou vs. quantas ficaram para depois.",
+        "t": "Implementation Intentions para TDAH: 'Se X → Então Faço Y' — O Truque que Fecha a Brecha entre Intenção e Ação",
+        "resumo": "TDAH cria uma enorme brecha entre 'quero fazer' e 'estou fazendo'. Implementation Intentions — planos no formato 'Se [situação] acontecer, Então [farei X]' — reduzem a carga cognitiva de tomar decisão no momento e aumentam a taxa de conclusão de tarefas em até 300% em estudos clínicos.",
+        "porque": "Estudos de Peter Gollwitzer mostram que vincular uma ação a um gatilho situacional específico automatiza o início — bypassa a função executiva que o TDAH deixa mais lenta. Funciona especialmente bem para tarefas que ficam na lista sem nunca começar.",
+        "aplicar": "Mapeie as 3 metas que ficam emperradas hoje. Para cada uma: defina o gatilho ('Se terminar o café da manhã, então abro o Notion por 10 min'). Cole os 3 'Se-Então' no seu app de lembretes como notificação programada no horário do gatilho.",
+        "plano": "1) Liste 3 tarefas que você adie mais — seja honesta · 2) Para cada uma: escreva 'Se [momento/lugar/evento], Então [ação específica de 10 min]' · 3) Programe a notificação exata no horário do gatilho — não 'tarde', mas '14h30' · 4) Avalie na sexta: quantas 'armadilhas' foram acionadas vs quantas funcionaram",
         "fonte": {
-          "t": "The ADHD Brain's Natural Rhythm: Working With Your Energy Cycles — Focus and Flow Productivity",
-          "u": "https://focusandflowproductivity.netlify.app/blog-posts/the-adhd-brains-natural-rhythm-working-with-your-energy-cycles"
+          "t": "Implementation Intentions: Why ADHD Brains Need 'If-Then' Plans",
+          "u": "https://adhdfocusforward.substack.com/p/when-intention-outpaces-action-the"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "ADHD & Implementation Intentions — How 'If-Then Planning' Works",
+          "u": ""
+        }
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-11",
+        "id": "receita-2026-12-12",
         "top": true,
-        "t": "Curry de Batata-Doce e Grão-de-Bico com Leite de Coco — 35 Min, 1 Panela, Kid-Friendly",
-        "resumo": "Batata-doce em cubos cozida com grão-de-bico, leite de coco integral, gengibre, cominho e curry suave até ficar cremoso e aveludado. Uma panela, 35 minutos, 4 porções. Sem leite de vaca, sem peixe, proteína completa. Crianças adoram a doçura natural da batata-doce com o molho cremoso de coco — suavize o curry a gosto.",
-        "porque": "Batata-doce desmancha levemente no caldo e engrossa o curry sem precisar bater ou adicionar amido — o molho cria consistência sozinho. Grão-de-bico de lata = zero preparo prévio + proteína + fibra. Leite de coco integral cria a cremosidade sem lactose. Rende bem e congela em porções de 2 xícaras por até 3 meses. É a refeição que fica melhor no dia seguinte.",
-        "aplicar": "Faça o dobro da receita (custa 10 minutos a mais) e congele em porções. Para kids: retire o curry completamente e use só cominho + cúrcuma — o sabor fica mais suave e ainda tem a cor amarela vibrante que parece divertida. Sirva com arroz branco ou pão naan vegano.",
-        "plano": "1) Descasque e corte 2 batatas-doces médias em cubos de 2cm. Refogue 1 cebola picada + 3 dentes de alho + 1 col. sopa de gengibre fresco ralado em azeite por 3 min em fogo médio. · 2) Adicione 1 col. chá de cominho + ½ col. chá de cúrcuma + 1 col. chá de curry suave (opcional) e refogue 30 segundos para liberar o aroma. · 3) Adicione os cubos de batata-doce + 1 lata de grão-de-bico escorrido + 1 lata (400ml) de leite de coco + 200ml de água + sal a gosto. Cozinhe em fogo médio 20–25 min até a batata-doce estar macia e o caldo engrossar. · 4) Ajuste sal, finalize com suco de limão e sirva com coentro fresco. Acompanhe com arroz branco ou pão naan vegano.",
+        "t": "Pad Thai Vegano com Tofu — 30 Min, 1 Frigideira, Kid-Friendly Sem Molho de Peixe",
+        "resumo": "Versão 100% vegana do clássico tailandês: macarrão de arroz, tofu extra-firme prensado, molho tamari+tamarindo+maple, broto de feijão e amendoim. Sem molho de peixe, sem ovo, sem leite. Pronto em 30 minutos em uma frigideira só.",
+        "porque": "Pad Thai é o prato oriental mais pedido por crianças — a versão vegana mantém o perfil de sabor doce-salgado-ácido sem ingredientes animais. Tofu prensado imita a textura do camarão sem o sabor que crianças rejeitam. Alta em proteína (~18g/porção) e fibra.",
+        "aplicar": "Pré-prensione o tofu ontem à noite (ou 30 min antes). Misture o molho (tamari:tamarindo:maple = 3:2:1). Refogue tofu, adicione macarrão pré-cozido, molho e broto de feijão. Finalize com amendoim e cebolinha. Rende 4 porções.",
+        "plano": "1) Presse o tofu extra-firme por 30 min (pano de prato + peso) · 2) Hidrate o macarrão de arroz em água morna 10 min — não cozinhe · 3) Refogue tofu em óleo de gergelim, adicione macarrão + molho, saltei 3-4 min · 4) Sirva com amendoim, cebolinha e fatia de limão — crianças montam o próprio prato",
         "fonte": {
-          "t": "Sweet Potato Chickpea Curry (vegan, one pan, kid-friendly) — Healthy Little Foodies",
-          "u": "https://www.healthylittlefoodies.com/sweet-potato-chickpea-curry/"
+          "t": "Easy Tofu Pad Thai (Vegan) — Minimalist Baker",
+          "u": "https://minimalistbaker.com/easy-tofu-pad-thai/"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Vegan Pad Thai in 30 Minutes",
+          "u": ""
+        }
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-11",
+        "id": "merch-2026-12-12",
         "top": true,
-        "t": "CustomCat 2026 — POD Americano com DTG Rápido e Preço Base Baixo: Bella+Canvas Sem Mensalidade",
-        "resumo": "CustomCat é uma plataforma POD americana com fulfillment em 2–3 dias úteis e preço base entre os mais baixos do mercado (Bella+Canvas Classic Tee a partir de ~$8). Sem mensalidade, integração nativa com Shopify e Etsy, 550+ avaliações na Shopify App Store. Foco em DTG de alta resolução. Nota honesta: bordado está disponível em alguns produtos, mas reviews indicam inconsistência — confirme no catálogo antes de pedir amostra.",
-        "porque": "Para uma linha de tees femininas com lançamento rápido, o CustomCat entrega DTG de qualidade com velocidade de fulfillment doméstico (2–3 dias) por preço base menor do que Printful, Gelato ou Yoycol. A falta de mensalidade significa que você testa com zero custo fixo. Para comprar escala com margem melhor sem trocar a qualidade do blank, o CustomCat merece estar no radar ao lado do Printful.",
-        "aplicar": "Compare os blanks: no CustomCat, peça sample da Bella+Canvas 3001C (feminina) em DTG. Compare o custo total (produto + frete EUA) com o Printful para o mesmo blank. Se a qualidade for igual, a margem melhora diretamente.",
-        "plano": "1) Acesse customcat.com e crie conta gratuita (zero mensalidade — paga só por produto produzido). · 2) No catálogo, filtre Women > T-shirts e localize a Bella+Canvas 3001C ou similar — anote o preço base e compare com a mesma peça no Printful. · 3) Crie um design simples e peça 1 sample em DTG — avalie cor, toque e acabamento vs. o que você já usa. · 4) Se o bordado for prioridade: acesse o catálogo e filtre por 'embroidery' para ver quais produtos suportam antes de pedir amostra.",
+        "t": "Yoycol 2026 — POD Chinês com 1.000+ Produtos e All-Over Print Real: Menor Preço Base do Mercado para DTF e Sublimação",
+        "resumo": "Yoycol é uma plataforma POD de Shenzhen que oferece mais de 1.000 produtos (roupas, acessórios, casa), com base de custo 20-40% menor que Printful/Printify para itens similares. All-over print real, opção de bordado, e tees longline femininas com mockup 3D automático.",
+        "porque": "Para quem vende merch com margem apertada, o custo base faz toda a diferença. Yoycol entrega DTF e sublimação de qualidade com fulfillment global (EUA, Europa, Brasil). Reviews no Trustpilot mostram consistência de qualidade em pedidos repetidos — diferente de concorrentes mais baratos que variam muito.",
+        "aplicar": "Acesse yoycol.com, crie conta grátis e navegue em 'Women's Apparel' para longlines. Compare o preço base com seu fornecedor atual. Faça 1 pedido de amostra ($20-30) antes de migrar catálogo. Integração com Shopify, Etsy e WooCommerce disponível.",
+        "plano": "1) Acesse yoycol.com e crie conta — integração Shopify em 2 cliques · 2) Escolha 3 produtos do seu catálogo atual e compare preço base vs Printful/Printify · 3) Crie mockups dos 3 produtos com a ferramenta 3D deles · 4) Peça amostra física antes de publicar — avalie acabamento bordado e sublimação",
         "fonte": {
-          "t": "CustomCat Review 2026: Quality, Pricing & Real User Ratings — Ecommerce Platforms",
-          "u": "https://ecommerce-platforms.com/articles/customcat-review"
+          "t": "Yoycol Reviews — Trustpilot",
+          "u": "https://www.trustpilot.com/review/yoycol.com"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Yoycol POD Review 2026 — All-Over Print Quality Test",
+          "u": ""
+        }
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-11",
+        "id": "conteudo-2026-12-12",
         "top": true,
-        "t": "Submagic 2026 — Legendas Animadas em 35+ Estilos + Sugestão de B-Roll Automática: da Gravação ao Reel em Minutos",
-        "resumo": "Submagic adiciona legendas animadas (35+ estilos) automaticamente em qualquer vídeo, sugere clipes de B-roll da biblioteca Storyblocks para substituir por contexto visual, remove silêncios e gera títulos de gancho (hook) com IA. Plano Pro a partir de $19/mês. Aviso honesto: a sugestão de B-roll requer revisão manual (~30 segundos por clipe) — mas as legendas animadas funcionam sozinhas.",
-        "porque": "Para quem grava vídeos de talking head (notícias, tutoriais, depoimentos de obra), a legenda animada é o recurso #1 de retenção em Reels — mais do que o B-roll. O Submagic entrega os 35+ estilos com posição, fonte e animação já configurados, sem abrir editor de texto. Para o News Brasil ou OPC: você grava, o Submagic adiciona a legenda animada e o gancho, e o vídeo está pronto para aprovação sem edição.",
-        "aplicar": "Teste com 1 vídeo curto (30–60 seg) que você normalmente usa legenda simples. Compare o resultado com o Submagic — a diferença de engajamento visual das legendas animadas é imediata e visível.",
-        "plano": "1) Acesse submagic.co e crie conta (trial gratuito disponível). · 2) Faça upload de um vídeo curto (Reel de obra, trecho de live do News Brasil). · 3) Escolha 1 dos 35+ estilos de legenda animada — prefira os com fundo sólido para melhor leitura no mobile. · 4) Revise as sugestões de B-roll (aceite as que fazem sentido, troque as que não combinam) e exporte em 9:16. Compare o resultado com a versão sem legenda animada — a retenção nos primeiros 3 segundos costuma subir.",
+        "t": "Klap 2026 — IA Detecta os Melhores Momentos do Seu Vídeo Longo e Entrega Clips 9:16 com Legendas Animadas e Reframe Automático",
+        "resumo": "Klap analisa vídeos longos (YouTube, Zoom, podcast) e extrai automaticamente os 5-10 melhores momentos para Reels/TikTok/Shorts. Adiciona legendas animadas, reformata para 9:16 com reframe inteligente do rosto, e entrega clips prontos para publicar — sem edição manual.",
+        "porque": "O gargalo de conteúdo não é criatividade, é produção. Com 338 posts na fila, qualquer vídeo de reunião ou processo da OPC pode virar 5 Reels em 10 minutos. Klap substitui o trabalho de um editor para clips de corte — deixando o editor humano para conteúdo que realmente precisa de toque criativo.",
+        "aplicar": "Suba um vídeo de 10-20 min da OPC (walkthrough de obra, reunião de briefing) em klap.app. Escolha os 5 clips que a IA sugeriu. Ajuste a legenda de um deles para testar a customização. Exporte e publique.",
+        "plano": "1) Acesse klap.app e faça upload de um vídeo da OPC já existente (mínimo 5 min) · 2) Aguarde 5-10 min — a IA identifica os melhores momentos automaticamente · 3) Revise os clips sugeridos e ajuste qual trecho usar (se necessário) · 4) Exporte 3-5 clips com legenda em PT-BR e agende no Meta Business Suite",
         "fonte": {
-          "t": "Submagic Review 2026: Pricing, Features & Is It Worth It? — UC Strategies",
-          "u": "https://ucstrategies.com/news/submagic-review-2026-pricing-features-is-it-worth-it-for-creators/"
+          "t": "Klap Review: AI Clip Maker for Content Creators — The Brand Hopper",
+          "u": "https://thebrandhopper.com/learning-resources/klap-review-ai-clip-maker/"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Klap AI — Turn Long Videos into Viral Shorts Automatically",
+          "u": ""
+        }
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-11",
+        "id": "obra-2026-12-12",
         "top": true,
-        "t": "PromeAI 2026 — Foto da Fachada da Obra Vira Render Fotorrealista: Exterior Renovator para o Instagram da OPC",
-        "resumo": "PromeAI tem uma ferramenta chamada Exterior Renovator: você faz upload de qualquer foto de fachada ou exterior e a IA gera versões redesenhadas com diferentes acabamentos, cores e estilos (moderno, colonial, industrial). Resultado em segundos, direto no browser. Plano gratuito com créditos mensais (sem uso comercial); Standard plan $29.90/mês inclui uso comercial. Avaliado pelo Dupple.com (nov/2026) como melhor para renovação de fachadas.",
-        "porque": "Para a OPC, o impacto é imediato: você fotografa a fachada atual de qualquer job, gera o render do resultado final ANTES de começar — e usa isso como proposta visual para o cliente e como conteúdo de antes/depois no Instagram. Diferente das ferramentas de image-to-video que animam a foto, o PromeAI transforma o estado atual em como vai ficar — estilo e acabamento totalmente controláveis.",
-        "aplicar": "Fotografe a fachada atual de um job em andamento ou recém-fechado. Carregue no Exterior Renovator, escolha 3 estilos diferentes e gere versões. Apresente ao cliente como proposta visual interativa antes de assinar o contrato — ou publique como carrossel 'O que a OPC pode fazer na sua fachada'.",
-        "plano": "1) Acesse promeai.pro e crie conta gratuita (créditos mensais incluídos). · 2) Em 'Exterior Renovator', faça upload de uma foto de fachada ou exterior de um projeto OPC (boa iluminação, ângulo frontal). · 3) Gere 3 versões em estilos diferentes — avalie quais fazem sentido para o perfil de clientes da OPC em South Florida. · 4) Para uso comercial (Instagram e proposta), upgrade para o Standard plan ($29.90/mês) — revise os renders para garantir que a IA não adicionou elementos não solicitados antes de publicar.",
+        "t": "Virtual Staging AI 2026 — Fotos de Cômodo Vazio Viram Ambiente Decorado em Segundos: Proposta Visual + Conteúdo para o Instagram da OPC",
+        "resumo": "Virtual Staging AI transforma fotos de ambientes vazios ou em construção em renders decorados profissionais em 30 segundos. Escolha o estilo (moderno, escandinavo, industrial), o tipo de cômodo, e a IA renderiza um ambiente completo sem nenhum software de design. Ideal para propostas de cliente e conteúdo de before/after.",
+        "porque": "Clientes da OPC precisam visualizar o resultado antes de decidir. Uma foto de obra bruta virada em render decorado cria o 'efeito wow' que fecha contratos e gera engajamento enorme no Instagram. Before/after é o formato de maior alcance orgânico para construção e reforma.",
+        "aplicar": "Fotografe 2-3 cômodos em estado atual (pode ser só com celular, luz natural). Suba em virtualstagingai.com, escolha 'Modern' ou 'Scandinavian', aguarde 30s. Salve as versões com e sem móveis para o antes/depois. Publique como carrossel ou reel.",
+        "plano": "1) Escolha 1 obra em andamento — fotografe cômodo principal com luz natural · 2) Acesse virtualstagingai.com, suba a foto, escolha estilo e tipo de ambiente · 3) Aguarde 30s — baixe o render decorado (geralmente $1-3/imagem) · 4) Monte carrossel before/after no Instagram Stories e feed — inclua CTA 'Quer ver como fica o seu?'",
         "fonte": {
-          "t": "PromeAI Review 2026: Best AI Tool for Exterior Renovation Renders — Dupple",
-          "u": "https://dupple.com/reviews/promeai"
+          "t": "Virtual Staging AI — virtualstagingai.com",
+          "u": "https://www.virtualstagingai.app"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Virtual Staging AI — Before & After in 30 Seconds",
+          "u": ""
+        }
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-11",
+        "id": "geo-2026-12-12",
         "top": true,
-        "t": "Mar do Sul da China 2026: Filipinas × China no Recife Scarborough — Canhões d'Água, Marinheiro Ferido e o Tratado de Defesa dos EUA",
-        "resumo": "Em julho de 2026, a China enviou 12+ embarcações ao Recife Scarborough (dentro da ZEE das Filipinas) e usou canhões d'água contra barcos filipinos por 3 dias — um marinheiro ficou ferido. Em dezembro de 2026, novos incidentes se aproximaram do arquipélago filipino. O Secretário de Estado Marco Rubio emitiu declaração pública reafirmando o Tratado de Defesa Mútua EUA-Filipinas de 1951. China e Filipinas ainda negociam um Código de Conduta para a região.",
-        "porque": "O Mar do Sul da China é o corredor marítimo mais movimentado do planeta — $5 trilhões em comércio transitam por ele por ano. A disputa Filipinas × China é o ponto de maior risco de confronto militar direto entre EUA e China em 2026: o Tratado de 1951 obriga os EUA a defender as Filipinas se atacadas. Para pauta: impacto no comércio global, política americana e o que o Brasil tem a perder (soja e minério para China transitam por essas rotas).",
-        "aplicar": "Pauta perfeita para o News Brasil: 'Os canhões d'água que podem empurrar EUA e China para um confronto' — combina geopolítica, tecnologia militar, comércio global e política americana em um carrossel didático. Ângulo para audiência brasileira: o Brasil exporta soja e minério para a China; qualquer escalada nessa rota afeta diretamente o agronegócio.",
-        "plano": "1) Conceito central: ZEE (Zona Econômica Exclusiva) = 200 milhas marítimas onde um país tem direitos soberanos — a China ignora e reivindica quase todo o mar. · 2) Incidentes 2026: canhões d'água, bloqueios de barcos de suprimento, drones de vigilância em Scarborough Shoal e Second Thomas Shoal. · 3) Carta de trunfo das Filipinas: Tratado de Defesa Mútua com EUA (1951) — Rubio reafirmou em dez/2026. · 4) Pauta: 'Por que uma briga de barcos num recife pode iniciar a maior guerra desde a Segunda Mundial — e o que o Brasil tem a perder'.",
+        "t": "Sudão 2026 — A Maior Crise Humanitária do Planeta Que a Mídia Brasileira Quase Não Cobre",
+        "resumo": "Desde abril de 2023, o Sudão vive uma guerra civil entre o exército regular (SAF) e as Forças de Apoio Rápido (RSF). Resultado: 25 milhões de pessoas em insegurança alimentar severa, 8 milhões de deslocados internos — superando Ucrânia e Gaza em números absolutos. E quase zero cobertura no Brasil.",
+        "porque": "Jornalistas e criadores de conteúdo que cobrem geopolítica têm uma janela única aqui: o Sudão é a maior crise humanitária ativa do mundo, ainda sub-coberta pela mídia ocidental focada em outros conflitos. Quem explica isso em PT-BR tem audiência garantida entre o público que quer entender o mundo além do mainstream.",
+        "aplicar": "Leia o briefing do CFR e as atualizações do OCHA. Escolha 1 ângulo específico (mineração de ouro financiando a guerra, bloqueio de ajuda humanitária, êxodo para o Egito). Produza um carrossel com 5 slides explicando a crise de forma visual.",
+        "plano": "1) Leia o CFR In Brief sobre o Sudão (5 min — link abaixo) · 2) Escolha 1 ângulo específico: quem está financiando cada lado? · 3) Monte 5 slides: contexto, quem são os grupos, o que está em jogo, impacto humanitário, o que o Brasil tem a ver · 4) Publique com hashtags #Sudão #Geopolítica #CriseHumanitária",
         "fonte": {
-          "t": "Philippines Accuses China of Using Water Cannon on Vessels for Second Day — Al Jazeera (jul 2026)",
-          "u": "https://aljazeera.com/news/2026/7/24/philippines-accuses-china-of-using-water-cannon-on-vessels-for-second-day"
+          "t": "Sudan's Humanitarian Crisis — Council on Foreign Relations",
+          "u": "https://www.cfr.org/in-brief/what-extent-sudans-humanitarian-crisis"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Sudan Civil War Explained 2026",
+          "u": ""
+        }
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-11",
+        "id": "ads-2026-12-12",
         "top": true,
-        "t": "RSA no Google Ads 2026: Levar a Força do Anúncio de 'Ruim' para 'Excelente' Vale +15% de Conversões",
-        "resumo": "Os Responsive Search Ads (RSA) funcionam com IA: você fornece até 15 títulos e 4 descrições, e o Google testa combinações automaticamente para cada usuário baseado em perfil, histórico e contexto da busca. O Google confirma: contas que elevam a Ad Strength de 'Ruim/Razoável' para 'Excelente' recebem em média 15% mais cliques e conversões sem aumentar o orçamento. A receita: variedade máxima nos títulos + pelo menos 4 assets de imagem + nenhum título fixado (pinned) desnecessariamente.",
-        "porque": "RSA com Ad Strength baixa é dinheiro jogado fora: o algoritmo tem menos combinações para testar e aprende mais devagar. Para a OPC, cada campanha de Search tem RSAs que provavelmente não foram otimizados desde que foram criados. Revisar a Ad Strength de cada RSA ativo e adicionar títulos variados não custa nada — mas o impacto no CPL pode ser imediato.",
-        "aplicar": "Abra Google Ads → Campanhas → Anúncios. Filtre por RSAs com Ad Strength 'Ruim' ou 'Razoável'. Para cada um, adicione títulos cobrindo intenções diferentes: serviço + local (ex: 'Contratista em Broward County'), benefício emocional (ex: 'Reforma Sem Estresse'), prova social (ex: '50+ Projetos Concluídos em FL'). Não fixe títulos sem motivo.",
-        "plano": "1) Acesse Google Ads → campanhas da OPC → Anúncios (filtro RSA). Ordene pela coluna 'Ad Strength' — identifique os 'Ruim' e 'Razoável'. · 2) Para cada RSA fraco: adicione pelo menos 3 títulos novos cobrindo ângulos distintos (localização, serviço específico, prova social, urgência). · 3) Para cada RSA: adicione pelo menos 4 assets de imagem (Google usa nos formatos display/YouTube combinados com RSA no Demand Gen). · 4) Não fixe nenhum título a menos que haja uma razão legal/compliance. Aguarde 2 semanas e compare a Ad Strength + taxa de conversão antes × depois.",
+        "t": "Regras de Valor de Conversão no Google Ads 2026: Diga ao Algoritmo Qual Lead Vale Mais — Smart Bidding Prioriza os Certos",
+        "resumo": "Conversion Value Rules permitem multiplicar o valor de uma conversão com base em características do usuário: localização, dispositivo, público-alvo. Se um lead de Miami vale 3x mais que um de outra cidade, você configura a regra e o Smart Bidding automaticamente dá lances maiores para esse público — sem mudança de campanha.",
+        "porque": "A maioria das contas de Google Ads trata todos os leads como iguais, desperdiçando orçamento em conversões de baixo valor. Para a OPC que tem contratos de alto ticket em áreas específicas da Florida, Conversion Value Rules permitem que o algoritmo aprenda quais leads fecham e quais não — melhorando ROAS sem mexer na estrutura da campanha.",
+        "aplicar": "Acesse sua conta Google Ads → Ferramentas → Medição → Configurações de conversão → Regras de valor. Crie uma regra para 'Localização: Miami-Dade County' com multiplicador 2.0. Aplique em 1 campanha de geração de leads por 2 semanas. Compare CPA antes/depois.",
+        "plano": "1) Identifique seus 2 segmentos de maior valor (ex: leads de Miami, leads de dispositivo desktop) · 2) Acesse Ferramentas > Medição > Regras de valor de conversão no Google Ads · 3) Crie regra com multiplicador 1.5–3.0 para o segmento de alto valor · 4) Monitore em 2 semanas: o Smart Bidding deve começar a priorizar esses leads automaticamente",
         "fonte": {
-          "t": "About Responsive Search Ads — Google Ads Help",
-          "u": "https://support.google.com/google-ads/answer/6167122"
+          "t": "Regras de valor de conversão — Google Ads Help",
+          "u": "https://support.google.com/google-ads/answer/10518330"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Google Ads Conversion Value Rules — Smart Bidding Setup",
+          "u": ""
+        }
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-11",
+        "id": "iafim-2026-12-12",
         "top": true,
-        "t": "n8n AI Agents 2026 — Self-Host Gratuito + Starter Kit Pronto: Workflow Autônomo Multi-Etapa com 400+ Integrações",
-        "resumo": "n8n é uma plataforma de automação open-source com um nó nativo de AI Agent: o agente recebe uma instrução, usa ferramentas (web search, banco de dados, APIs) e decide os próximos passos sozinho — sem pré-definir cada caminho. O Self-Hosted AI Starter Kit (oficial) bundla n8n + PostgreSQL + Ollama (LLM local) + Qdrant (banco vetorial) em um único Docker Compose. v2.14.2 em produção em 2026. Cloud Pro: €60/mês; self-host: 100% gratuito.",
-        "porque": "n8n resolve o que Zapier e Make não resolvem bem: automação com decisão. Enquanto Zapier executa passos fixos ('se A então B'), o AI Agent do n8n raciocina — se um email de lead menciona 'bathroom remodel', o agente classifica, busca contexto no CRM, prioriza e rascunha uma resposta específica. Para a OPC com múltiplos canais de entrada (Instagram, Gmail, formulário web), um agente n8n centralizando a triagem é mais poderoso que automações separadas — e self-host significa zero custo recorrente.",
-        "aplicar": "Comece com o Self-Hosted AI Starter Kit no Docker (roda no seu Mac em 5 minutos). Monte um fluxo simples primeiro: 'quando chegar email com palavra-chave de lead OPC → classificar por tipo de projeto → adicionar na planilha'. Funciona imediatamente sem LLM externo (Ollama roda localmente).",
-        "plano": "1) Instale o Docker Desktop no Mac → baixe o kit: `git clone https://github.com/n8n-io/self-hosted-ai-starter-kit` e rode `docker compose up -d`. O n8n abre em localhost:5678. · 2) Crie um workflow simples: trigger 'Email received (Gmail)' → nó 'AI Agent' → nó 'Google Sheets: append row'. Descreva ao agente: 'Classify this email as renovation inquiry or not. If yes, extract project type and location.' · 3) Teste com 5 emails reais — ajuste a instrução do agente onde classificar errado. · 4) Depois de 10 leads sem erro: adicione um nó de resposta semi-automática (AI Draft + espera aprovação antes de enviar).",
+        "t": "Relevance AI 2026 — Plataforma No-Code para Times de Agentes IA: Crie um 'Funcionário IA' em Minutos, sem Código",
+        "resumo": "Relevance AI permite criar agentes de IA com memória, ferramentas e personalidade usando uma interface visual. Cada agente pode ter 'skills' (procurar na web, enviar email, consultar planilha), ser ativado por webhook ou Schedule, e trabalhar em equipe com outros agentes. Sem código, sem APIs expostas.",
+        "porque": "Para a OPC, um 'assistente de aprovação de conteúdo' pode revisar os 338 posts pendentes automaticamente: verifica brand voice, sugere legenda alternativa, e só envia para aprovação humana o que realmente precisar. Relevance AI tem essa arquitetura pronta — basta configurar as skills.",
+        "aplicar": "Acesse relevanceai.com, crie conta grátis (plano free com 100 credits/dia). Crie um novo Agent, adicione skill 'Web Search' e 'Google Sheets', configure o prompt de revisor com brand voice da OPC. Teste com 3 posts da fila.",
+        "plano": "1) Crie conta em relevanceai.com — plano free disponível · 2) Crie um Agent novo com nome 'Revisor de Conteúdo OPC' · 3) Adicione skills: Web Search + Google Sheets (para puxar os posts da fila) · 4) Configure prompt com brand voice da OPC e teste com 5 posts da fila de aprovação",
         "fonte": {
-          "t": "Self-Hosted AI Starter Kit with n8n + Docker (2026 Guide) — DEV Community",
-          "u": "https://dev.to/jangwook_kim_e31e7291ad98/how-to-self-host-n8n-with-docker-ai-workflow-automation-guide-2026-3lec"
+          "t": "Relevance AI Review 2026 — Building AI Agents for 4 Months",
+          "u": "https://dev.to/nova_gg/relevance-ai-review-2026-i-used-it-for-4-months-to-build-ai-agents-honest-verdict-4631"
         },
-        "video": {"t": "", "u": ""}
+        "video": {
+          "t": "Relevance AI 2026 — Build Your First AI Agent in 10 Minutes",
+          "u": ""
+        }
       }
     ]
   }
