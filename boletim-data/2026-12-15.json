@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-15",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "🏫 Caio — AD Henderson",
+      "t": "Resposta automática: candidatura 1ª série Caio no AD Henderson (FAU) — 2027-2028",
+      "why": "Email automático de coepk12@fau.edu confirmou o recebimento da candidatura para o ano letivo 2027-2028. Próximo passo: aguardar notificação de loteria (jan/fev).",
+      "go": "tip"
+    },
+    {
+      "tag": "🚨 ads_pulse.yml FAILED",
+      "t": "ads_pulse.yml falhou NOVAMENTE — run #49505526886 (09h16 de hoje)",
+      "why": "Email automático chegou às 9h16 — falha no workflow de monitoramento de ads. Verificar logs do GitHub Actions e corrigir.",
+      "go": "ads"
+    },
+    {
+      "tag": "📉 OPC Ads fraco",
+      "t": "30 dias: $145 gastos, 18 cliques, apenas 1 conversão — CPL de $145 é alto",
+      "why": "O relatório semanal de hoje mostra custo por lead altíssimo. Card de Demand Gen + Maps pode ajudar a otimizar.",
+      "go": "ads"
+    },
+    {
+      "tag": "⏰ Aprovações Pendentes",
+      "t": "338 posts OPC + 32 do News Brasil ainda na fila — email de ontem",
+      "why": "O email de aprovação de ontem (14/12) lista 370 posts aguardando revisão. Descript pode acelerar o pipeline.",
+      "go": "conteudo"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-15",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-15",
+        "top": true,
+        "t": "Body Doubling para TDAH: trabalhe ao lado de alguém (mesmo online) e finalize metas",
+        "resumo": "Body doubling é a prática de trabalhar em silêncio na presença de outra pessoa — real ou virtual. Para o TDAH, essa presença cria responsabilidade social suficiente para manter o foco e terminar tarefas.",
+        "porque": "O cérebro com TDAH muitas vezes só acessa o córtex pré-frontal (planejamento + execução) quando há um observador externo. É neurobiologia, não preguiça.",
+        "aplicar": "Abra o Focusmate.com, agende uma sessão de 25 ou 50 min, declare sua meta ao parceiro no início e trabalhe em silêncio. Funciona para qualquer tarefa — relatórios, e-mails, planejamento de obra.",
+        "plano": "1) Crie conta grátis no Focusmate.com (3 sessões/semana) · 2) Escolha um horário fixo amanhã (ex.: 9h) e reserve · 3) Liste 1 tarefa que você vem evitando e use ela como meta da 1ª sessão · 4) Avalie: terminou? Repita na semana que vem",
+        "fonte": {
+          "t": "Cleveland Clinic: Body Doubling for ADHD",
+          "u": "https://health.clevelandclinic.org/body-doubling-for-adhd"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-15",
+        "top": true,
+        "t": "Arroz Frito Vegano com Edamame e Legumes — 20 minutos, kid-friendly",
+        "resumo": "Versão plant-based do clássico fried rice asiático: arroz de ontem, edamame congelado, cenoura, milho, molho shoyu e gergelim. Pronto em 20 min, sem leite de vaca, aprovado por crianças.",
+        "porque": "Edamame entrega proteína completa (9g/100g) sem textura estranha para crianças. O arroz de um dia antes fica mais sequinho e não empapa na frigideira.",
+        "aplicar": "Use arroz branco ou integral já cozido (pode ser do dia anterior), edamame descongelado, cenoura ralada, milho, alho, shoyu e azeite de gergelim. Saltear tudo em fogo alto por 10 min.",
+        "plano": "1) Descongele 1 xíc de edamame na véspera (ou na geladeira) · 2) Refogue alho+cenoura 3 min em wok quente · 3) Adicione arroz, edamame, milho e shoyu; mexa em fogo alto 7 min · 4) Finalize com azeite de gergelim e cebolinha",
+        "fonte": {
+          "t": "Laura Fuentes: Edamame Fried Rice",
+          "u": "https://www.laurafuentes.com/edamame-fried-rice/"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-15",
+        "top": true,
+        "t": "Printful 2026: bordado premium + tees longline femininas com reviews reais",
+        "resumo": "Printful é referência em qualidade de bordado e oferece camisetas longline femininas (Bella+Canvas 6003). Integração direta com Etsy/Shopify, sem estoque. Reviews no Trustpilot: 4.4★ com 7.000+ avaliações.",
+        "porque": "Bordado em Printful usa cabeças de bordado Tajima — resultado final comparável a peças físicas de loja. Para marca premium, o toque importa tanto quanto o design.",
+        "aplicar": "Crie conta grátis, suba seu design vetorial (AI/EPS), escolha Bella+Canvas 6003 longline, peça mockup e amostra física ($10-15) antes de publicar na loja.",
+        "plano": "1) Acesse printful.com e crie conta grátis · 2) Upload do vetor da sua logo/arte (mín. 300 DPI) · 3) Configure produto: Bella+Canvas 6003 longline, cores escuras · 4) Peça amostra física antes de lançar — verifique costura e cor do bordado",
+        "fonte": {
+          "t": "Printful Reviews — Trustpilot",
+          "u": "https://www.trustpilot.com/review/printful.com"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-15",
+        "top": true,
+        "t": "Descript: edite vídeo como texto, clone sua voz e gere legendas automáticas",
+        "resumo": "Descript transcreve o vídeo e deixa você cortar cenas deletando palavras no texto. Overdub clona sua voz para corrigir erros sem regravar. Funciona para Reels, carrosséis e podcasts.",
+        "porque": "Para quem tem 338 posts na fila, editar no texto (não na timeline) reduz o tempo de corte em ~60%. Overdub elimina regravações para corrigir um nome ou data errada.",
+        "aplicar": "Importe o vídeo bruto no Descript, leia a transcrição, delete as partes que não quer (o vídeo corta junto), use Overdub para substituir palavras e exporte para Instagram.",
+        "plano": "1) Crie conta grátis em descript.com (3h de transcrição/mês) · 2) Importe 1 vídeo de OPC já gravado · 3) Delete hesitações e partes longas pelo texto — veja o corte automático · 4) Exporte 9:16 para Reels e compare tempo vs edição manual",
+        "fonte": {
+          "t": "Style Factory: Descript Review 2026",
+          "u": "https://www.stylefactoryproductions.com/blog/descript-review"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-15",
+        "top": true,
+        "t": "Runway Gen-3 Alpha Turbo: transforme foto de antes/depois em vídeo para o Instagram da OPC",
+        "resumo": "Runway Gen-3 Alpha Turbo aceita imagem + prompt e gera vídeo realista de 5-10 segundos. Ideal para transformar fotos estáticas de obras em animações de reveal para Instagram.",
+        "porque": "Vídeos de before/after têm 3x mais engajamento que fotos estáticas em perfis de construção. Com Runway, qualquer foto de obra vira conteúdo em 2 min — sem câmera, sem edição complexa.",
+        "aplicar": "Acesse runwayml.com > Image to Video > faça upload da foto do after > prompt: 'slow camera pull back revealing finished construction, cinematic, 4K' > gere 5s > poste no Reels.",
+        "plano": "1) Acesse runwayml.com (plano grátis: 125 créditos) · 2) Escolha 1 foto de obra finalizada da OPC · 3) Use Image to Video com prompt de reveal lento · 4) Gere 2-3 variações, escolha a melhor e agende no Instagram",
+        "fonte": {
+          "t": "Runway ML — Gen-3 Alpha Turbo",
+          "u": ""
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-15",
+        "top": true,
+        "t": "Venezuela 2026: Maduro inicia 3º mandato, González Urrutia no exílio e negociações com EUA",
+        "resumo": "Nicolás Maduro assumiu seu controverso 3º mandato em janeiro de 2026 após eleições contestadas. Edmundo González Urrutia, que a oposição e vários países reconhecem como presidente legítimo, permanece no exílio. Os EUA retomaram negociações em 2026, mirando acesso ao petróleo venezuelano.",
+        "porque": "A Venezuela é o maior produtor de petróleo da América Latina e sua instabilidade afeta preços de energia, fluxo migratório para os EUA (e Flórida especificamente) e relações hemisféricas.",
+        "aplicar": "Para conteúdo: 'Por que a crise da Venezuela importa para a Flórida?' — imigração, petróleo, política hispânica. Para negócios: monitorar sanções petrolíferas dos EUA que podem afetar custos de energia na construção.",
+        "plano": "1) Acompanhe VOA Español ou Reuters América Latina para updates semanais · 2) Mapeie como a imigração venezuelana na Flórida afeta o mercado de trabalho da construção local · 3) Produza 1 post educativo: 'O que está acontecendo na Venezuela?' — alto potencial de engajamento hispânico · 4) Monitore sanções de petróleo — possível impacto no diesel/asfalto",
+        "fonte": {
+          "t": "Venezuela — crise política 2026",
+          "u": ""
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-15",
+        "top": true,
+        "t": "Demand Gen + Google Maps 2026: pins patrocinados no Maps para contratistas locais",
+        "resumo": "O Google Demand Gen integra com Google Maps — anúncios aparecem como pins patrocinados quando usuários buscam serviços no mapa. Para a Oak Park Construction, isso significa aparecer quando alguém busca 'reforma de banheiro perto de mim' direto no Maps.",
+        "porque": "70% das buscas por contratistas locais acontecem no mobile, e Maps é o primeiro destino. Pins patrocinados no Maps têm CTR médio mais alto que anúncios de busca tradicionais para serviços locais.",
+        "aplicar": "No Google Ads, crie campanha Demand Gen > ative integração Maps > configure raio de 25 milhas ao redor de Fort Lauderdale > use foto real de obra finalizada como criativo > CTA: 'Solicitar orçamento'.",
+        "plano": "1) Acesse sua conta Google Ads > Nova campanha > Demand Gen · 2) Ative 'Expandir para Google Maps' nas configurações de posicionamento · 3) Defina raio 25mi em Fort Lauderdale + audiência 'homeowners' · 4) Carregue 2-3 fotos de obras reais (antes/depois) e teste por 2 semanas vs campanha atual",
+        "fonte": {
+          "t": "Pin Meto: Google Demand Gen + Maps 2026",
+          "u": "https://www.pinmeto.com/news/google-demand-gen-product-feeds-maps-2026/"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-15",
+        "top": true,
+        "t": "Make.com Sub-Agents 2026: agentes de IA que terminam tarefas com raciocínio transparente",
+        "resumo": "Make.com lançou Sub-Agents em julho de 2026 — agentes de IA que podem ser chamados por outros agentes, com raciocínio visível passo a passo. Permite criar workflows onde um agente orquestra outros para completar tarefas como 'aprovar posts e agendar no Instagram'.",
+        "porque": "Com 338 posts na fila de aprovação, um Sub-Agent pode: (1) ler cada post, (2) verificar se segue guidelines da OPC, (3) agendar aprovados automaticamente — sem intervenção manual.",
+        "aplicar": "No Make.com, crie um Scenario com o módulo 'AI Agent', configure com instruções de aprovação da OPC, conecte ao seu drive de posts e ao agendador. O agente processa cada post e só escala para você os casos dúbios.",
+        "plano": "1) Acesse make.com > criar Scenario > adicionar módulo 'AI Agent' · 2) Escreva as instruções: 'Você é o aprovador de conteúdo da OPC. Aprove posts que sigam as guidelines. Rejeite os que não seguem.' · 3) Conecte ao Google Drive com os 338 posts pendentes · 4) Teste com 10 posts primeiro — valide accuracy antes de rodar tudo",
+        "fonte": {
+          "t": "Make.com Blog: Next-Generation AI Agents",
+          "u": "https://www.make.com/en/blog/announcing-next-generation-make-ai-agents"
+        },
+        "video": {
+          "t": "",
+          "u": ""
+        }
+      }
+    ]
+  }
+}

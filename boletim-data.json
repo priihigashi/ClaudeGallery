@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "⏰ 370 Aprovações",
-      "t": "338 posts OPC + 32 do News Brasil aguardando aprovação — pipeline travado",
-      "why": "Dois emails de aprovação chegaram ontem: 338 posts da OPC e 32 do News Brasil estão na fila sem publicar. A cada dia acumulado o volume aumenta e a decisão fica mais difícil. Liberar hoje pelo menos os 10 mais prontos = semana com conteúdo publicado sem depender de revisar tudo.",
-      "go": "conteudo"
+      "tag": "🏫 Caio — AD Henderson",
+      "t": "Resposta automática: candidatura 1ª série Caio no AD Henderson (FAU) — 2027-2028",
+      "why": "Email automático de coepk12@fau.edu confirmou o recebimento da candidatura para o ano letivo 2027-2028. Próximo passo: aguardar notificação de loteria (jan/fev).",
+      "go": "tip"
     },
     {
-      "tag": "💸 Retell AI + Imposto CA",
-      "t": "Retell AI: imposto de California em SaaS começa em 1-jan-2027 — verificar conta",
-      "why": "Email de suporte do Retell AI (11/12): California aplicará sales tax em SaaS a partir de 1 de janeiro de 2027 (SB 122). Verificar se a conta está registrada como CA ou FL — impacto direto nas faturas mensais do agente de voz OPC.",
-      "go": "iafim"
-    },
-    {
-      "tag": "🔧 AI Tools Review",
-      "t": "Weekly Plugins & Agentes domingo 14-dez às 9h — preparar lista de aprovações",
-      "why": "Evento recorrente no calendário: domingo 14/12 às 9h. Semana com muitos novos tools entrados (n8n self-host, Submagic, PromeAI, Figma MCP). Boa hora para decidir o que ativa, o que sai e o que vai para o backlog antes de iniciar a próxima semana.",
-      "go": "iafim"
-    },
-    {
-      "tag": "⚠️ Anthropic API",
-      "t": "Credit Monitor: Anthropic com crédito baixo — fallback ativo desde 09-dez",
-      "why": "Email de alerta da Credit Monitor (09/12): Anthropic retornou low_credit. Agentes que usam a API Anthropic caem para o fallback automaticamente — mas se o fallback também falhar, o pipeline para silenciosamente. Verificar saldo na dashboard da Anthropic e recarregar antes da semana de trabalho.",
+      "tag": "🚨 ads_pulse.yml FAILED",
+      "t": "ads_pulse.yml falhou NOVAMENTE — run #49505526886 (09h16 de hoje)",
+      "why": "Email automático chegou às 9h16 — falha no workflow de monitoramento de ads. Verificar logs do GitHub Actions e corrigir.",
       "go": "ads"
+    },
+    {
+      "tag": "📉 OPC Ads fraco",
+      "t": "30 dias: $145 gastos, 18 cliques, apenas 1 conversão — CPL de $145 é alto",
+      "why": "O relatório semanal de hoje mostra custo por lead altíssimo. Card de Demand Gen + Maps pode ajudar a otimizar.",
+      "go": "ads"
+    },
+    {
+      "tag": "⏰ Aprovações Pendentes",
+      "t": "338 posts OPC + 32 do News Brasil ainda na fila — email de ontem",
+      "why": "O email de aprovação de ontem (14/12) lista 370 posts aguardando revisão. Descript pode acelerar o pipeline.",
+      "go": "conteudo"
     }
   ],
   "history": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,152 +37,152 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-12",
+        "id": "tip-2026-12-15",
         "top": true,
-        "t": "Implementation Intentions para TDAH: 'Se X → Então Faço Y' — O Truque que Fecha a Brecha entre Intenção e Ação",
-        "resumo": "TDAH cria uma enorme brecha entre 'quero fazer' e 'estou fazendo'. Implementation Intentions — planos no formato 'Se [situação] acontecer, Então [farei X]' — reduzem a carga cognitiva de tomar decisão no momento e aumentam a taxa de conclusão de tarefas em até 300% em estudos clínicos.",
-        "porque": "Estudos de Peter Gollwitzer mostram que vincular uma ação a um gatilho situacional específico automatiza o início — bypassa a função executiva que o TDAH deixa mais lenta. Funciona especialmente bem para tarefas que ficam na lista sem nunca começar.",
-        "aplicar": "Mapeie as 3 metas que ficam emperradas hoje. Para cada uma: defina o gatilho ('Se terminar o café da manhã, então abro o Notion por 10 min'). Cole os 3 'Se-Então' no seu app de lembretes como notificação programada no horário do gatilho.",
-        "plano": "1) Liste 3 tarefas que você adie mais — seja honesta · 2) Para cada uma: escreva 'Se [momento/lugar/evento], Então [ação específica de 10 min]' · 3) Programe a notificação exata no horário do gatilho — não 'tarde', mas '14h30' · 4) Avalie na sexta: quantas 'armadilhas' foram acionadas vs quantas funcionaram",
+        "t": "Body Doubling para TDAH: trabalhe ao lado de alguém (mesmo online) e finalize metas",
+        "resumo": "Body doubling é a prática de trabalhar em silêncio na presença de outra pessoa — real ou virtual. Para o TDAH, essa presença cria responsabilidade social suficiente para manter o foco e terminar tarefas.",
+        "porque": "O cérebro com TDAH muitas vezes só acessa o córtex pré-frontal (planejamento + execução) quando há um observador externo. É neurobiologia, não preguiça.",
+        "aplicar": "Abra o Focusmate.com, agende uma sessão de 25 ou 50 min, declare sua meta ao parceiro no início e trabalhe em silêncio. Funciona para qualquer tarefa — relatórios, e-mails, planejamento de obra.",
+        "plano": "1) Crie conta grátis no Focusmate.com (3 sessões/semana) · 2) Escolha um horário fixo amanhã (ex.: 9h) e reserve · 3) Liste 1 tarefa que você vem evitando e use ela como meta da 1ª sessão · 4) Avalie: terminou? Repita na semana que vem",
         "fonte": {
-          "t": "Implementation Intentions: Why ADHD Brains Need 'If-Then' Plans",
-          "u": "https://adhdfocusforward.substack.com/p/when-intention-outpaces-action-the"
+          "t": "Cleveland Clinic: Body Doubling for ADHD",
+          "u": "https://health.clevelandclinic.org/body-doubling-for-adhd"
         },
         "video": {
-          "t": "ADHD & Implementation Intentions — How 'If-Then Planning' Works",
+          "t": "",
           "u": ""
         }
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-12",
+        "id": "receita-2026-12-15",
         "top": true,
-        "t": "Pad Thai Vegano com Tofu — 30 Min, 1 Frigideira, Kid-Friendly Sem Molho de Peixe",
-        "resumo": "Versão 100% vegana do clássico tailandês: macarrão de arroz, tofu extra-firme prensado, molho tamari+tamarindo+maple, broto de feijão e amendoim. Sem molho de peixe, sem ovo, sem leite. Pronto em 30 minutos em uma frigideira só.",
-        "porque": "Pad Thai é o prato oriental mais pedido por crianças — a versão vegana mantém o perfil de sabor doce-salgado-ácido sem ingredientes animais. Tofu prensado imita a textura do camarão sem o sabor que crianças rejeitam. Alta em proteína (~18g/porção) e fibra.",
-        "aplicar": "Pré-prensione o tofu ontem à noite (ou 30 min antes). Misture o molho (tamari:tamarindo:maple = 3:2:1). Refogue tofu, adicione macarrão pré-cozido, molho e broto de feijão. Finalize com amendoim e cebolinha. Rende 4 porções.",
-        "plano": "1) Presse o tofu extra-firme por 30 min (pano de prato + peso) · 2) Hidrate o macarrão de arroz em água morna 10 min — não cozinhe · 3) Refogue tofu em óleo de gergelim, adicione macarrão + molho, saltei 3-4 min · 4) Sirva com amendoim, cebolinha e fatia de limão — crianças montam o próprio prato",
+        "t": "Arroz Frito Vegano com Edamame e Legumes — 20 minutos, kid-friendly",
+        "resumo": "Versão plant-based do clássico fried rice asiático: arroz de ontem, edamame congelado, cenoura, milho, molho shoyu e gergelim. Pronto em 20 min, sem leite de vaca, aprovado por crianças.",
+        "porque": "Edamame entrega proteína completa (9g/100g) sem textura estranha para crianças. O arroz de um dia antes fica mais sequinho e não empapa na frigideira.",
+        "aplicar": "Use arroz branco ou integral já cozido (pode ser do dia anterior), edamame descongelado, cenoura ralada, milho, alho, shoyu e azeite de gergelim. Saltear tudo em fogo alto por 10 min.",
+        "plano": "1) Descongele 1 xíc de edamame na véspera (ou na geladeira) · 2) Refogue alho+cenoura 3 min em wok quente · 3) Adicione arroz, edamame, milho e shoyu; mexa em fogo alto 7 min · 4) Finalize com azeite de gergelim e cebolinha",
         "fonte": {
-          "t": "Easy Tofu Pad Thai (Vegan) — Minimalist Baker",
-          "u": "https://minimalistbaker.com/easy-tofu-pad-thai/"
+          "t": "Laura Fuentes: Edamame Fried Rice",
+          "u": "https://www.laurafuentes.com/edamame-fried-rice/"
         },
         "video": {
-          "t": "Vegan Pad Thai in 30 Minutes",
+          "t": "",
           "u": ""
         }
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-12",
+        "id": "merch-2026-12-15",
         "top": true,
-        "t": "Yoycol 2026 — POD Chinês com 1.000+ Produtos e All-Over Print Real: Menor Preço Base do Mercado para DTF e Sublimação",
-        "resumo": "Yoycol é uma plataforma POD de Shenzhen que oferece mais de 1.000 produtos (roupas, acessórios, casa), com base de custo 20-40% menor que Printful/Printify para itens similares. All-over print real, opção de bordado, e tees longline femininas com mockup 3D automático.",
-        "porque": "Para quem vende merch com margem apertada, o custo base faz toda a diferença. Yoycol entrega DTF e sublimação de qualidade com fulfillment global (EUA, Europa, Brasil). Reviews no Trustpilot mostram consistência de qualidade em pedidos repetidos — diferente de concorrentes mais baratos que variam muito.",
-        "aplicar": "Acesse yoycol.com, crie conta grátis e navegue em 'Women's Apparel' para longlines. Compare o preço base com seu fornecedor atual. Faça 1 pedido de amostra ($20-30) antes de migrar catálogo. Integração com Shopify, Etsy e WooCommerce disponível.",
-        "plano": "1) Acesse yoycol.com e crie conta — integração Shopify em 2 cliques · 2) Escolha 3 produtos do seu catálogo atual e compare preço base vs Printful/Printify · 3) Crie mockups dos 3 produtos com a ferramenta 3D deles · 4) Peça amostra física antes de publicar — avalie acabamento bordado e sublimação",
+        "t": "Printful 2026: bordado premium + tees longline femininas com reviews reais",
+        "resumo": "Printful é referência em qualidade de bordado e oferece camisetas longline femininas (Bella+Canvas 6003). Integração direta com Etsy/Shopify, sem estoque. Reviews no Trustpilot: 4.4★ com 7.000+ avaliações.",
+        "porque": "Bordado em Printful usa cabeças de bordado Tajima — resultado final comparável a peças físicas de loja. Para marca premium, o toque importa tanto quanto o design.",
+        "aplicar": "Crie conta grátis, suba seu design vetorial (AI/EPS), escolha Bella+Canvas 6003 longline, peça mockup e amostra física ($10-15) antes de publicar na loja.",
+        "plano": "1) Acesse printful.com e crie conta grátis · 2) Upload do vetor da sua logo/arte (mín. 300 DPI) · 3) Configure produto: Bella+Canvas 6003 longline, cores escuras · 4) Peça amostra física antes de lançar — verifique costura e cor do bordado",
         "fonte": {
-          "t": "Yoycol Reviews — Trustpilot",
-          "u": "https://www.trustpilot.com/review/yoycol.com"
+          "t": "Printful Reviews — Trustpilot",
+          "u": "https://www.trustpilot.com/review/printful.com"
         },
         "video": {
-          "t": "Yoycol POD Review 2026 — All-Over Print Quality Test",
+          "t": "",
           "u": ""
         }
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-12",
+        "id": "conteudo-2026-12-15",
         "top": true,
-        "t": "Klap 2026 — IA Detecta os Melhores Momentos do Seu Vídeo Longo e Entrega Clips 9:16 com Legendas Animadas e Reframe Automático",
-        "resumo": "Klap analisa vídeos longos (YouTube, Zoom, podcast) e extrai automaticamente os 5-10 melhores momentos para Reels/TikTok/Shorts. Adiciona legendas animadas, reformata para 9:16 com reframe inteligente do rosto, e entrega clips prontos para publicar — sem edição manual.",
-        "porque": "O gargalo de conteúdo não é criatividade, é produção. Com 338 posts na fila, qualquer vídeo de reunião ou processo da OPC pode virar 5 Reels em 10 minutos. Klap substitui o trabalho de um editor para clips de corte — deixando o editor humano para conteúdo que realmente precisa de toque criativo.",
-        "aplicar": "Suba um vídeo de 10-20 min da OPC (walkthrough de obra, reunião de briefing) em klap.app. Escolha os 5 clips que a IA sugeriu. Ajuste a legenda de um deles para testar a customização. Exporte e publique.",
-        "plano": "1) Acesse klap.app e faça upload de um vídeo da OPC já existente (mínimo 5 min) · 2) Aguarde 5-10 min — a IA identifica os melhores momentos automaticamente · 3) Revise os clips sugeridos e ajuste qual trecho usar (se necessário) · 4) Exporte 3-5 clips com legenda em PT-BR e agende no Meta Business Suite",
+        "t": "Descript: edite vídeo como texto, clone sua voz e gere legendas automáticas",
+        "resumo": "Descript transcreve o vídeo e deixa você cortar cenas deletando palavras no texto. Overdub clona sua voz para corrigir erros sem regravar. Funciona para Reels, carrosséis e podcasts.",
+        "porque": "Para quem tem 338 posts na fila, editar no texto (não na timeline) reduz o tempo de corte em ~60%. Overdub elimina regravações para corrigir um nome ou data errada.",
+        "aplicar": "Importe o vídeo bruto no Descript, leia a transcrição, delete as partes que não quer (o vídeo corta junto), use Overdub para substituir palavras e exporte para Instagram.",
+        "plano": "1) Crie conta grátis em descript.com (3h de transcrição/mês) · 2) Importe 1 vídeo de OPC já gravado · 3) Delete hesitações e partes longas pelo texto — veja o corte automático · 4) Exporte 9:16 para Reels e compare tempo vs edição manual",
         "fonte": {
-          "t": "Klap Review: AI Clip Maker for Content Creators — The Brand Hopper",
-          "u": "https://thebrandhopper.com/learning-resources/klap-review-ai-clip-maker/"
+          "t": "Style Factory: Descript Review 2026",
+          "u": "https://www.stylefactoryproductions.com/blog/descript-review"
         },
         "video": {
-          "t": "Klap AI — Turn Long Videos into Viral Shorts Automatically",
+          "t": "",
           "u": ""
         }
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-12",
+        "id": "obra-2026-12-15",
         "top": true,
-        "t": "Virtual Staging AI 2026 — Fotos de Cômodo Vazio Viram Ambiente Decorado em Segundos: Proposta Visual + Conteúdo para o Instagram da OPC",
-        "resumo": "Virtual Staging AI transforma fotos de ambientes vazios ou em construção em renders decorados profissionais em 30 segundos. Escolha o estilo (moderno, escandinavo, industrial), o tipo de cômodo, e a IA renderiza um ambiente completo sem nenhum software de design. Ideal para propostas de cliente e conteúdo de before/after.",
-        "porque": "Clientes da OPC precisam visualizar o resultado antes de decidir. Uma foto de obra bruta virada em render decorado cria o 'efeito wow' que fecha contratos e gera engajamento enorme no Instagram. Before/after é o formato de maior alcance orgânico para construção e reforma.",
-        "aplicar": "Fotografe 2-3 cômodos em estado atual (pode ser só com celular, luz natural). Suba em virtualstagingai.com, escolha 'Modern' ou 'Scandinavian', aguarde 30s. Salve as versões com e sem móveis para o antes/depois. Publique como carrossel ou reel.",
-        "plano": "1) Escolha 1 obra em andamento — fotografe cômodo principal com luz natural · 2) Acesse virtualstagingai.com, suba a foto, escolha estilo e tipo de ambiente · 3) Aguarde 30s — baixe o render decorado (geralmente $1-3/imagem) · 4) Monte carrossel before/after no Instagram Stories e feed — inclua CTA 'Quer ver como fica o seu?'",
+        "t": "Runway Gen-3 Alpha Turbo: transforme foto de antes/depois em vídeo para o Instagram da OPC",
+        "resumo": "Runway Gen-3 Alpha Turbo aceita imagem + prompt e gera vídeo realista de 5-10 segundos. Ideal para transformar fotos estáticas de obras em animações de reveal para Instagram.",
+        "porque": "Vídeos de before/after têm 3x mais engajamento que fotos estáticas em perfis de construção. Com Runway, qualquer foto de obra vira conteúdo em 2 min — sem câmera, sem edição complexa.",
+        "aplicar": "Acesse runwayml.com > Image to Video > faça upload da foto do after > prompt: 'slow camera pull back revealing finished construction, cinematic, 4K' > gere 5s > poste no Reels.",
+        "plano": "1) Acesse runwayml.com (plano grátis: 125 créditos) · 2) Escolha 1 foto de obra finalizada da OPC · 3) Use Image to Video com prompt de reveal lento · 4) Gere 2-3 variações, escolha a melhor e agende no Instagram",
         "fonte": {
-          "t": "Virtual Staging AI — virtualstagingai.com",
-          "u": "https://www.virtualstagingai.app"
+          "t": "Runway ML — Gen-3 Alpha Turbo",
+          "u": ""
         },
         "video": {
-          "t": "Virtual Staging AI — Before & After in 30 Seconds",
+          "t": "",
           "u": ""
         }
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-12",
+        "id": "geo-2026-12-15",
         "top": true,
-        "t": "Sudão 2026 — A Maior Crise Humanitária do Planeta Que a Mídia Brasileira Quase Não Cobre",
-        "resumo": "Desde abril de 2023, o Sudão vive uma guerra civil entre o exército regular (SAF) e as Forças de Apoio Rápido (RSF). Resultado: 25 milhões de pessoas em insegurança alimentar severa, 8 milhões de deslocados internos — superando Ucrânia e Gaza em números absolutos. E quase zero cobertura no Brasil.",
-        "porque": "Jornalistas e criadores de conteúdo que cobrem geopolítica têm uma janela única aqui: o Sudão é a maior crise humanitária ativa do mundo, ainda sub-coberta pela mídia ocidental focada em outros conflitos. Quem explica isso em PT-BR tem audiência garantida entre o público que quer entender o mundo além do mainstream.",
-        "aplicar": "Leia o briefing do CFR e as atualizações do OCHA. Escolha 1 ângulo específico (mineração de ouro financiando a guerra, bloqueio de ajuda humanitária, êxodo para o Egito). Produza um carrossel com 5 slides explicando a crise de forma visual.",
-        "plano": "1) Leia o CFR In Brief sobre o Sudão (5 min — link abaixo) · 2) Escolha 1 ângulo específico: quem está financiando cada lado? · 3) Monte 5 slides: contexto, quem são os grupos, o que está em jogo, impacto humanitário, o que o Brasil tem a ver · 4) Publique com hashtags #Sudão #Geopolítica #CriseHumanitária",
+        "t": "Venezuela 2026: Maduro inicia 3º mandato, González Urrutia no exílio e negociações com EUA",
+        "resumo": "Nicolás Maduro assumiu seu controverso 3º mandato em janeiro de 2026 após eleições contestadas. Edmundo González Urrutia, que a oposição e vários países reconhecem como presidente legítimo, permanece no exílio. Os EUA retomaram negociações em 2026, mirando acesso ao petróleo venezuelano.",
+        "porque": "A Venezuela é o maior produtor de petróleo da América Latina e sua instabilidade afeta preços de energia, fluxo migratório para os EUA (e Flórida especificamente) e relações hemisféricas.",
+        "aplicar": "Para conteúdo: 'Por que a crise da Venezuela importa para a Flórida?' — imigração, petróleo, política hispânica. Para negócios: monitorar sanções petrolíferas dos EUA que podem afetar custos de energia na construção.",
+        "plano": "1) Acompanhe VOA Español ou Reuters América Latina para updates semanais · 2) Mapeie como a imigração venezuelana na Flórida afeta o mercado de trabalho da construção local · 3) Produza 1 post educativo: 'O que está acontecendo na Venezuela?' — alto potencial de engajamento hispânico · 4) Monitore sanções de petróleo — possível impacto no diesel/asfalto",
         "fonte": {
-          "t": "Sudan's Humanitarian Crisis — Council on Foreign Relations",
-          "u": "https://www.cfr.org/in-brief/what-extent-sudans-humanitarian-crisis"
+          "t": "Venezuela — crise política 2026",
+          "u": ""
         },
         "video": {
-          "t": "Sudan Civil War Explained 2026",
+          "t": "",
           "u": ""
         }
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-12",
+        "id": "ads-2026-12-15",
         "top": true,
-        "t": "Regras de Valor de Conversão no Google Ads 2026: Diga ao Algoritmo Qual Lead Vale Mais — Smart Bidding Prioriza os Certos",
-        "resumo": "Conversion Value Rules permitem multiplicar o valor de uma conversão com base em características do usuário: localização, dispositivo, público-alvo. Se um lead de Miami vale 3x mais que um de outra cidade, você configura a regra e o Smart Bidding automaticamente dá lances maiores para esse público — sem mudança de campanha.",
-        "porque": "A maioria das contas de Google Ads trata todos os leads como iguais, desperdiçando orçamento em conversões de baixo valor. Para a OPC que tem contratos de alto ticket em áreas específicas da Florida, Conversion Value Rules permitem que o algoritmo aprenda quais leads fecham e quais não — melhorando ROAS sem mexer na estrutura da campanha.",
-        "aplicar": "Acesse sua conta Google Ads → Ferramentas → Medição → Configurações de conversão → Regras de valor. Crie uma regra para 'Localização: Miami-Dade County' com multiplicador 2.0. Aplique em 1 campanha de geração de leads por 2 semanas. Compare CPA antes/depois.",
-        "plano": "1) Identifique seus 2 segmentos de maior valor (ex: leads de Miami, leads de dispositivo desktop) · 2) Acesse Ferramentas > Medição > Regras de valor de conversão no Google Ads · 3) Crie regra com multiplicador 1.5–3.0 para o segmento de alto valor · 4) Monitore em 2 semanas: o Smart Bidding deve começar a priorizar esses leads automaticamente",
+        "t": "Demand Gen + Google Maps 2026: pins patrocinados no Maps para contratistas locais",
+        "resumo": "O Google Demand Gen integra com Google Maps — anúncios aparecem como pins patrocinados quando usuários buscam serviços no mapa. Para a Oak Park Construction, isso significa aparecer quando alguém busca 'reforma de banheiro perto de mim' direto no Maps.",
+        "porque": "70% das buscas por contratistas locais acontecem no mobile, e Maps é o primeiro destino. Pins patrocinados no Maps têm CTR médio mais alto que anúncios de busca tradicionais para serviços locais.",
+        "aplicar": "No Google Ads, crie campanha Demand Gen > ative integração Maps > configure raio de 25 milhas ao redor de Fort Lauderdale > use foto real de obra finalizada como criativo > CTA: 'Solicitar orçamento'.",
+        "plano": "1) Acesse sua conta Google Ads > Nova campanha > Demand Gen · 2) Ative 'Expandir para Google Maps' nas configurações de posicionamento · 3) Defina raio 25mi em Fort Lauderdale + audiência 'homeowners' · 4) Carregue 2-3 fotos de obras reais (antes/depois) e teste por 2 semanas vs campanha atual",
         "fonte": {
-          "t": "Regras de valor de conversão — Google Ads Help",
-          "u": "https://support.google.com/google-ads/answer/10518330"
+          "t": "Pin Meto: Google Demand Gen + Maps 2026",
+          "u": "https://www.pinmeto.com/news/google-demand-gen-product-feeds-maps-2026/"
         },
         "video": {
-          "t": "Google Ads Conversion Value Rules — Smart Bidding Setup",
+          "t": "",
           "u": ""
         }
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-12",
+        "id": "iafim-2026-12-15",
         "top": true,
-        "t": "Relevance AI 2026 — Plataforma No-Code para Times de Agentes IA: Crie um 'Funcionário IA' em Minutos, sem Código",
-        "resumo": "Relevance AI permite criar agentes de IA com memória, ferramentas e personalidade usando uma interface visual. Cada agente pode ter 'skills' (procurar na web, enviar email, consultar planilha), ser ativado por webhook ou Schedule, e trabalhar em equipe com outros agentes. Sem código, sem APIs expostas.",
-        "porque": "Para a OPC, um 'assistente de aprovação de conteúdo' pode revisar os 338 posts pendentes automaticamente: verifica brand voice, sugere legenda alternativa, e só envia para aprovação humana o que realmente precisar. Relevance AI tem essa arquitetura pronta — basta configurar as skills.",
-        "aplicar": "Acesse relevanceai.com, crie conta grátis (plano free com 100 credits/dia). Crie um novo Agent, adicione skill 'Web Search' e 'Google Sheets', configure o prompt de revisor com brand voice da OPC. Teste com 3 posts da fila.",
-        "plano": "1) Crie conta em relevanceai.com — plano free disponível · 2) Crie um Agent novo com nome 'Revisor de Conteúdo OPC' · 3) Adicione skills: Web Search + Google Sheets (para puxar os posts da fila) · 4) Configure prompt com brand voice da OPC e teste com 5 posts da fila de aprovação",
+        "t": "Make.com Sub-Agents 2026: agentes de IA que terminam tarefas com raciocínio transparente",
+        "resumo": "Make.com lançou Sub-Agents em julho de 2026 — agentes de IA que podem ser chamados por outros agentes, com raciocínio visível passo a passo. Permite criar workflows onde um agente orquestra outros para completar tarefas como 'aprovar posts e agendar no Instagram'.",
+        "porque": "Com 338 posts na fila de aprovação, um Sub-Agent pode: (1) ler cada post, (2) verificar se segue guidelines da OPC, (3) agendar aprovados automaticamente — sem intervenção manual.",
+        "aplicar": "No Make.com, crie um Scenario com o módulo 'AI Agent', configure com instruções de aprovação da OPC, conecte ao seu drive de posts e ao agendador. O agente processa cada post e só escala para você os casos dúbios.",
+        "plano": "1) Acesse make.com > criar Scenario > adicionar módulo 'AI Agent' · 2) Escreva as instruções: 'Você é o aprovador de conteúdo da OPC. Aprove posts que sigam as guidelines. Rejeite os que não seguem.' · 3) Conecte ao Google Drive com os 338 posts pendentes · 4) Teste com 10 posts primeiro — valide accuracy antes de rodar tudo",
         "fonte": {
-          "t": "Relevance AI Review 2026 — Building AI Agents for 4 Months",
-          "u": "https://dev.to/nova_gg/relevance-ai-review-2026-i-used-it-for-4-months-to-build-ai-agents-honest-verdict-4631"
+          "t": "Make.com Blog: Next-Generation AI Agents",
+          "u": "https://www.make.com/en/blog/announcing-next-generation-make-ai-agents"
         },
         "video": {
-          "t": "Relevance AI 2026 — Build Your First AI Agent in 10 Minutes",
+          "t": "",
           "u": ""
         }
       }
