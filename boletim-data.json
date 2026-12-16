@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "🏫 Caio — AD Henderson",
-      "t": "Resposta automática: candidatura 1ª série Caio no AD Henderson (FAU) — 2027-2028",
-      "why": "Email automático de coepk12@fau.edu confirmou o recebimento da candidatura para o ano letivo 2027-2028. Próximo passo: aguardar notificação de loteria (jan/fev).",
+      "tag": "OPC",
+      "t": "338 posts OPC aguardando aprovação — pipeline acumulou",
+      "why": "Email de ontem: 338 posts da Oak Park Construction esperando sua revisão antes de publicar no Instagram",
+      "go": "conteudo"
+    },
+    {
+      "tag": "REEL",
+      "t": "Trial reel Krenak Sete Salões — conferir hoje às 16h",
+      "why": "Trial publicado ontem; decidir se compartilha com todos ou mantém — verificar tempo médio assistido e compartilhamentos",
+      "go": "obra"
+    },
+    {
+      "tag": "RE",
+      "t": "FL Real Estate: Fair Housing & ADA — sequência às 8h (Rule 1)",
+      "why": "Daily Advancer avançou Fair Housing & ADA ontem; sessão de hoje cobre os 7 princípios federais do Finishing Protocol",
       "go": "tip"
     },
     {
-      "tag": "🚨 ads_pulse.yml FAILED",
-      "t": "ads_pulse.yml falhou NOVAMENTE — run #49505526886 (09h16 de hoje)",
-      "why": "Email automático chegou às 9h16 — falha no workflow de monitoramento de ads. Verificar logs do GitHub Actions e corrigir.",
+      "tag": "LEAD",
+      "t": "Lead J Wilson — número bloqueado, transferência falhou ontem",
+      "why": "Lead ligou às 15h38; transfer para Mike não foi — acompanhamento pendente",
       "go": "ads"
-    },
-    {
-      "tag": "📉 OPC Ads fraco",
-      "t": "30 dias: $145 gastos, 18 cliques, apenas 1 conversão — CPL de $145 é alto",
-      "why": "O relatório semanal de hoje mostra custo por lead altíssimo. Card de Demand Gen + Maps pode ajudar a otimizar.",
-      "go": "ads"
-    },
-    {
-      "tag": "⏰ Aprovações Pendentes",
-      "t": "338 posts OPC + 32 do News Brasil ainda na fila — email de ontem",
-      "why": "O email de aprovação de ontem (14/12) lista 370 posts aguardando revisão. Descript pode acelerar o pipeline.",
-      "go": "conteudo"
     }
   ],
   "history": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,154 +37,130 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-15",
+        "id": "tip-2026-12-16",
         "top": true,
-        "t": "Body Doubling para TDAH: trabalhe ao lado de alguém (mesmo online) e finalize metas",
-        "resumo": "Body doubling é a prática de trabalhar em silêncio na presença de outra pessoa — real ou virtual. Para o TDAH, essa presença cria responsabilidade social suficiente para manter o foco e terminar tarefas.",
-        "porque": "O cérebro com TDAH muitas vezes só acessa o córtex pré-frontal (planejamento + execução) quando há um observador externo. É neurobiologia, não preguiça.",
-        "aplicar": "Abra o Focusmate.com, agende uma sessão de 25 ou 50 min, declare sua meta ao parceiro no início e trabalhe em silêncio. Funciona para qualquer tarefa — relatórios, e-mails, planejamento de obra.",
-        "plano": "1) Crie conta grátis no Focusmate.com (3 sessões/semana) · 2) Escolha um horário fixo amanhã (ex.: 9h) e reserve · 3) Liste 1 tarefa que você vem evitando e use ela como meta da 1ª sessão · 4) Avalie: terminou? Repita na semana que vem",
+        "t": "Alarmes Escalonados para TDAH: 3 Avisos Antes de Trocar de Tarefa (Não 1)",
+        "resumo": "Um único alarme não para o hiperfoco. A técnica usa 3 avisos: 20, 10 e 5 minutos antes da troca. O primeiro avisa que a mudança vem; o segundo diz para achar um ponto de parada; o terceiro é a saída.",
+        "porque": "TDAH tem dificuldade de transição, não só de foco. O cérebro precisa de tempo para encerrar o ciclo atual — um único alarme final cria urgência sem saída, levando à resistência ou à ignorância do aviso.",
+        "aplicar": "Configure 3 alarmes no iPhone com tons distintos para cada fase. Use também um timer visual (Time Timer) para tornar o tempo tangível enquanto trabalha.",
+        "plano": "1) Escolha a próxima tarefa que você sabe que vai hiperfoca. · 2) Coloque 3 alarmes: -20 min (aviso), -10 min (achar ponto de parada), -5 min (encerrar). · 3) No alarme de 10 min, escreva 1 linha sobre onde parou para retomar depois. · 4) Meça por 3 dias: você conseguiu sair na hora?",
         "fonte": {
-          "t": "Cleveland Clinic: Body Doubling for ADHD",
-          "u": "https://health.clevelandclinic.org/body-doubling-for-adhd"
+          "t": "ADHD and Task Switching: Transition Strategies — ADDitude",
+          "u": "https://www.additudemag.com/task-switching-transitions-adhd/"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-15",
+        "id": "receita-2026-12-16",
         "top": true,
-        "t": "Arroz Frito Vegano com Edamame e Legumes — 20 minutos, kid-friendly",
-        "resumo": "Versão plant-based do clássico fried rice asiático: arroz de ontem, edamame congelado, cenoura, milho, molho shoyu e gergelim. Pronto em 20 min, sem leite de vaca, aprovado por crianças.",
-        "porque": "Edamame entrega proteína completa (9g/100g) sem textura estranha para crianças. O arroz de um dia antes fica mais sequinho e não empapa na frigideira.",
-        "aplicar": "Use arroz branco ou integral já cozido (pode ser do dia anterior), edamame descongelado, cenoura ralada, milho, alho, shoyu e azeite de gergelim. Saltear tudo em fogo alto por 10 min.",
-        "plano": "1) Descongele 1 xíc de edamame na véspera (ou na geladeira) · 2) Refogue alho+cenoura 3 min em wok quente · 3) Adicione arroz, edamame, milho e shoyu; mexa em fogo alto 7 min · 4) Finalize com azeite de gergelim e cebolinha",
+        "t": "Macarrão Cremoso de Castanha de Caju com Espinafre — Sem Leite de Vaca, Kid-Friendly",
+        "resumo": "Molho cremoso feito com castanha de caju hidratada + água — sem leite de vaca. Espinafre fresco, alho e limão. Pronto em ~25 min; use penne ou rigatoni para o molho grudar bem.",
+        "porque": "Castanha de caju hidratada vira um creme denso sem lactose — textura de alfredo sem derivados de leite. Muito mais fácil de fazer com crianças do que parece, e aceita queijo vegano por cima.",
+        "aplicar": "Coloque as castanhas de molho na véspera (ou 1h em água quente). Bata com água, alho, sal e limão. Refogue o espinafre, misture com o macarrão al dente e o creme.",
+        "plano": "1) Hidrate 1 xíc. de castanha de caju crua por 4h+ (ou 1h em água quente). · 2) Bata no liquidificador com ¾ xíc. água, 1 dente de alho, suco de ½ limão e sal. · 3) Cozinhe 300g de penne; na mesma panela, refogue espinafre no azeite por 2 min. · 4) Misture tudo e sirva com queijo vegano ralado (Violife ou similar) — crianças aceitam bem.",
         "fonte": {
-          "t": "Laura Fuentes: Edamame Fried Rice",
-          "u": "https://www.laurafuentes.com/edamame-fried-rice/"
+          "t": "Pasta with Spinach & Cashew Cream — Veganuary",
+          "u": "https://veganuary.com/en-in/recipes/pasta-with-spinach-cashew-cream"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-15",
+        "id": "merch-2026-12-16",
         "top": true,
-        "t": "Printful 2026: bordado premium + tees longline femininas com reviews reais",
-        "resumo": "Printful é referência em qualidade de bordado e oferece camisetas longline femininas (Bella+Canvas 6003). Integração direta com Etsy/Shopify, sem estoque. Reviews no Trustpilot: 4.4★ com 7.000+ avaliações.",
-        "porque": "Bordado em Printful usa cabeças de bordado Tajima — resultado final comparável a peças físicas de loja. Para marca premium, o toque importa tanto quanto o design.",
-        "aplicar": "Crie conta grátis, suba seu design vetorial (AI/EPS), escolha Bella+Canvas 6003 longline, peça mockup e amostra física ($10-15) antes de publicar na loja.",
-        "plano": "1) Acesse printful.com e crie conta grátis · 2) Upload do vetor da sua logo/arte (mín. 300 DPI) · 3) Configure produto: Bella+Canvas 6003 longline, cores escuras · 4) Peça amostra física antes de lançar — verifique costura e cor do bordado",
+        "t": "Apliiq 2026 — POD Americano com Bordado Real e Private Label para Tees Longline Femininas",
+        "resumo": "Apliiq é um POD americano fundado em 2009 focado em moda de qualidade. Destaque: bordado (embroidery) próprio — reviews no Shopify elogiam bordado preto-no-preto sem franzido. Oferece private label (sua marca, não a deles).",
+        "porque": "A maioria do POD entrega estampas digitais com toque de papel. Apliiq entrega bordado real + rótulo personalizado — o cliente sente a diferença nas mãos. Para uma marca que quer premium, isso é o diferencial.",
+        "aplicar": "Peça uma amostra antes de lançar — o custo de sample é o investimento que separa a marca que parece profissional da que parece genérica.",
+        "plano": "1) Crie conta em apliiq.com (integração Shopify disponível). · 2) Escolha 1 modelo de tee longline feminina e faça um pedido de amostra com bordado. · 3) Fotografe ao lado de um produto comum de outro POD para o 'reveal' nas redes. · 4) Se aprovar qualidade, configure private label com etiqueta da sua marca.",
         "fonte": {
-          "t": "Printful Reviews — Trustpilot",
-          "u": "https://www.trustpilot.com/review/printful.com"
+          "t": "Apliiq Review — Do Dropshipping",
+          "u": "https://dodropshipping.com/apliiq-review/"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-15",
+        "id": "conteudo-2026-12-16",
         "top": true,
-        "t": "Descript: edite vídeo como texto, clone sua voz e gere legendas automáticas",
-        "resumo": "Descript transcreve o vídeo e deixa você cortar cenas deletando palavras no texto. Overdub clona sua voz para corrigir erros sem regravar. Funciona para Reels, carrosséis e podcasts.",
-        "porque": "Para quem tem 338 posts na fila, editar no texto (não na timeline) reduz o tempo de corte em ~60%. Overdub elimina regravações para corrigir um nome ou data errada.",
-        "aplicar": "Importe o vídeo bruto no Descript, leia a transcrição, delete as partes que não quer (o vídeo corta junto), use Overdub para substituir palavras e exporte para Instagram.",
-        "plano": "1) Crie conta grátis em descript.com (3h de transcrição/mês) · 2) Importe 1 vídeo de OPC já gravado · 3) Delete hesitações e partes longas pelo texto — veja o corte automático · 4) Exporte 9:16 para Reels e compare tempo vs edição manual",
+        "t": "InVideo AI 2026 — Descreva o Vídeo em Texto e a IA Monta Roteiro, B-Roll e Legenda",
+        "resumo": "Digite o tema, tom e público do vídeo. O InVideo AI escreve o roteiro, seleciona B-roll de banco de imagens, sincroniza legenda e adiciona trilha. Resultado: vídeo completo a partir de um parágrafo de texto.",
+        "porque": "Elimina o passo mais lento do conteúdo: montar o roteiro + escolher o B-roll. Para quem já tem a ideia mas trava na execução, é a ferramenta que fecha o ciclo.",
+        "aplicar": "Use para criar vídeos de blog, dicas rápidas ou 'o que é X?' para o nicho da Oak Park — transforme qualquer FAQ do cliente em vídeo de 60 segundos.",
+        "plano": "1) Acesse ai.invideo.io e crie conta gratuita. · 2) Clique em 'Create Video' e escreva: 'Vídeo curto explicando [dica de reforma] para proprietários de casa no sul da Flórida'. · 3) Revise o roteiro gerado — edite por comandos de texto. · 4) Exporte e teste no Instagram Reels antes de investir em plano pago.",
         "fonte": {
-          "t": "Style Factory: Descript Review 2026",
-          "u": "https://www.stylefactoryproductions.com/blog/descript-review"
+          "t": "InVideo AI Review 2026 — TechRadar",
+          "u": "https://www.techradar.com/uk/reviews/invideo-review"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-15",
+        "id": "obra-2026-12-16",
         "top": true,
-        "t": "Runway Gen-3 Alpha Turbo: transforme foto de antes/depois em vídeo para o Instagram da OPC",
-        "resumo": "Runway Gen-3 Alpha Turbo aceita imagem + prompt e gera vídeo realista de 5-10 segundos. Ideal para transformar fotos estáticas de obras em animações de reveal para Instagram.",
-        "porque": "Vídeos de before/after têm 3x mais engajamento que fotos estáticas em perfis de construção. Com Runway, qualquer foto de obra vira conteúdo em 2 min — sem câmera, sem edição complexa.",
-        "aplicar": "Acesse runwayml.com > Image to Video > faça upload da foto do after > prompt: 'slow camera pull back revealing finished construction, cinematic, 4K' > gere 5s > poste no Reels.",
-        "plano": "1) Acesse runwayml.com (plano grátis: 125 créditos) · 2) Escolha 1 foto de obra finalizada da OPC · 3) Use Image to Video com prompt de reveal lento · 4) Gere 2-3 variações, escolha a melhor e agende no Instagram",
+        "t": "Hailuo AI (MiniMax) 2026 — Foto da Reforma Vira Vídeo Cinemático Gratuito para o Instagram",
+        "resumo": "Hailuo AI da MiniMax transforma uma foto estática em vídeo fluido e gratuito. Inclui geração de movimento realista a partir de imagem (image-to-video). Listado como um dos melhores gratuitos de 2026 — alternativa ao Runway e ao Kling sem custo de assinatura.",
+        "porque": "Gratuito + qualidade competitiva com ferramentas pagas. Para a Oak Park Construction, significa animar o 'depois' da reforma (foto do projeto finalizado) sem custo mensal.",
+        "aplicar": "Tire 1 foto de alta qualidade do projeto terminado. Faça upload no Hailuo AI, descreva o movimento em inglês e exporte para usar no Reel.",
+        "plano": "1) Acesse hailuoai.com e faça login (conta Google). · 2) Escolha 'Image to Video' e faça upload de uma foto do projeto Oak Park. · 3) Descreva o movimento: 'slow cinematic zoom in on the finished kitchen renovation'. · 4) Baixe e edite no CapCut — adicione texto, música e legenda para o Instagram.",
         "fonte": {
-          "t": "Runway ML — Gen-3 Alpha Turbo",
-          "u": ""
+          "t": "11 Top Free AI Image to Video Tools 2026 — Imagine.art",
+          "u": "https://www.imagine.art/blogs/top-free-ai-image-to-video-tools"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-15",
+        "id": "geo-2026-12-16",
         "top": true,
-        "t": "Venezuela 2026: Maduro inicia 3º mandato, González Urrutia no exílio e negociações com EUA",
-        "resumo": "Nicolás Maduro assumiu seu controverso 3º mandato em janeiro de 2026 após eleições contestadas. Edmundo González Urrutia, que a oposição e vários países reconhecem como presidente legítimo, permanece no exílio. Os EUA retomaram negociações em 2026, mirando acesso ao petróleo venezuelano.",
-        "porque": "A Venezuela é o maior produtor de petróleo da América Latina e sua instabilidade afeta preços de energia, fluxo migratório para os EUA (e Flórida especificamente) e relações hemisféricas.",
-        "aplicar": "Para conteúdo: 'Por que a crise da Venezuela importa para a Flórida?' — imigração, petróleo, política hispânica. Para negócios: monitorar sanções petrolíferas dos EUA que podem afetar custos de energia na construção.",
-        "plano": "1) Acompanhe VOA Español ou Reuters América Latina para updates semanais · 2) Mapeie como a imigração venezuelana na Flórida afeta o mercado de trabalho da construção local · 3) Produza 1 post educativo: 'O que está acontecendo na Venezuela?' — alto potencial de engajamento hispânico · 4) Monitore sanções de petróleo — possível impacto no diesel/asfalto",
+        "t": "Irã 2026: Trump e a Pressão Máxima Nuclear — Por Que Essa Crise Define o Preço do Petróleo e a Paz no Golfo",
+        "resumo": "Trump retomou o 'maximum pressure' contra o Irã: novas sanções, negociações nucleares em Omã (2025), impasse sobre enriquecimento de urânio. Talks travaram depois que sanções foram reimpostas. O mecanismo 'snapback' reimpos TODAS as sanções da ONU automaticamente em setembro de 2025.",
+        "porque": "O programa nuclear iraniano define o preço do petróleo, a segurança de Israel e a relação EUA–Rússia–China no Oriente Médio. É a crise geopolítica mais próxima de um ponto de virada desde a Guerra Fria.",
+        "aplicar": "Para pauta: o termo-chave é 'snapback' — foi o mecanismo que reimpos todas as sanções da ONU automaticamente. Entender isso explica metade das manchetes sobre o Irã.",
+        "plano": "1) Leia o contexto: Arms Control Association cobre a linha do tempo nuclear. · 2) Acompanhe a seção Iran Primer do USIP (iranprimer.usip.org) — atualizado em tempo real. · 3) Monitore o preço do petróleo como proxy do risco de conflito no Golfo Pérsico. · 4) Para pauta da semana: como o 'maximum pressure' se encaixa na estratégia de Trump no Oriente Médio.",
         "fonte": {
-          "t": "Venezuela — crise política 2026",
-          "u": ""
+          "t": "Trump Touts Progress on Iran Nuclear Deal — Arms Control Association",
+          "u": "https://www.armscontrol.org/act/2025-06/news/trump-touts-progress-iran-nuclear-deal"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-15",
+        "id": "ads-2026-12-16",
         "top": true,
-        "t": "Demand Gen + Google Maps 2026: pins patrocinados no Maps para contratistas locais",
-        "resumo": "O Google Demand Gen integra com Google Maps — anúncios aparecem como pins patrocinados quando usuários buscam serviços no mapa. Para a Oak Park Construction, isso significa aparecer quando alguém busca 'reforma de banheiro perto de mim' direto no Maps.",
-        "porque": "70% das buscas por contratistas locais acontecem no mobile, e Maps é o primeiro destino. Pins patrocinados no Maps têm CTR médio mais alto que anúncios de busca tradicionais para serviços locais.",
-        "aplicar": "No Google Ads, crie campanha Demand Gen > ative integração Maps > configure raio de 25 milhas ao redor de Fort Lauderdale > use foto real de obra finalizada como criativo > CTA: 'Solicitar orçamento'.",
-        "plano": "1) Acesse sua conta Google Ads > Nova campanha > Demand Gen · 2) Ative 'Expandir para Google Maps' nas configurações de posicionamento · 3) Defina raio 25mi em Fort Lauderdale + audiência 'homeowners' · 4) Carregue 2-3 fotos de obras reais (antes/depois) e teste por 2 semanas vs campanha atual",
+        "t": "Google Local Services Ads (LSA) 2026 — O Badge 'Google Verificado' para Contratistas que Aparece Antes dos Outros Anúncios",
+        "resumo": "LSA é o tipo de anúncio do Google que aparece ANTES dos anúncios tradicionais com um badge de verificação. Contratistas pagam por lead (não por clique), e o Google exige verificação de licença, seguro e background check. Estimativa 2026: US$25–$150 por lead em contracting.",
+        "porque": "Você paga só quando um cliente liga ou manda mensagem — não por clique. O badge 'Google Verificado' aumenta confiança no momento decisivo. Para a Oak Park, é o canal mais direto de lead qualificado sem depender de SEO.",
+        "aplicar": "Configure LSA para aparecer para buscas como 'general contractor near me' e 'kitchen remodel Miami'. O Google filtra automaticamente por localização.",
+        "plano": "1) Acesse ads.google.com/local-services-ads e crie conta. · 2) Envie documentação: licença CBC1263425 + seguro + background check do responsável. · 3) Defina orçamento diário e os serviços (kitchen, bathroom, home renovation). · 4) Responda TODAS as ligações rápido — o Google rankeia por taxa de resposta.",
         "fonte": {
-          "t": "Pin Meto: Google Demand Gen + Maps 2026",
-          "u": "https://www.pinmeto.com/news/google-demand-gen-product-feeds-maps-2026/"
+          "t": "Google Local Services Ads for Contractors 2026 — PushLeads",
+          "u": "https://pushleads.com/google-local-service-ads-in-2026-the-complete-setup-and-optimization-guide-for-contractors/"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-15",
+        "id": "iafim-2026-12-16",
         "top": true,
-        "t": "Make.com Sub-Agents 2026: agentes de IA que terminam tarefas com raciocínio transparente",
-        "resumo": "Make.com lançou Sub-Agents em julho de 2026 — agentes de IA que podem ser chamados por outros agentes, com raciocínio visível passo a passo. Permite criar workflows onde um agente orquestra outros para completar tarefas como 'aprovar posts e agendar no Instagram'.",
-        "porque": "Com 338 posts na fila de aprovação, um Sub-Agent pode: (1) ler cada post, (2) verificar se segue guidelines da OPC, (3) agendar aprovados automaticamente — sem intervenção manual.",
-        "aplicar": "No Make.com, crie um Scenario com o módulo 'AI Agent', configure com instruções de aprovação da OPC, conecte ao seu drive de posts e ao agendador. O agente processa cada post e só escala para você os casos dúbios.",
-        "plano": "1) Acesse make.com > criar Scenario > adicionar módulo 'AI Agent' · 2) Escreva as instruções: 'Você é o aprovador de conteúdo da OPC. Aprove posts que sigam as guidelines. Rejeite os que não seguem.' · 3) Conecte ao Google Drive com os 338 posts pendentes · 4) Teste com 10 posts primeiro — valide accuracy antes de rodar tudo",
+        "t": "Cassidy AI 2026 — Agente de IA com Base de Conhecimento Própria para Automatizar Atendimento e Ops",
+        "resumo": "Cassidy é uma plataforma no-code para criar agentes de IA em cima dos seus próprios documentos. Você sobe manuais, contratos e FAQs — o agente lê, cita e executa workflows com base nisso. Starter gratuito: 3 usuários e 10.000 créditos/mês.",
+        "porque": "Diferente de agentes genéricos, o Cassidy trabalha só com o conhecimento que você define. Para a Oak Park, isso significa um agente que sabe os serviços, preços e processos da empresa — sem alucinar dados de outras construtoras.",
+        "aplicar": "Monte um agente de triagem de leads: sobe o FAQ da Oak Park e o agente responde mensagens iniciais via e-mail com base exata no que você definiu.",
+        "plano": "1) Acesse cassidyai.com e crie conta gratuita (Starter: 3 seats, 10k créditos/mês). · 2) Crie uma Knowledge Base e faça upload de 2–3 documentos: FAQ de serviços, processo de orçamento, política de projetos. · 3) Configure um agente de 'triagem de leads' e teste com perguntas reais que clientes fazem. · 4) Se funcionar, integre com Gmail para resposta automática inicial.",
         "fonte": {
-          "t": "Make.com Blog: Next-Generation AI Agents",
-          "u": "https://www.make.com/en/blog/announcing-next-generation-make-ai-agents"
+          "t": "Introduction to Cassidy AI — Docs",
+          "u": "https://docs.cassidyai.com/en/articles/9167917-introduction-to-cassidy"
         },
-        "video": {
-          "t": "",
-          "u": ""
-        }
+        "video": {"t": "", "u": ""}
       }
     ]
   }
