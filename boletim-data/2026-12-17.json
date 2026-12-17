@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-17",
+  "generated_by": "routine",
+  "highlights": [
+    {
+      "tag": "saúde",
+      "t": "Oscar 2027: plano chegou, autopay ativo",
+      "why": "Nova cobertura começa jan/1 — criar conta Oscar ainda esta semana antes do prazo",
+      "go": "tip"
+    },
+    {
+      "tag": "audio",
+      "t": "ElevenLabs: fatura paga, assinatura ativa",
+      "why": "Cobrança mensal confirmada — revisar uso do plano e ativar recursos que ainda não usa",
+      "go": "conteudo"
+    },
+    {
+      "tag": "projeto",
+      "t": "Canal Dark: nome do canal ainda sem decisão",
+      "why": "\"Ela Estava Lá\" vs \"Passado a Limpo\" — definir antes do recesso para avançar o piloto",
+      "go": "obra"
+    },
+    {
+      "tag": "estudos",
+      "t": "Real Estate: reta final antes do Natal",
+      "why": "Rule 1 hoje 8h — última semana com rotina estável; manter o ritmo de estudo antes do feriado",
+      "go": "tip"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-17",
+      "label": "Boletim de hoje",
+      "note": "8 tópicos pesquisados"
+    }
+  ],
+  "topics": {
+    "tip": [
+      {
+        "id": "tip-2026-12-17",
+        "top": true,
+        "t": "Task Batching: corte o custo de troca de contexto",
+        "resumo": "Agrupar tarefas similares em blocos fecha o buraco de 23 min que cada interrupção abre. Para TDAH, cada troca de contexto consome memória de trabalho extra — o batching elimina essa cobrança agrupando por tipo de tarefa, não por prazo.",
+        "porque": "Com TDAH, a troca de tarefa não é gratuita: o cérebro gasta energia re-entrando em contexto. Emails + calls + edição no mesmo período = exaustão antes do almoço. Task batching resolve isso na raiz.",
+        "aplicar": "Monte o calendário do dia em 3–4 blocos por tipo: um bloco só de emails, um de criação, um de ligações. Nunca misture tipos no mesmo bloco — cada switch cobra uma taxa invisível.",
+        "plano": "1) Liste todas as tarefas de hoje num papel antes de abrir o computador · 2) Agrupe por tipo: comunicação / criação / burocracia / calls · 3) Aloque cada grupo num bloco de 60–90 min no calendário · 4) Coloque timer — ao soar, finalize o bloco mesmo incompleto e mude de grupo",
+        "fonte": {
+          "t": "Task batching: Reduce context switching and boost focus — Asana",
+          "u": "https://asana.com/resources/task-batching"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "receita": [
+      {
+        "id": "receita-2026-12-17",
+        "top": true,
+        "t": "Shakshuka Vegana de Tofu com Espinafre",
+        "resumo": "Uma panela, 25 minutos, zero laticínio animal. Tofu mole firme no lugar dos ovos absorve o molho defumado de tomate + pimentão. Kid-friendly, rico em proteína vegetal e ainda melhor requentado.",
+        "porque": "Shakshuka convencional leva ovos — a versão com tofu mole tem textura similar, mantém a proteína e não usa leite de vaca. Adicione queijo vegano FL ralado na hora de servir para as crianças.",
+        "aplicar": "Prepare no jantar e sirva no café da manhã do dia seguinte — o molho apura com o tempo. Uma panela, limpeza mínima.",
+        "plano": "1) Refogar meia cebola + 2 alhos + 1 pimentão vermelho em azeite · 2) Adicionar 1 lata de tomate pelado, 1 col páprica defumada, 1 col cominho, sal e pimenta; cozinhar 10 min · 3) Abrir espaços no molho e adicionar colheradas generosas de tofu mole firme · 4) Cozinhar 8 min tampado; adicionar espinafre fresco, desligar e tampar 2 min",
+        "fonte": {
+          "t": "Vegan Shakshuka — Ela Vegan",
+          "u": "https://elavegan.com/vegan-shakshuka/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "merch": [
+      {
+        "id": "merch-2026-12-17",
+        "top": true,
+        "t": "Bonfire: POD creator-first com tees femininas premium",
+        "resumo": "5.000+ avaliações no Trustpilot com score 4,5 — tecido consistentemente elogiado como macio e durável. Catálogo feminino: Relaxed Cotton Tee, Slim-Fit, Premium Long Sleeve e Allmade Eco Triblend women's tee (sustentável). Sem pedido mínimo.",
+        "porque": "Para criadores que vendem merch sem estoque, Bonfire é creator-first: você monta campanha, eles produzem e enviam. Ponto de atenção real: durabilidade do print (alguns reviews de tinta rachando) — peça sample antes de lançar.",
+        "aplicar": "Comece com a Allmade Eco Triblend ou a Relaxed Cotton Tee — tejido premium que fotografa bem. Para bordado real, compare com Apliiq antes de decidir.",
+        "plano": "1) Acesse bonfire.com > Start Selling, crie conta gratuita · 2) No catálogo filtre por Women's e escolha Relaxed Cotton ou Allmade Eco Triblend · 3) Faça upload do design, ajuste posicionamento e tamanho · 4) Peça 1 sample ($15–25) e avalie em mãos antes de lançar campanha pública",
+        "fonte": {
+          "t": "Bonfire Reviews — Trustpilot",
+          "u": "https://ca.trustpilot.com/review/bonfire.com"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "conteudo": [
+      {
+        "id": "conteudo-2026-12-17",
+        "top": true,
+        "t": "Opus Clip: vídeos longos viram Reels em 10 minutos",
+        "resumo": "Você sobe o vídeo, o Opus Clip seleciona os melhores momentos, adiciona legendas animadas, reformata para 9:16 e dá pontuação de viralidade para cada clipe. Teste BigVU (2026): ~40% dos clipes precisam de ajuste manual — ótimo como rascunho.",
+        "porque": "Se você tem lives, tutoriais ou depoimentos gravados esperando por corte, o Opus Clip elimina a etapa de assistir tudo e marcar manualmente. A IA faz o rough-cut; você ajusta os 2–3 melhores.",
+        "aplicar": "Suba um vídeo longo de OPC, Oak Park ou conteúdo Brasil. Deixe a IA gerar clipes, filtre pelos 3 de maior score, ajuste legendas — 20 min e está pronto para Reels.",
+        "plano": "1) Acesse opus.pro, crie conta gratuita (60 créditos/mês) · 2) Cole link do YouTube ou suba arquivo de vídeo longo · 3) Aguarde 5–10 min; filtre clipes pelo score de viralidade · 4) Exporte os 2–3 melhores, ajuste texto das legendas e publique no Instagram",
+        "fonte": {
+          "t": "Opus Clip tested 2026: where AI wins (40% discard) — BigVU",
+          "u": "https://bigvu.tv/blog/opus-clip-tested-2026-where-ai-wins-40-percent-discard/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "obra": [
+      {
+        "id": "obra-2026-12-17",
+        "top": true,
+        "t": "Pika 2.0: foto de reforma vira vídeo animado",
+        "resumo": "O Pika 2.0 tem \"Scene Ingredients\": você sobe uma foto do ambiente e o modelo anima a transformação com prompt de texto. Suporta 1080p. Resultado: um clipe do espaço se transformando — conteúdo de Reel sem câmera de vídeo.",
+        "porque": "A maioria dos construtores não tem setup de vídeo. Com Pika 2.0, uma boa foto de projeto concluído do OPC já vira conteúdo animado para Instagram — sem câmera, sem ator, sem HeyGen.",
+        "aplicar": "Pegue foto de projeto OPC antes e depois. Use Scene Ingredients para animar a transição: a imagem do 'antes' se transforma no 'depois' com prompt simples.",
+        "plano": "1) Acesse pika.art, crie conta (plano Free disponível) · 2) Clique em Create > Scene Ingredients e suba a foto do ambiente 'antes' · 3) Escreva prompt: 'transform to modern renovation, clean white walls, wood floor finish' · 4) Exporte em 1080p e monte o before/after no CapCut para Reels",
+        "fonte": {
+          "t": "Pika Labs releases AI video generator 2.0 — The Decoder",
+          "u": "https://the-decoder.com/pika-labs-releases-ai-video-generator-2-0-with-new-features/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "geo": [
+      {
+        "id": "geo-2026-12-17",
+        "top": true,
+        "t": "Taiwan 2026: armas americanas como moeda de troca",
+        "resumo": "Trump congelou pacote de US$14 bi em armas para Taiwan para negociar com Xi. Em maio/2026 a China posicionou 100+ navios ao redor da ilha. Taiwan aprovou orçamento de US$24,8 bi para defesa própria. Conceito central: fim da \"ambiguidade estratégica\" americana.",
+        "porque": "Por décadas, os EUA nunca confirmavam se defenderiam Taiwan militarmente — essa ambiguidade dissuadia a China. Quando Trump usa as vendas de armas como barganha, o cálculo de risco de Pequim muda, aumentando a chance de erro.",
+        "aplicar": "Pauta Brasil: Taiwan produz 90%+ dos chips avançados do mundo. Um conflito no Estreito afeta preços de celulares e carros elétricos no Brasil — esse link conecta a notícia com o consumidor brasileiro.",
+        "plano": "1) Pesquise 'Taiwan chips eletrônicos impacto Brasil 2026' para achar gancho local · 2) Monte linha do tempo: tensões militares × corte de chips × impacto em eletrônicos · 3) Conecte com posição do governo Lula entre China e EUA · 4) Publique como thread explicativa no canal Brasil News",
+        "fonte": {
+          "t": "US suspends Taiwan's $14bn weapons deal — IntelliNews",
+          "u": "https://www.intellinews.com/us-suspends-taiwan-s-14bn-weapons-deal-as-trump-buckles-under-beijing-pressure-444711/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "ads": [
+      {
+        "id": "ads-2026-12-17",
+        "top": true,
+        "t": "Performance Max: um Asset Group por serviço do OPC",
+        "resumo": "PMax mistura todos os serviços num grupo e a IA faz média — resultado: custo alto, lead ruim. Solução: um Asset Group separado por linha de serviço (renovação, banheiro, cozinha). Google precisa de 30+ conversões/mês para o algoritmo trabalhar bem.",
+        "porque": "Se OPC está gerando $145/conversão, parte do problema pode ser Asset Groups misturados. Separar por serviço dá ao algoritmo sinais claros de quem clica em quê — e pode cortar CPL pela metade.",
+        "aplicar": "Acesse sua campanha PMax e verifique se há um único Asset Group ou grupos separados por serviço. Se tiver tudo misturado, divida e reescreva os textos de cada um com foco no serviço específico.",
+        "plano": "1) Google Ads > Campanha PMax > Asset Groups — verifique a estrutura atual · 2) Crie um Asset Group novo para cada serviço principal do OPC (renovação completa, banheiro, cozinha) · 3) Adicione imagens e textos específicos de cada serviço até atingir Ad Strength 'Excelente' · 4) Revise o relatório Combinations quinzenalmente para ver quais pares convertem",
+        "fonte": {
+          "t": "PMax in 2026 is a different animal — Boomcycle",
+          "u": "https://boomcycle.com/blog/pmax-in-2026-is-a-different-animal/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ],
+    "iafim": [
+      {
+        "id": "iafim-2026-12-17",
+        "top": true,
+        "t": "CrewAI: equipe de agentes Python que divide o trabalho",
+        "resumo": "Framework Python open-source onde você define agentes com papéis (pesquisador, redator, revisor) e eles executam tarefas em sequência ou paralelo. Tutorial 2026 no dev.to monta pipeline de conteúdo com 3 agentes em ~50 linhas de código.",
+        "porque": "Diferente de n8n, Zapier ou Make (ferramentas visuais), CrewAI roda localmente em Python — você controla os dados e conecta a qualquer API. Ideal para fluxos que combinam pesquisa + redação + revisão.",
+        "aplicar": "Monte um crew de 3 agentes para o fluxo de News Brasil: Agente 1 pesquisa manchetes, Agente 2 redige o post, Agente 3 revisa o tom. `pip install crewai` e está pronto.",
+        "plano": "1) Instale: `pip install crewai 'crewai[tools]'` (Python 3.10–3.13) · 2) Defina 3 agentes com role, goal e backstory · 3) Defina 3 tasks com description, expected_output e agent responsável · 4) Crie Crew com agentes + tasks e rode com `crew.kickoff()`",
+        "fonte": {
+          "t": "Coordinating Teams of AI Agents with CrewAI — Real Python",
+          "u": "https://realpython.com/crewai-python/"
+        },
+        "video": {"t": "", "u": ""}
+      }
+    ]
+  }
+}

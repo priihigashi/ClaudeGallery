@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "generated_by": "routine",
   "highlights": [
     {
-      "tag": "OPC",
-      "t": "338 posts OPC aguardando aprovação — pipeline acumulou",
-      "why": "Email de ontem: 338 posts da Oak Park Construction esperando sua revisão antes de publicar no Instagram",
-      "go": "conteudo"
-    },
-    {
-      "tag": "REEL",
-      "t": "Trial reel Krenak Sete Salões — conferir hoje às 16h",
-      "why": "Trial publicado ontem; decidir se compartilha com todos ou mantém — verificar tempo médio assistido e compartilhamentos",
-      "go": "obra"
-    },
-    {
-      "tag": "RE",
-      "t": "FL Real Estate: Fair Housing & ADA — sequência às 8h (Rule 1)",
-      "why": "Daily Advancer avançou Fair Housing & ADA ontem; sessão de hoje cobre os 7 princípios federais do Finishing Protocol",
+      "tag": "saúde",
+      "t": "Oscar 2027: plano chegou, autopay ativo",
+      "why": "Nova cobertura começa jan/1 — criar conta Oscar ainda esta semana antes do prazo",
       "go": "tip"
     },
     {
-      "tag": "LEAD",
-      "t": "Lead J Wilson — número bloqueado, transferência falhou ontem",
-      "why": "Lead ligou às 15h38; transfer para Mike não foi — acompanhamento pendente",
-      "go": "ads"
+      "tag": "audio",
+      "t": "ElevenLabs: fatura paga, assinatura ativa",
+      "why": "Cobrança mensal confirmada — revisar uso do plano e ativar recursos que ainda não usa",
+      "go": "conteudo"
+    },
+    {
+      "tag": "projeto",
+      "t": "Canal Dark: nome do canal ainda sem decisão",
+      "why": "\"Ela Estava Lá\" vs \"Passado a Limpo\" — definir antes do recesso para avançar o piloto",
+      "go": "obra"
+    },
+    {
+      "tag": "estudos",
+      "t": "Real Estate: reta final antes do Natal",
+      "why": "Rule 1 hoje 8h — última semana com rotina estável; manter o ritmo de estudo antes do feriado",
+      "go": "tip"
     }
   ],
   "history": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "label": "Boletim de hoje",
       "note": "8 tópicos pesquisados"
     }
@@ -37,128 +37,128 @@
   "topics": {
     "tip": [
       {
-        "id": "tip-2026-12-16",
+        "id": "tip-2026-12-17",
         "top": true,
-        "t": "Alarmes Escalonados para TDAH: 3 Avisos Antes de Trocar de Tarefa (Não 1)",
-        "resumo": "Um único alarme não para o hiperfoco. A técnica usa 3 avisos: 20, 10 e 5 minutos antes da troca. O primeiro avisa que a mudança vem; o segundo diz para achar um ponto de parada; o terceiro é a saída.",
-        "porque": "TDAH tem dificuldade de transição, não só de foco. O cérebro precisa de tempo para encerrar o ciclo atual — um único alarme final cria urgência sem saída, levando à resistência ou à ignorância do aviso.",
-        "aplicar": "Configure 3 alarmes no iPhone com tons distintos para cada fase. Use também um timer visual (Time Timer) para tornar o tempo tangível enquanto trabalha.",
-        "plano": "1) Escolha a próxima tarefa que você sabe que vai hiperfoca. · 2) Coloque 3 alarmes: -20 min (aviso), -10 min (achar ponto de parada), -5 min (encerrar). · 3) No alarme de 10 min, escreva 1 linha sobre onde parou para retomar depois. · 4) Meça por 3 dias: você conseguiu sair na hora?",
+        "t": "Task Batching: corte o custo de troca de contexto",
+        "resumo": "Agrupar tarefas similares em blocos fecha o buraco de 23 min que cada interrupção abre. Para TDAH, cada troca de contexto consome memória de trabalho extra — o batching elimina essa cobrança agrupando por tipo de tarefa, não por prazo.",
+        "porque": "Com TDAH, a troca de tarefa não é gratuita: o cérebro gasta energia re-entrando em contexto. Emails + calls + edição no mesmo período = exaustão antes do almoço. Task batching resolve isso na raiz.",
+        "aplicar": "Monte o calendário do dia em 3–4 blocos por tipo: um bloco só de emails, um de criação, um de ligações. Nunca misture tipos no mesmo bloco — cada switch cobra uma taxa invisível.",
+        "plano": "1) Liste todas as tarefas de hoje num papel antes de abrir o computador · 2) Agrupe por tipo: comunicação / criação / burocracia / calls · 3) Aloque cada grupo num bloco de 60–90 min no calendário · 4) Coloque timer — ao soar, finalize o bloco mesmo incompleto e mude de grupo",
         "fonte": {
-          "t": "ADHD and Task Switching: Transition Strategies — ADDitude",
-          "u": "https://www.additudemag.com/task-switching-transitions-adhd/"
+          "t": "Task batching: Reduce context switching and boost focus — Asana",
+          "u": "https://asana.com/resources/task-batching"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "receita": [
       {
-        "id": "receita-2026-12-16",
+        "id": "receita-2026-12-17",
         "top": true,
-        "t": "Macarrão Cremoso de Castanha de Caju com Espinafre — Sem Leite de Vaca, Kid-Friendly",
-        "resumo": "Molho cremoso feito com castanha de caju hidratada + água — sem leite de vaca. Espinafre fresco, alho e limão. Pronto em ~25 min; use penne ou rigatoni para o molho grudar bem.",
-        "porque": "Castanha de caju hidratada vira um creme denso sem lactose — textura de alfredo sem derivados de leite. Muito mais fácil de fazer com crianças do que parece, e aceita queijo vegano por cima.",
-        "aplicar": "Coloque as castanhas de molho na véspera (ou 1h em água quente). Bata com água, alho, sal e limão. Refogue o espinafre, misture com o macarrão al dente e o creme.",
-        "plano": "1) Hidrate 1 xíc. de castanha de caju crua por 4h+ (ou 1h em água quente). · 2) Bata no liquidificador com ¾ xíc. água, 1 dente de alho, suco de ½ limão e sal. · 3) Cozinhe 300g de penne; na mesma panela, refogue espinafre no azeite por 2 min. · 4) Misture tudo e sirva com queijo vegano ralado (Violife ou similar) — crianças aceitam bem.",
+        "t": "Shakshuka Vegana de Tofu com Espinafre",
+        "resumo": "Uma panela, 25 minutos, zero laticínio animal. Tofu mole firme no lugar dos ovos absorve o molho defumado de tomate + pimentão. Kid-friendly, rico em proteína vegetal e ainda melhor requentado.",
+        "porque": "Shakshuka convencional leva ovos — a versão com tofu mole tem textura similar, mantém a proteína e não usa leite de vaca. Adicione queijo vegano FL ralado na hora de servir para as crianças.",
+        "aplicar": "Prepare no jantar e sirva no café da manhã do dia seguinte — o molho apura com o tempo. Uma panela, limpeza mínima.",
+        "plano": "1) Refogar meia cebola + 2 alhos + 1 pimentão vermelho em azeite · 2) Adicionar 1 lata de tomate pelado, 1 col páprica defumada, 1 col cominho, sal e pimenta; cozinhar 10 min · 3) Abrir espaços no molho e adicionar colheradas generosas de tofu mole firme · 4) Cozinhar 8 min tampado; adicionar espinafre fresco, desligar e tampar 2 min",
         "fonte": {
-          "t": "Pasta with Spinach & Cashew Cream — Veganuary",
-          "u": "https://veganuary.com/en-in/recipes/pasta-with-spinach-cashew-cream"
+          "t": "Vegan Shakshuka — Ela Vegan",
+          "u": "https://elavegan.com/vegan-shakshuka/"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "merch": [
       {
-        "id": "merch-2026-12-16",
+        "id": "merch-2026-12-17",
         "top": true,
-        "t": "Apliiq 2026 — POD Americano com Bordado Real e Private Label para Tees Longline Femininas",
-        "resumo": "Apliiq é um POD americano fundado em 2009 focado em moda de qualidade. Destaque: bordado (embroidery) próprio — reviews no Shopify elogiam bordado preto-no-preto sem franzido. Oferece private label (sua marca, não a deles).",
-        "porque": "A maioria do POD entrega estampas digitais com toque de papel. Apliiq entrega bordado real + rótulo personalizado — o cliente sente a diferença nas mãos. Para uma marca que quer premium, isso é o diferencial.",
-        "aplicar": "Peça uma amostra antes de lançar — o custo de sample é o investimento que separa a marca que parece profissional da que parece genérica.",
-        "plano": "1) Crie conta em apliiq.com (integração Shopify disponível). · 2) Escolha 1 modelo de tee longline feminina e faça um pedido de amostra com bordado. · 3) Fotografe ao lado de um produto comum de outro POD para o 'reveal' nas redes. · 4) Se aprovar qualidade, configure private label com etiqueta da sua marca.",
+        "t": "Bonfire: POD creator-first com tees femininas premium",
+        "resumo": "5.000+ avaliações no Trustpilot com score 4,5 — tecido consistentemente elogiado como macio e durável. Catálogo feminino: Relaxed Cotton Tee, Slim-Fit, Premium Long Sleeve e Allmade Eco Triblend women's tee (sustentável). Sem pedido mínimo.",
+        "porque": "Para criadores que vendem merch sem estoque, Bonfire é creator-first: você monta campanha, eles produzem e enviam. Ponto de atenção real: durabilidade do print (alguns reviews de tinta rachando) — peça sample antes de lançar.",
+        "aplicar": "Comece com a Allmade Eco Triblend ou a Relaxed Cotton Tee — tejido premium que fotografa bem. Para bordado real, compare com Apliiq antes de decidir.",
+        "plano": "1) Acesse bonfire.com > Start Selling, crie conta gratuita · 2) No catálogo filtre por Women's e escolha Relaxed Cotton ou Allmade Eco Triblend · 3) Faça upload do design, ajuste posicionamento e tamanho · 4) Peça 1 sample ($15–25) e avalie em mãos antes de lançar campanha pública",
         "fonte": {
-          "t": "Apliiq Review — Do Dropshipping",
-          "u": "https://dodropshipping.com/apliiq-review/"
+          "t": "Bonfire Reviews — Trustpilot",
+          "u": "https://ca.trustpilot.com/review/bonfire.com"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "conteudo": [
       {
-        "id": "conteudo-2026-12-16",
+        "id": "conteudo-2026-12-17",
         "top": true,
-        "t": "InVideo AI 2026 — Descreva o Vídeo em Texto e a IA Monta Roteiro, B-Roll e Legenda",
-        "resumo": "Digite o tema, tom e público do vídeo. O InVideo AI escreve o roteiro, seleciona B-roll de banco de imagens, sincroniza legenda e adiciona trilha. Resultado: vídeo completo a partir de um parágrafo de texto.",
-        "porque": "Elimina o passo mais lento do conteúdo: montar o roteiro + escolher o B-roll. Para quem já tem a ideia mas trava na execução, é a ferramenta que fecha o ciclo.",
-        "aplicar": "Use para criar vídeos de blog, dicas rápidas ou 'o que é X?' para o nicho da Oak Park — transforme qualquer FAQ do cliente em vídeo de 60 segundos.",
-        "plano": "1) Acesse ai.invideo.io e crie conta gratuita. · 2) Clique em 'Create Video' e escreva: 'Vídeo curto explicando [dica de reforma] para proprietários de casa no sul da Flórida'. · 3) Revise o roteiro gerado — edite por comandos de texto. · 4) Exporte e teste no Instagram Reels antes de investir em plano pago.",
+        "t": "Opus Clip: vídeos longos viram Reels em 10 minutos",
+        "resumo": "Você sobe o vídeo, o Opus Clip seleciona os melhores momentos, adiciona legendas animadas, reformata para 9:16 e dá pontuação de viralidade para cada clipe. Teste BigVU (2026): ~40% dos clipes precisam de ajuste manual — ótimo como rascunho.",
+        "porque": "Se você tem lives, tutoriais ou depoimentos gravados esperando por corte, o Opus Clip elimina a etapa de assistir tudo e marcar manualmente. A IA faz o rough-cut; você ajusta os 2–3 melhores.",
+        "aplicar": "Suba um vídeo longo de OPC, Oak Park ou conteúdo Brasil. Deixe a IA gerar clipes, filtre pelos 3 de maior score, ajuste legendas — 20 min e está pronto para Reels.",
+        "plano": "1) Acesse opus.pro, crie conta gratuita (60 créditos/mês) · 2) Cole link do YouTube ou suba arquivo de vídeo longo · 3) Aguarde 5–10 min; filtre clipes pelo score de viralidade · 4) Exporte os 2–3 melhores, ajuste texto das legendas e publique no Instagram",
         "fonte": {
-          "t": "InVideo AI Review 2026 — TechRadar",
-          "u": "https://www.techradar.com/uk/reviews/invideo-review"
+          "t": "Opus Clip tested 2026: where AI wins (40% discard) — BigVU",
+          "u": "https://bigvu.tv/blog/opus-clip-tested-2026-where-ai-wins-40-percent-discard/"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "obra": [
       {
-        "id": "obra-2026-12-16",
+        "id": "obra-2026-12-17",
         "top": true,
-        "t": "Hailuo AI (MiniMax) 2026 — Foto da Reforma Vira Vídeo Cinemático Gratuito para o Instagram",
-        "resumo": "Hailuo AI da MiniMax transforma uma foto estática em vídeo fluido e gratuito. Inclui geração de movimento realista a partir de imagem (image-to-video). Listado como um dos melhores gratuitos de 2026 — alternativa ao Runway e ao Kling sem custo de assinatura.",
-        "porque": "Gratuito + qualidade competitiva com ferramentas pagas. Para a Oak Park Construction, significa animar o 'depois' da reforma (foto do projeto finalizado) sem custo mensal.",
-        "aplicar": "Tire 1 foto de alta qualidade do projeto terminado. Faça upload no Hailuo AI, descreva o movimento em inglês e exporte para usar no Reel.",
-        "plano": "1) Acesse hailuoai.com e faça login (conta Google). · 2) Escolha 'Image to Video' e faça upload de uma foto do projeto Oak Park. · 3) Descreva o movimento: 'slow cinematic zoom in on the finished kitchen renovation'. · 4) Baixe e edite no CapCut — adicione texto, música e legenda para o Instagram.",
+        "t": "Pika 2.0: foto de reforma vira vídeo animado",
+        "resumo": "O Pika 2.0 tem \"Scene Ingredients\": você sobe uma foto do ambiente e o modelo anima a transformação com prompt de texto. Suporta 1080p. Resultado: um clipe do espaço se transformando — conteúdo de Reel sem câmera de vídeo.",
+        "porque": "A maioria dos construtores não tem setup de vídeo. Com Pika 2.0, uma boa foto de projeto concluído do OPC já vira conteúdo animado para Instagram — sem câmera, sem ator, sem HeyGen.",
+        "aplicar": "Pegue foto de projeto OPC antes e depois. Use Scene Ingredients para animar a transição: a imagem do 'antes' se transforma no 'depois' com prompt simples.",
+        "plano": "1) Acesse pika.art, crie conta (plano Free disponível) · 2) Clique em Create > Scene Ingredients e suba a foto do ambiente 'antes' · 3) Escreva prompt: 'transform to modern renovation, clean white walls, wood floor finish' · 4) Exporte em 1080p e monte o before/after no CapCut para Reels",
         "fonte": {
-          "t": "11 Top Free AI Image to Video Tools 2026 — Imagine.art",
-          "u": "https://www.imagine.art/blogs/top-free-ai-image-to-video-tools"
+          "t": "Pika Labs releases AI video generator 2.0 — The Decoder",
+          "u": "https://the-decoder.com/pika-labs-releases-ai-video-generator-2-0-with-new-features/"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "geo": [
       {
-        "id": "geo-2026-12-16",
+        "id": "geo-2026-12-17",
         "top": true,
-        "t": "Irã 2026: Trump e a Pressão Máxima Nuclear — Por Que Essa Crise Define o Preço do Petróleo e a Paz no Golfo",
-        "resumo": "Trump retomou o 'maximum pressure' contra o Irã: novas sanções, negociações nucleares em Omã (2025), impasse sobre enriquecimento de urânio. Talks travaram depois que sanções foram reimpostas. O mecanismo 'snapback' reimpos TODAS as sanções da ONU automaticamente em setembro de 2025.",
-        "porque": "O programa nuclear iraniano define o preço do petróleo, a segurança de Israel e a relação EUA–Rússia–China no Oriente Médio. É a crise geopolítica mais próxima de um ponto de virada desde a Guerra Fria.",
-        "aplicar": "Para pauta: o termo-chave é 'snapback' — foi o mecanismo que reimpos todas as sanções da ONU automaticamente. Entender isso explica metade das manchetes sobre o Irã.",
-        "plano": "1) Leia o contexto: Arms Control Association cobre a linha do tempo nuclear. · 2) Acompanhe a seção Iran Primer do USIP (iranprimer.usip.org) — atualizado em tempo real. · 3) Monitore o preço do petróleo como proxy do risco de conflito no Golfo Pérsico. · 4) Para pauta da semana: como o 'maximum pressure' se encaixa na estratégia de Trump no Oriente Médio.",
+        "t": "Taiwan 2026: armas americanas como moeda de troca",
+        "resumo": "Trump congelou pacote de US$14 bi em armas para Taiwan para negociar com Xi. Em maio/2026 a China posicionou 100+ navios ao redor da ilha. Taiwan aprovou orçamento de US$24,8 bi para defesa própria. Conceito central: fim da \"ambiguidade estratégica\" americana.",
+        "porque": "Por décadas, os EUA nunca confirmavam se defenderiam Taiwan militarmente — essa ambiguidade dissuadia a China. Quando Trump usa as vendas de armas como barganha, o cálculo de risco de Pequim muda, aumentando a chance de erro.",
+        "aplicar": "Pauta Brasil: Taiwan produz 90%+ dos chips avançados do mundo. Um conflito no Estreito afeta preços de celulares e carros elétricos no Brasil — esse link conecta a notícia com o consumidor brasileiro.",
+        "plano": "1) Pesquise 'Taiwan chips eletrônicos impacto Brasil 2026' para achar gancho local · 2) Monte linha do tempo: tensões militares × corte de chips × impacto em eletrônicos · 3) Conecte com posição do governo Lula entre China e EUA · 4) Publique como thread explicativa no canal Brasil News",
         "fonte": {
-          "t": "Trump Touts Progress on Iran Nuclear Deal — Arms Control Association",
-          "u": "https://www.armscontrol.org/act/2025-06/news/trump-touts-progress-iran-nuclear-deal"
+          "t": "US suspends Taiwan's $14bn weapons deal — IntelliNews",
+          "u": "https://www.intellinews.com/us-suspends-taiwan-s-14bn-weapons-deal-as-trump-buckles-under-beijing-pressure-444711/"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "ads": [
       {
-        "id": "ads-2026-12-16",
+        "id": "ads-2026-12-17",
         "top": true,
-        "t": "Google Local Services Ads (LSA) 2026 — O Badge 'Google Verificado' para Contratistas que Aparece Antes dos Outros Anúncios",
-        "resumo": "LSA é o tipo de anúncio do Google que aparece ANTES dos anúncios tradicionais com um badge de verificação. Contratistas pagam por lead (não por clique), e o Google exige verificação de licença, seguro e background check. Estimativa 2026: US$25–$150 por lead em contracting.",
-        "porque": "Você paga só quando um cliente liga ou manda mensagem — não por clique. O badge 'Google Verificado' aumenta confiança no momento decisivo. Para a Oak Park, é o canal mais direto de lead qualificado sem depender de SEO.",
-        "aplicar": "Configure LSA para aparecer para buscas como 'general contractor near me' e 'kitchen remodel Miami'. O Google filtra automaticamente por localização.",
-        "plano": "1) Acesse ads.google.com/local-services-ads e crie conta. · 2) Envie documentação: licença CBC1263425 + seguro + background check do responsável. · 3) Defina orçamento diário e os serviços (kitchen, bathroom, home renovation). · 4) Responda TODAS as ligações rápido — o Google rankeia por taxa de resposta.",
+        "t": "Performance Max: um Asset Group por serviço do OPC",
+        "resumo": "PMax mistura todos os serviços num grupo e a IA faz média — resultado: custo alto, lead ruim. Solução: um Asset Group separado por linha de serviço (renovação, banheiro, cozinha). Google precisa de 30+ conversões/mês para o algoritmo trabalhar bem.",
+        "porque": "Se OPC está gerando $145/conversão, parte do problema pode ser Asset Groups misturados. Separar por serviço dá ao algoritmo sinais claros de quem clica em quê — e pode cortar CPL pela metade.",
+        "aplicar": "Acesse sua campanha PMax e verifique se há um único Asset Group ou grupos separados por serviço. Se tiver tudo misturado, divida e reescreva os textos de cada um com foco no serviço específico.",
+        "plano": "1) Google Ads > Campanha PMax > Asset Groups — verifique a estrutura atual · 2) Crie um Asset Group novo para cada serviço principal do OPC (renovação completa, banheiro, cozinha) · 3) Adicione imagens e textos específicos de cada serviço até atingir Ad Strength 'Excelente' · 4) Revise o relatório Combinations quinzenalmente para ver quais pares convertem",
         "fonte": {
-          "t": "Google Local Services Ads for Contractors 2026 — PushLeads",
-          "u": "https://pushleads.com/google-local-service-ads-in-2026-the-complete-setup-and-optimization-guide-for-contractors/"
+          "t": "PMax in 2026 is a different animal — Boomcycle",
+          "u": "https://boomcycle.com/blog/pmax-in-2026-is-a-different-animal/"
         },
         "video": {"t": "", "u": ""}
       }
     ],
     "iafim": [
       {
-        "id": "iafim-2026-12-16",
+        "id": "iafim-2026-12-17",
         "top": true,
-        "t": "Cassidy AI 2026 — Agente de IA com Base de Conhecimento Própria para Automatizar Atendimento e Ops",
-        "resumo": "Cassidy é uma plataforma no-code para criar agentes de IA em cima dos seus próprios documentos. Você sobe manuais, contratos e FAQs — o agente lê, cita e executa workflows com base nisso. Starter gratuito: 3 usuários e 10.000 créditos/mês.",
-        "porque": "Diferente de agentes genéricos, o Cassidy trabalha só com o conhecimento que você define. Para a Oak Park, isso significa um agente que sabe os serviços, preços e processos da empresa — sem alucinar dados de outras construtoras.",
-        "aplicar": "Monte um agente de triagem de leads: sobe o FAQ da Oak Park e o agente responde mensagens iniciais via e-mail com base exata no que você definiu.",
-        "plano": "1) Acesse cassidyai.com e crie conta gratuita (Starter: 3 seats, 10k créditos/mês). · 2) Crie uma Knowledge Base e faça upload de 2–3 documentos: FAQ de serviços, processo de orçamento, política de projetos. · 3) Configure um agente de 'triagem de leads' e teste com perguntas reais que clientes fazem. · 4) Se funcionar, integre com Gmail para resposta automática inicial.",
+        "t": "CrewAI: equipe de agentes Python que divide o trabalho",
+        "resumo": "Framework Python open-source onde você define agentes com papéis (pesquisador, redator, revisor) e eles executam tarefas em sequência ou paralelo. Tutorial 2026 no dev.to monta pipeline de conteúdo com 3 agentes em ~50 linhas de código.",
+        "porque": "Diferente de n8n, Zapier ou Make (ferramentas visuais), CrewAI roda localmente em Python — você controla os dados e conecta a qualquer API. Ideal para fluxos que combinam pesquisa + redação + revisão.",
+        "aplicar": "Monte um crew de 3 agentes para o fluxo de News Brasil: Agente 1 pesquisa manchetes, Agente 2 redige o post, Agente 3 revisa o tom. `pip install crewai` e está pronto.",
+        "plano": "1) Instale: `pip install crewai 'crewai[tools]'` (Python 3.10–3.13) · 2) Defina 3 agentes com role, goal e backstory · 3) Defina 3 tasks com description, expected_output e agent responsável · 4) Crie Crew com agentes + tasks e rode com `crew.kickoff()`",
         "fonte": {
-          "t": "Introduction to Cassidy AI — Docs",
-          "u": "https://docs.cassidyai.com/en/articles/9167917-introduction-to-cassidy"
+          "t": "Coordinating Teams of AI Agents with CrewAI — Real Python",
+          "u": "https://realpython.com/crewai-python/"
         },
         "video": {"t": "", "u": ""}
       }
